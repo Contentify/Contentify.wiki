@@ -2,10 +2,6 @@ Blade is Laravels template compiler ([Blade docs](http://laravel.com/docs/templa
 
 The official documentation covers Blade so here are only a few important control structures listed.
 
-Comments:
-
-    {{-- This is a blade comment. --}}
-
 Echoing data:
 
     {{ $user->username }}
