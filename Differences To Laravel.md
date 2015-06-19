@@ -26,11 +26,11 @@ Due to a Laravel package called "Laravel Modules" Contentify has its own kind of
 
 Contentify includes two user interfaces: Frontend and backend. Controllers that are build for the frontend usually inherit from the FrontController class and backend controller from the BackendController class. Names of class (and files) have a prefix to dinstinguish between different interfaces. If a name does not start with a prefix the frontend is the default interface.
 
-# Sentry
+## Sentry
 
 Sentry is an authorization and authentication package. It deals with user registration, authentication (login/logout) and permissions. Read more in the [Sentry manual](https://cartalyst.com/manual/sentry).
 
-# Config
+## Config
 
 The CMS extends Laravel's `Config` class. It overwrites the `has` and `get` methods in a way that they also look up values in a database table called `config`. It uses caching to avoid unnecessary database queries. To store values in this database table, call the `store` method:
 
@@ -40,3 +40,10 @@ To delete a config value from the database, call `delete`:
 
     Config::delete('key');
 
+## Pagination
+
+Per default, Laravel creates pagination routes such as `http://localhost/contentify/?page=2`. TZhis may cause troubles on some servers - for example, XAMPP on Windows. Therefore we prefer to create URLs without a trailig slash: `http://localhost/contentify?page=2`. Unfortunately we have to manuallay call the `setPath` method on Eloquent models to change the URL:
+
+    Video::paginate($perPage)->setPath(Request::url());
+
+> If you create an instance of `Contentify\LengthAwarePaginator` by your own you do _not_ need to call this method.
