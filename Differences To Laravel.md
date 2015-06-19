@@ -42,7 +42,7 @@ To delete a config value from the database, call `delete`:
 
 ## Pagination
 
-Per default, Laravel creates pagination routes such as `http://localhost/contentify/?page=2`. This may cause troubles on some servers - for example, XAMPP on Windows. Therefore we prefer to create URLs without a trailig slash: `http://localhost/contentify?page=2`. Unfortunately we have to manuallay call the `setPath` method on Eloquent models to change the URL:
+Per default, Laravel creates pagination routes such as `http://localhost/contentify/?page=2`. This may cause troubles on some servers - for example, XAMPP on Windows. Therefore we prefer to create URLs without a trailig slash: `http://localhost/contentify?page=2`. Unfortunately we have to manually call the `setPath` method on Eloquent models to change the URL:
 
     Video::paginate($perPage)->setPath(Request::url());
 
