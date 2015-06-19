@@ -46,4 +46,4 @@ Per default, Laravel creates pagination routes such as `http://localhost/content
 
     Video::paginate($perPage)->setPath(Request::url());
 
-> If you create an instance of `Contentify\LengthAwarePaginator` by your own you do _not_ need to call this method.
+> If you create an instance of `Contentify\LengthAwarePaginator` on your own you do _not_ need to call this method.
