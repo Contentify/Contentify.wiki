@@ -1,6 +1,6 @@
 Welcome to the Contentify wiki!
 
-## Important chapters
+## Important Chapters
 
 * [Installation](Installation)
 * [FAQ](FAQ)
@@ -10,7 +10,7 @@ Welcome to the Contentify wiki!
 
 Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) please!
 
-## Contents:
+## All Chapters
 
 * [Installation](Installation)
 * [FAQ](FAQ)
