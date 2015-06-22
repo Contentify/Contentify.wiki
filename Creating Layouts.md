@@ -20,7 +20,7 @@ The rendered links are wrapped into a `<div>` element with the class `breadcrumb
 
 ## Title Tag
 
-The base controller offers a method to set the title for the related template:
+The base controller offers a method to set the title for the main template:
 
     $this->title('Great cookie recipe');
 
@@ -32,7 +32,7 @@ Controllers may use the title method to assign a custom title to the web page.
 
 ## Meta Tags
 
-The base controller offers a method to add meta tags to the related template:
+The base controller offers a method to add meta tags to the main template:
 
     $this->metaTag('name', 'content');
 
@@ -44,4 +44,10 @@ The tags are store in the `metaTags` variable. It's easy to render these tags in
 
 ## Open Graph Tags
 
-Take a look at [the chapter about Open Graph tags](Open_Graph_Builder).
+The base controller offers a method to bind a `OpenGraph` object to the main template:
+
+	$openGraph = new OpenGraph();
+	$openGraph->title($this->title)
+    $this->openGraph($openGraph);
+
+Take a look at the package's [GitHub page](https://github.com/chriskonnertz/open-graph) for the details or at the `openGraph` method of the `App\Modules\News\News` model for an example.

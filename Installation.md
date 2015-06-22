@@ -1,8 +1,9 @@
 # Server Requirements
 
-* PHP 5.4.0
-* MCrypt PHP Extension
-* FileInfo PHP Extension
+* PHP 5.5.9
+* OpenSSL PHP Extension
+* Mbstring PHP Extension
+* Tokenizer PHP Extension
 
 You will also need a MySQL Database and it's recommended to activate Apache's mod_rewrite module (or Nginx' HttpRewriteModule). To activate mod_rewrite on a Debian destribution, execute `sudo a2enmod rewrite`. Usually you also have to allow the `.htaccess` file to override standard website configs.
 
@@ -49,19 +50,23 @@ Download the Contentify core files from one of the official sources. Visit our w
 
 # Configuration
 
-Config files live in `app/config`. Important config files are:
+Config files live in `config/`. Important config files are:
 
 * *app.php*: Application settings such as title and encryption key
 * *database.php*: Database settings such as connection setup. It's recommended to set `utf8_unicode_ci` as collation when you create the database. `utf8_general_ci` will work but [sorting will be inaccurate](http://stackoverflow.com/questions/766809/whats-the-difference-between-utf8-general-ci-and-utf8-unicode-ci#766996).
-* *mail.php*: Email settings such as name and address for all e-mails that are sent by your application.
+* *mail.php*: Settings such as name and address for all e-mails that are sent by your application.
 
 # Installation
 
 * (Download Contentify and configurate it)
-* Set CHMOD 777 to these directories and their sub directories: `<contentify>/storage`, `<contentify>/public/uploads` and `<contentify>/public/rss`
-* Run the installer. Example call: `http://localhost/contentify/install`
+* Set CHMOD 777 to these directories and their sub directories: `<contentify>/storage`, `<contentify>/boostrap/cache`, `<contentify>/public/uploads`, `<contentify>/public/share`, and `<contentify>/public/rss`
+* In your browser, navigate to the website to run the installer. Example URL: `http://localhost/contentify/`
 
 The official Laravel docs have a [chapter covering the installation](http://laravel.com/docs/installation).
+
+# Preparation For Production
+
+Per default, Contentify is prepared for development. To prepare it for a production environment, disable the debug mode. Also ensure that the application key (you will find it in `config/app.php`) has been set to a random string. The diag module offers a convenient way to check if everything is set to proper values. navigate to the backend dashboard and click on the diag icon to open the diag page.
 
 # Something Is Going Wrong?
 

@@ -1,4 +1,4 @@
-Contentify is a CMS based on the popular Laravel 5 framework. Laravel is developed and maintained by Taylor Otwell and a small [team of developers](http://laravel.com/docs/4.0/introduction#development-team). It's one of the most advanced PHP frameworks ever made. Many believe it's the upcoming star of PHP frameworks.
+Contentify is a CMS based on the popular Laravel 5 framework. Laravel is developed and maintained by Taylor Otwell and community developers contributing to the project via [GitHub](https://github.com/laravel/laravel). It's one of the most advanced PHP frameworks ever made. Many believe it's the upcoming star of PHP frameworks.
 
 Contentify enhances Laravel. Understanding Laravel is a key requirement to understand Contentify. We believe that it's quite simple to learn the basics of Laravel so this should not be a show stopper. We recommend ["Code Smart" by Dayle Rees](http://leanpub.com/codesmart) as a beginner guide. If you run into troubles with Laravel feel free to contact us on [GitHub](http://github.com/Contentify/Contentify/issues) or ask the Laravel community for help. These guys are great and will do their best to help you.
 
@@ -38,15 +38,15 @@ Model-View-Controller is a popular software design pattern. Laravel implements M
 
 ## Composer And Packagist
 
-[Composer](https://getcomposer.org/) is a PHP command line tool and a dependency manager. It installs vendor libraries for an application by guaranteeing that all libraries have their dependent third party libraries. It also supports autoloading. Unfortunately it needs to run a command to rebuild the autoload classmap.
+[Composer](https://getcomposer.org/) is a PHP command line tool and a dependency manager. It installs vendor libraries for an application by guaranteeing that all libraries have their dependent third party libraries. It also supports autoloading.
 
-> Whenever a new class is added to the application the autoloading classmap needs an update. This command will start the update: `php composer.phar dumpautoload`
+> Laravel and Contentify prefer PSR-4 autoloading. If you add PHP classes that _cannot_ be autoloaded by PSR-4m Composer unfortunately needs to run a command to rebuild the autoload classmap. This command will start the update: `php composer.phar dumpautoload`
 
 Composer calls these libraries "packages". [Packagist](https://packagist.org/) is the main Composer repository. "It lets you find packages and lets Composer know where to get the code from".
 
 ## Requests And Routing
 
-A request arrives to your webserver. How can PHP know what to do with this request? Well, Laravel's routing can handle requests. Routes are stored in a file called `routes.php`. They can handle requests of different types, e. g. GET and POST and they decide which part of the application will process the request.
+A request arrives to your webserver. How can PHP know what to do with this request? Well, Laravel's routing can handle requests. Routes are stored in a file called `app/Http/routes.php`. They can handle requests of different types, e. g. GET and POST and they decide which part of the application will process the request.
 
 This example will create a route for `/cookie` (e. g. `http://localhost/contentify/cookie`) and output 'Hello World!' if this route is hit:
 
@@ -55,17 +55,19 @@ This example will create a route for `/cookie` (e. g. `http://localhost/contenti
         return 'Cookies are delicious!';
     });
 
-Not that the Closure returns a string. This is a very simple response. Laravel has a Response class providing more methods for building HTTP responses.
+Not that the Closure returns a string. This is a very simple response. Laravel has a `Response` class providing more methods for building HTTP responses.
 
 ## Responses And Controllers
 
-Who will process a request? A simple Closure as seen before or a controller if you want better organization. Controllers handle requests and return responses. For example a user agents requests the URL `/cookies/123`. A controller named CookieController handles this particular request. The controller retrieves the cookie with the ID 123 from the database as an object (model). It passes the object to a view and returns this view as a response. Now the user can enjoy a delicous cookie recipe. Responses have a header and a content part. The header contains a status code such as the infamous 404 ("Not Found").
+Who will process a request? A simple Closure as seen before or a controller if you want better organization. Controllers handle requests and return responses. For example a user agents requests the URL `/cookies/123`. A controller named `CookieController` handles this particular request. The controller retrieves the cookie with the ID 123 from the database as an object (model). It passes the object to a view and returns this view as a response. Now the user can enjoy a delicous cookie recipe. Responses have a header and a content part. The header contains a status code such as the infamous 404 ("Not Found").
 
 How can we create a route that a controller can handle? Simple:
 
     Route::get('cookies/{id}', 'CookieController@getShow');
 
-This will call the method getIndex of the controller CookieController if `/cookies/123` is hit.
+This will call the method getIndex of the controller `CookieController` if `/cookies/123` is hit.
+
+> Depending on where you controller lives you might have to deal with a namespace. Our example do not use namespaces to simplify them.
 
 Controller example:
 

@@ -1,16 +1,16 @@
-Blade is Laravels template compiler ([Blade docs](http://laravel.com/docs/templates)). When working with templates in Contentify you can choose between PHP templates (\*.php) and Blade templates (\*.blade.php). Or juse a mix: Blade extends PHP templates, so you can use PHP inside Blade templates. Furthermore Blade compiles its template as PHP templates.
+Blade is Laravels template compiler ([Blade docs](http://laravel.com/docs/5.1/blade)). When working with templates in Contentify you can choose between PHP templates (\*.php) and Blade templates (\*.blade.php). Or juse a mix: Blade extends PHP templates, so you can use PHP inside Blade templates. Furthermore Blade compiles its template as PHP templates.
 
 The official documentation covers Blade so here are only a few important control structures listed.
 
-Echoing data:
+Echoing data with escaping (`htmlentities`):
 
     {{ $user->username }}
 
-Echoing data using escaping (htmlentities):
+Echoing data witouh escaping:
 
-    {{{ $user->username }}}
+    {!! $user->username !!}
 
-Three curly brackets are used to escape an expression. This will escape HTML entities. It's important to escape data that might contain dangerous HTML tags such as `<script>`. Users might try to use HTML tags that are not escaped to manipulate content, redirect the user to third party websites and so on.
+Two curly brackets are used to escape an expression. This will escape HTML entities. It's important to escape data that might contain dangerous HTML tags such as `<script>`. Users might try to use HTML tags that are not escaped to manipulate content, redirect the user to third party websites and so on.
 
 If statements:
 
@@ -29,7 +29,7 @@ Blade transforms Blade syntax into PHP Syntax. So you can use PHP inside Blade e
     {{ $unicorn->age + 1337 }}
     {{ Config::get('app.version') }}
 
-> Contentify extends Blade and adds more awesomeness, for example widgets. You can write you own extensions, if you need even more features. Take a look into `app/blade_extensions.php` for examples.
+> Contentify extends Blade and adds more awesomeness, for example widgets. You can write you own extensions, if you need even more features. Take a look into `app/Providers/AppServiceProvider.php` at line 43 for an example.
 
 ## Convenient Helpers
 
@@ -61,7 +61,7 @@ Blade is a template compiler, meaning it converts Blade templates to PHP templat
 
 Example - Blade:
 
-    {{ $expression }}
+    {!! $expression !!}
 
 After compilation:
 

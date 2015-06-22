@@ -10,7 +10,7 @@ This will render a template including a login form. "Auth" is the name of the mo
 
 Both widget instances will do the same: They load up to three cookie recipes. You have to use an array as argument to pass more than one value, but if you want to pass only a single argument you do not have to wrap it.
 
-As the CMS uses Laravel you should know that widgets are implemented as classes inheriting from the Widget base class. Widget classes live inside the controllers directory. Using widgets is an alternative way to what vanilla Laravel offers: View composers. Unlike view composers we can directly pass arguments to a widget with a clean syntax. A view composer is tied to a single view, but a widget can use as many views as needed.
+As the CMS uses Laravel you should know that widgets are implemented as classes inheriting from the `Widget` base class. Widget classes live inside the controllers directory. Using widgets is an alternative way to what vanilla Laravel offers: View composers. Unlike view composers we can directly pass arguments to a widget with a clean syntax. A view composer is tied to a single view, but a widget can use as many views as needed.
 
 Creating widgets is simple. Here is an example:
 
@@ -20,8 +20,6 @@ Creating widgets is simple. Here is an example:
             return 'Hello world!';
         }
     }
-
-> Don't forget to use `dump-autoload` to update the autoloader!
 
 Widgets implement the render method. They always return a string. Controllers return a response, but widgets don't. It's recommended to never return a view. Instead call the render method:
 

@@ -1,6 +1,6 @@
 ## Date And Time
 
-Please use Carbon instead of the native DateTime class. Carbon extends DateTime and adds lots of fantastic features including localisation support. For all examples the use of Carbon is assumed.
+Please use [Carbon](https://github.com/briannesbitt/Carbon) instead of the native DateTime class. Carbon extends DateTime and adds lots of fantastic features including localisation support. For all examples the use of Carbon is assumed.
 
 Carbon defines the `__toString`method. This allows a pretty short way to print a date:
 

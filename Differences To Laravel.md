@@ -2,7 +2,7 @@ When working with Contentify there are some differences - most of them being enh
 
 ## Validation & Relations
 
-Ardent is a Laravel package that enhances Eloquent. It is no longer maintained and does not fully support Laravel 4.2. Therefore we have decided to integrate it into the BaseModel class and to maintain it on our own. In Contentify, always use the BaseModel class over the pure Eloquent class. Below there is an excerpt of the comment model showing what the BaseModel class adds: validation rules and relationships. These rules are the validation rules you already know from Eloquent. relationsData is an array of realationships. In this example an entity called "creator" of type User is added. Ardent handles all of the rest and we can access the creator like this: `$comment->creator->username`
+Ardent is a Laravel package that enhances Eloquent. It is no longer maintained and does not fully support Laravel 4.2 (or even 5). Therefore we have decided to integrate it into the `BaseModel` class and to maintain it on our own. In Contentify, always use the `BaseModel` class over the pure Eloquent class. Below there is an excerpt of the comment model showing what the `BaseModel` class adds: validation rules and relationships. These rules are the validation rules you already know from Eloquent. `relationsData` is an array of relationships. In this example an entity called "creator" of type `User` is added. Ardent handles all of the rest and we can access the creator like this: `$comment->creator->username`
 
     class Comment extends BaseModel {
         //...
@@ -20,11 +20,11 @@ Read more in the [Ardent docs](https://github.com/laravelbook/ardent) or the [Va
 
 ## Modules
 
-Due to a Laravel package called "Laravel Modules" Contentify has its own kind of packages: [Modules](Modules). Contentify is focused on modules. Some features do not work outside of modules. Therefore extending the CMS usually means extending a module or creating an entire new module.
+Due to a Laravel package called [Caffeinated Modules](https://github.com/caffeinated/modules) Contentify has its own kind of packages: [Modules](Modules). Contentify is focused on modules. Some features do not work outside of modules. Therefore extending the CMS usually means extending a module or creating an entire new module.
 
 ## User Interfaces
 
-Contentify includes two user interfaces: Frontend and backend. Controllers that are build for the frontend usually inherit from the FrontController class and backend controller from the BackendController class. Names of classes (and files) have a prefix to dinstinguish between different interfaces. If a name does not start with a prefix the frontend is the default interface.
+Contentify includes two user interfaces: Frontend and backend. Controllers that are build for the frontend usually inherit from the `FrontController` class and backend controller from the `BackendController` class. Names of classes (and files) have a prefix to dinstinguish between different interfaces. If a name does not start with a prefix the frontend is the default interface.
 
 ## Sentry
 

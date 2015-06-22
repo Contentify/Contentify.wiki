@@ -6,7 +6,7 @@ If module names refer to entities, e. g. "Game", prefer to pluralize them: "game
 
 ## Config
 
-Contentify extends Laravel's config class. Config values may be stored in config files in `app/config/` (or `app/config/packages/`) or inside the database. To avoid collisions, please use a namespace prefix. Example config key name:
+Contentify extends Laravel's config class. Config values may be stored in config files in `config/` or inside the database. To avoid collisions, please use a namespace prefix. Example config key name:
 ```php
 $title = Config::get('app.title');
 ```
@@ -64,4 +64,11 @@ This will help to avoid collisions. You may even prefix all you caching keys wit
 
 ## Code Style
 
-Contentify tries to stay close to Laravel's code style. This is very much equivalent to [PSR coding standards](https://github.com/php-fig/fig-standards/tree/master/accepted). We encourage you to stick to these standards to ensure good code readability.
+Contentify follows the [PSR-2 Coding Style Guide](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md) with these exceptions:
+
+* All PHP files MUST NOT end with a single blank line.
+* There CAN be one `use` keyword per declaration. (But we often merge declarations, e. g. `use Crypt, URL, HTML, DB;`)
+* The last case segment of a `switch` structure CAN have a `break` keyword. (But usually we omit it.)
+* Closures MUST NOT be declared with a space after the `function` keyword.
+
+We encourage you to stick to these rules to ensure good code readability.
