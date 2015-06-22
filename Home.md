@@ -1,6 +1,6 @@
 Welcome to the Contentify wiki!
 
-Important chapters:
+## Important chapters
 
 * [Installation](Installation)
 * [FAQ](FAQ)
@@ -10,11 +10,13 @@ Important chapters:
 
 Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) please!
 
-Contents:
+## Contents:
 
 * [Installation](Installation)
 * [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
+
+***
 
 * [Laravel](Laravel)
 * [Differences To Laravel](Differences To Laravel)
@@ -23,6 +25,8 @@ Contents:
 * [Creating Layouts](Creating Layouts)
 * [Built-In Modules](Built-In Modules)
 * [Helper Functions](Helper Functions)
+
+***
 
 * [Artisan](Artisan)
 * [Blade](Blade)
