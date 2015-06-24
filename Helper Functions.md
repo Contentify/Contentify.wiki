@@ -7,7 +7,7 @@ The `user()` helper function returns an instance of the current user (of class `
     // Retrieve the instance:
     $user = user();
 
-    // Check if user is authenticatd:
+    // Check if user is authenticated:
     if (user()) { 
         echo 'User authenticated!';
     }
