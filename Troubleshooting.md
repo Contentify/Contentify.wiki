@@ -18,3 +18,7 @@ If PHP cancels the database setup with a "Maximum execution time of 30 seconds e
 
 * Try to increase the excution time: Open the `php.ini` config file and set [max_execution_time](http://php.net/manual/de/info.configuration.php#ini.max-execution-time) to an appropriate value (or simply set it to 0).
 * Contact us on [GitHub](https://github.com/Contentify/Contentify/issues). We will give you an SQL dump file with a database that's ready for use. Import this file, for example with [PHPMyAdmin](http://www.phpmyadmin.net/).
+
+## The Website Is Slow
+
+Try to disable those modules your websites does not use. Open the `app/Modules/ModuleName/module.json` and set the `enabled`property to `false`. Then clear the application cache: `php artisan cache:clear`
