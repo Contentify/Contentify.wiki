@@ -30,9 +30,10 @@ If you do not have a hosting service so far or it does not meet the requirements
 ```
 
 Ofcourse you can change the name of the `html` directory to something more meaningful.
-* Create the database: `mysql --user=root --password=YOUR_PASSWORD -e "CREATE DATABASE contentify"`
-* Restart Apache: `sudo service apache2 restart`
-* Open phpMyAdmin (URL: `http://<ip>/phpmyadmin`, username: root) and create a new database. Name it `contentify`.
+* Create a new database: `mysql --user=root --password=YOUR_PASSWORD -e "CREATE DATABASE contentify"` 
+You find the MySQL password in `/etc/motd.tail`.
+* Install the PHP mcrypt extension: `sudo php5enmod mcrypt`
+* Restart Apache: `sudo service apache2 restart`.
 
 # Install Missing PHP Extensions
 
