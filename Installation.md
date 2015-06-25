@@ -30,9 +30,7 @@ If you do not have a hosting service so far or it does not meet the requirements
 ```
 
 Ofcourse you can change the name of the `html` directory to something more meaningful.
-* Install phpMyAdmin: `sudo apt-get install phpmyadmin` It will ask you to tell it the MySQL password. You find it in `/etc/motd.tail`
-* Open `/etc/apache2/apache2.conf` and add `Include /etc/phpmyadmin/apache.conf`
-* Install the PHP mcrypt extension: `sudo php5enmod mcrypt`
+* Create the database: `mysql --user=root --password=YOUR_PASSWORD -e "CREATE DATABASE contentify"`
 * Restart Apache: `sudo service apache2 restart`
 * Open phpMyAdmin (URL: `http://<ip>/phpmyadmin`, username: root) and create a new database. Name it `contentify`.
 
