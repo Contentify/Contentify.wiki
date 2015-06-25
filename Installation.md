@@ -17,23 +17,8 @@ If you do not have a hosting service so far or it does not meet the requirements
 
 * Create a new droplet with Ubuntu. Choose to install the LAMP (Linux, Apache, MySQL and PHP) stack.
 * Connect to your server using an SSH client (e. g. [PuTTY](http://www.putty.org) for Windows)
-* Activate the mod_rewrite module: `sudo a2enmod rewrite`
-* Open `/etc/apache2/sites-available/000-default.conf` and change line 12 `DocumentRoot /var/www/html` to `DocumentRoot /var/www/html/public`. In the next line paste this:
-
-```
-<Directory "/var/www/html/public/">
-    Options Indexes FollowSymLinks MultiViews
-    AllowOverride All
-    Order allow,deny
-    allow from all
-</Directory>
-```
-
-Ofcourse you can change the name of the `html` directory to something more meaningful.
-* Create a new database: `mysql --user=root --password=YOUR_PASSWORD -e "CREATE DATABASE contentify"` 
-You find the MySQL password in `/etc/motd.tail`.
-* Install the PHP mcrypt extension: `sudo php5enmod mcrypt`
-* Restart Apache: `sudo service apache2 restart`.
+* Run: `wget http://contentify.org/share/install.sh` 
+* Then: `bash install.sh`
 
 # Install Missing PHP Extensions
 
