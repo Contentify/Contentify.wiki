@@ -70,4 +70,4 @@ Per default, Contentify is prepared for development. To prepare it for a product
 
 # Something Is Going Wrong?
 
-Installing Laravel can be a little tricky. If you experience problems take a look at the [Troubleshooting](Troubleshooting) chapter. If the problem isn't covered don't hesistate to contact us on [GitHub](https//github.com/Contentify/Contentify/issues).
+Installing Laravel can be a little tricky. If you experience problems take a look at the [Troubleshooting](Troubleshooting) chapter. If the problem isn't covered don't hesistate to contact us on [GitHub](https://github.com/Contentify/Contentify/issues).
