@@ -20,6 +20,8 @@ If you do not have a hosting service so far or it does not meet the requirements
 * Run: `wget http://contentify.org/share/install.sh` 
 * Then: `bash install.sh`
 
+> Video tutorial: [Watch on YouTube](https://youtu.be/-DZpdQ7XoIo)
+
 # Install Missing PHP Extensions
 
 If PHP extensions are missing, you have to install them. The CMS cannot run without them being installed. Unfortunately installing PHP extesion can be exhausting. Therefore here are some hints.
