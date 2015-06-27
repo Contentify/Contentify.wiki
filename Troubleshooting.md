@@ -17,7 +17,8 @@ If the value of a form field is not saved check if the name of the field is list
 If PHP cancels the database setup with a "Maximum execution time of 30 seconds exceeded" exception this means creating the database is too time-consuming. Unfortunately creating the database is **very** time-consuming. If it's running on systems with little computing power the script can exceed the execution time limit. There are two solutions:
 
 * Try to increase the excution time: Open the `php.ini` config file and set [max_execution_time](http://php.net/manual/de/info.configuration.php#ini.max-execution-time) to an appropriate value (or simply set it to 0).
-* Contact us on [GitHub](https://github.com/Contentify/Contentify/issues). We will give you an SQL dump file with a database that's ready for use. Import this file, for example with [PHPMyAdmin](http://www.phpmyadmin.net/).
+* Use one of the links below that bring you to a gist with an SQL dump file with a database that's ready for use. Import this file, for example with [PHPMyAdmin](http://www.phpmyadmin.net/).
+** Beta Three: https://gist.github.com/chriskonnertz/a52b192da8f90c53ad24
 
 ## The Website Is Slow
 
