@@ -23,3 +23,7 @@ If PHP cancels the database setup with a "Maximum execution time of 30 seconds e
 ## The Website Is Slow
 
 Try to disable those modules your websites does not use. Open the `app/Modules/ModuleName/module.json` and set the `enabled`property to `false`. Then clear the application cache: `php artisan cache:clear`
+
+## I Can't Use Route Caching
+
+Yes. That's a limitation of the Laravel framework. It can only cache controller based routes, but the CMS uses global Closure routes as well. The good news is, it does not matter. Research has shown that activating the route cache (after temporarily removing the Closure routes) does not speed up the execution time.
