@@ -27,3 +27,7 @@ Try to disable those modules your websites does not use. Open the `app/Modules/M
 ## I Can't Use Route Caching
 
 Yes. That's a limitation of the Laravel framework. It can only cache controller based routes, but the CMS uses global Closure routes as well. The good news is, it does not matter. Research has shown that activating the route cache (after temporarily removing the Closure routes) does not speed up the execution time.
+
+## CSRF Token missmatch Exception
+
+Make sure the `upload_max_filesize` PHP config value is set to a value that matches the size of the file you try to upload. Also ensure `upload_max_filesize` is not higher than `post_max_size`. If so, open the `php.ini` and set both value to the same value that at least has the same size as the size of your upload.
