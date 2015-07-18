@@ -8,6 +8,6 @@ Social logins are not built-in (at least not for now, this may change in a futur
 
 For adding authentication via Steam, [Ehesp\Steam-Login](https://github.com/Ehesp/Steam-Login) might be a good choice.
 
-## Extended Language Support?
+## Do You Plan To Extend Language Support?
 
 There is no plan to extend language support. Contentify supports multiple interface languages but only one language per website for the contents. Also, English is the primary language. Some text strings may not be translated at all.
