@@ -18,7 +18,7 @@ Ardent is a Laravel package that enhances Eloquent. It is no longer maintained a
 
 Read more in the [Ardent docs](https://github.com/laravelbook/ardent) or the [Validating package docs](https://github.com/dwightwatson/validating).
 
-> Note: The array that describes a relation in the `$relationsData` can have an attribute called `title`. This attribute defined the name of a model attribute that represents the title of the model. Use this if the model has no `title` attribute. For example the user model has no title, therefore we should tell Contentify to use the username as the "title": `'title' => 'username'`
+> Note: The array that describes a relation in the `$relationsData` array can have an attribute called `title`. This attribute defined the name of a model attribute that represents the title of the model. Use this if the model has no `title` attribute. For example the user model has no title, therefore we should tell Contentify to use the username as the "title": `'title' => 'username'`
 
 ## Modules
 
