@@ -6,7 +6,7 @@ Echoing data with escaping (`htmlentities`):
 
     {{ $user->username }}
 
-Echoing data witouh escaping:
+Echoing data without escaping:
 
     {!! $user->username !!}
 
