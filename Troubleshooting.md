@@ -35,4 +35,4 @@ Make sure the `upload_max_filesize` PHP config value is set to a value that matc
 
 ## MySQL: Foreign Key Constraint Fails
 
-If a "foreign key constraint fails" exception is thrown, check if Eloquent is trieing to set the value of an attribute that is a foreign key to "" (empty string) isntead of `null`. For example `<select>` elements may return an empty string to signalize `null`. But Eloquent does not convert it to  `null` automatically. Create a [mutator](http://laravel.com/docs/5.1/eloquent-mutators) to solve the problem. Example: [Stack Overflow link](http://stackoverflow.com/questions/23450953/laravel-nullable-foreign-keys#23451155)
+If a "foreign key constraint fails" exception is thrown, check if Eloquent is trieing to set the value of an attribute that is a foreign key to "" (empty string) instead of `null`. For example `<select>` elements may return an empty string to signalize `null`. But Eloquent does not convert it to  `null` automatically. Create a [mutator](http://laravel.com/docs/5.1/eloquent-mutators) to solve the problem. Example: [Stack Overflow link](http://stackoverflow.com/questions/23450953/laravel-nullable-foreign-keys#23451155)
