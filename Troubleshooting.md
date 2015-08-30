@@ -29,10 +29,14 @@ Try to disable those modules your websites does not use. Open the `app/Modules/M
 
 Yes. That's a limitation of the Laravel framework. It can only cache controller based routes, but the CMS uses global Closure routes as well. The good news is, it does not matter. Research has shown that activating the route cache (after temporarily removing the Closure routes) does not speed up the execution time.
 
-## CSRF Token missmatch Exception
+## CSRF Token Missmatch Exception
 
 Make sure the `upload_max_filesize` PHP config value is set to a value that matches the size of the file you try to upload. Also ensure `upload_max_filesize` is not higher than `post_max_size`. If so, open the `php.ini` and set both value to the same value that at least has the same size as the size of your upload.
 
 ## MySQL: Foreign Key Constraint Fails
 
 If a "foreign key constraint fails" exception is thrown, check if Eloquent is trieing to set the value of an attribute that is a foreign key to "" (empty string) instead of `null`. For example `<select>` elements may return an empty string to signalize `null`. But Eloquent does not convert it to  `null` automatically. Create a [mutator](http://laravel.com/docs/5.1/eloquent-mutators) to solve the problem. Example: [Stack Overflow link](http://stackoverflow.com/questions/23450953/laravel-nullable-foreign-keys#23451155)
+
+## PHP: Maximum Function Nesting Level Reached
+
+The exception (e. g. "Maximum function nesting level of '100' reached, aborting!") is caused by XDebug. It's not a bug of Laravel or the CMS. Open your `php.ini` and change (or add if it does not exist) `xdebug.max_nesting_level` to a value higher than 100, for instance 512 (that's what [Laravel Homestead](https://github.com/laravel/settler/blob/master/scripts/provision.sh#L125) uses), or update XDebug since it uses a higher default value in newer versions.
