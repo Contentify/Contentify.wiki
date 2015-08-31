@@ -10,6 +10,7 @@ You should at least include jQuery, html5shiv (for Internet Explorer support), B
 * *assetUrl*: The URL of websites assets (the public directory of the website), e. g. `http://localhost.com/contentify/` As can bee seen, `baseUrl` and `assetUrl` are most likely the same - but there is no guarantee so you should alwayas use `assetUrl` for assets.
 * *locale*: The locale of the current user, e. g. `en`
 * *date-format*: The localised date format of the current user, e. g. `d.m.Y`
+* *translations*: Object with translations. The object is a JSON object created from the array in the `resources/lang/<user_locale>/app.php` language file. Therefore it contains all translations that are stored in that file. Use it to dynamically translate text with JavaScript. Example: `contentify.translations.yes` translates the word "Yes" to the language chosen by the user.
 * *formatDate*: A method that can format dates. Example: `contentify.formatDate(new Date(), contentify.dateFormat)`
 * *templateManager*: A very simple template manager. Add templates that include variables and retrieve them with those variables rendered. Examples: `contentify.templateManager.add('example', '<div>%%var&&</div>')` adds a template and `contentify.templateManager.get('example', {var: 'Hello World!'})` retrieves it
 * *alert*: Creates a UI alert in [Bootstrap style](http://getbootstrap.com/components/#alerts). Example: `contentify.alert('success', 'This is an example alert!')` or shorter `contentify.alertSuccess('This is an example alert!')`
