@@ -39,7 +39,7 @@ Possible properties are:
     * *category* (int): ID of the navigation category (default: 1)
     * *position* (int): Position inside the navigation category (default: 999)
     * *title* (string): Title of the navigation item (default: name of the module)
-    * *translation* (boolean/string): If `true` (default), try to auto-translate the title. If `false`, do not translate the title. If string, try to translate this key from the `app` language namespace and use it as the title.
+    * *translate* (boolean/string): If `true` (default), try to auto-translate the title. If `false`, do not translate the title. If string, try to translate this key from the `app` language namespace and use it as the title.
     * *url* (string): URL to the controller (default: `admin/<module-name>`)
 
 The `Http/routes.php` file is some kind of a clone of `app/Http/routes.php`. But since this is a module Contentify has a helper class called `ModuleRoute`. It creates some shortcuts to routing functions. Example file:
