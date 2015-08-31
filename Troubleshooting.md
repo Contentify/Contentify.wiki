@@ -18,8 +18,8 @@ If PHP cancels the database setup with a "Maximum execution time of 30 seconds e
 
 * Try to increase the excution time: Open the `php.ini` config file and set [max_execution_time](http://php.net/manual/de/info.configuration.php#ini.max-execution-time) to an appropriate value (or simply set it to 0).
 * Use one of the links below that bring you to a gist with an SQL dump file with a database that's ready for use. Import this file, for example with [PHPMyAdmin](http://www.phpmyadmin.net/).
-    * Beta Three: https://gist.github.com/chriskonnertz/a52b192da8f90c53ad24
     * Beta Four: https://gist.github.com/chriskonnertz/3420d46b0c2f76080a67
+    * Release Candidate: https://gist.github.com/chriskonnertz/c15b9ed634a4d7a38668
 
 ## The Website Is Slow
 
