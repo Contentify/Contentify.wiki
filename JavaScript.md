@@ -4,7 +4,11 @@ All JavaScript files are located in the `public/vendor` directory. Include a JS 
 
     {{ HTML::script('vendor/frontend.js') }}
 
-You should at least include jQuery, html5shiv (for Internet Explorer support), Bootstrap and the Contentify framework. The Contentify framework script relies on jQuery. It provides access to useful variables and methods such as:
+You should at least include jQuery, html5shiv (for Internet Explorer support), Bootstrap and the Contentify framework. 
+
+## framework.js
+
+The Contentify framework script `framework.js` relies on jQuery. It provides access to useful variables and methods such as:
 
 * *baseUrl*: The base URL of the website, e. g. `http://localhost.com/contentify/`
 * *assetUrl*: The URL of websites assets (the public directory of the website), e. g. `http://localhost.com/contentify/` As can bee seen, `baseUrl` and `assetUrl` are most likely the same - but there is no guarantee so you should alwayas use `assetUrl` for assets.

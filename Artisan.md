@@ -1,4 +1,4 @@
-Artisan is Laravel's command line tool (CLI). Open the console (`cmd.exe` on Windows), navigate to the application root directory and type in commands.
+[Artisan](http://laravel.com/docs/artisan) is Laravel's command line tool (CLI). Open the console (`cmd.exe` on Windows), navigate to the application root directory and type in commands.
 
 ## List Of Commands
 
@@ -6,7 +6,7 @@ Type in `php artisan` to display a list of all commands that are available.
 
 ## Maintenance
 
-Type in `php artisan down` to enable maintenance mode. Type in `php artisan up` to bring the application online again.
+Type in `php artisan down` to enable maintenance mode. Type in `php artisan up` to bring the application online again. The default template for maintenance mode responses is located in `resources/views/errors/503.blade.php`.
 
 ## Routes
 

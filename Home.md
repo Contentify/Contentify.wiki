@@ -38,3 +38,4 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 * [Localisation](Localisation)
 * [JavaScript](JavaScript)
 * [Optimization](Optimization)
+* [Going Live](Going Live)
