@@ -31,5 +31,5 @@ Please follow these instructions:
 1. Go to the [Google ReCAPTCHA website](https://www.google.com/recaptcha/admin) and create your ReCAPTCHA.
 2. Copy & paste the JS script code into the main layout: `resources/views/frontend/layout_main.blade.php`
 3. Open the proper template. For example if you want to use ReCAPTCHA in the registration template: `app/Modules/Auth/Resources/Views/register.blade.php`. Replace the code for the default captcha with the code from the Google ReCAPTCHA website. Maybe you will want to adjust the layout of it a bit to make it look better.
-4. Open the controller of the template. In this case, open app/Modules/Auth/Http/Controllers/RegistrationController.php`. Find `Captcha::check(Input::get('captcha'))` and replace it with `Captcha::checkReCaptcha(Input::get('g-recaptcha-response'))`.
+4. Open the controller of the template. In this case, open `app/Modules/Auth/Http/Controllers/RegistrationController.php`. Find `Captcha::check(Input::get('captcha'))` and replace it with `Captcha::checkReCaptcha(Input::get('g-recaptcha-response'))`.
 5. Open the config file `config/app.php` and set the value of the `recaptcha_secret` key to the server secret from the Google ReCAPTCHA website.
