@@ -24,7 +24,7 @@ There is no plan to extend language support. Contentify supports multiple interf
 
 There are a lot of possible (fav)icons you may want to generate. If you have NodeJS and NPM installed, the [favicons](https://www.npmjs.com/package/favicons) package might help you out.
 
-## How can I use Google ReCAPTCHA insted of the default captcha?
+## How can I use Google ReCAPTCHA instead of the default captcha?
 
 Please follow these instructions:
 
