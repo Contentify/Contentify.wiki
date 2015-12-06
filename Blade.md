@@ -35,17 +35,17 @@ Blade transforms Blade syntax into PHP Syntax. So you can use PHP inside Blade e
 
 Including a stylesheet:
 
-    {{ HTML::style('stylesheet.css') }}
+    {!! HTML::style('stylesheet.css') !!}
     <!-- <link media="all" type="text/css" rel="stylesheet" href="http://localhost/contentify/stylesheet.css"> -->
 
 Including a JavaScript file:
 
-    {{ HTML::script('script.js') }}
+    {!! HTML::script('script.js') !!}
     <!-- <script src="http://localhost/contentify/script.js"></script> -->
 
 You should use Laravel's helpers to create links. Create a link to a given URL:
 
-    {{ link_to('http://www.google.de', 'Google') }}
+    {!! link_to('http://www.google.de', 'Google') !!}
     <!-- <a href="http://www.google.de">Google</a> -->
 
 Generate a URL for an asset:
