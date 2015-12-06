@@ -45,8 +45,8 @@ Including a JavaScript file:
 
 You should use Laravel's helpers to create links. Create a link to a given URL:
 
-    {!! link_to('http://www.google.de', 'Google') !!}
-    <!-- <a href="http://www.google.de">Google</a> -->
+    {!! link_to('http://www.google.com', 'Google') !!}
+    <!-- <a href="http://www.google.com">Google</a> -->
 
 Generate a URL for an asset:
 
