@@ -14,7 +14,7 @@ Type in `php artisan route:list` to display a list of all routes.
 
 ## Generate Forms
 
-Type in `php artisan generate:form <name> <table>` to generate a form template from a database table. The name parameter defines the template's file name. For example 'test' creates a teamplate named `resources/views/test.blade.php`.
+Type in `php artisan generate:form <name> <table>` to generate a form template from a database table. The name parameter defines the template's file name. For example 'test' creates a template named `resources/views/test.blade.php`.
 
 ## Execute Jobs
 
