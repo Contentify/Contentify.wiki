@@ -14,7 +14,9 @@ Per default users that register are activated right away. You can change this be
 
 Social logins are not built-in (at least not for now, this may change in a future release). Nevertheless the CMS is well prepared. You may require the `Cartalyst\SentrySocial` or `Laravel\Socialite` package to get third party authentication support. Take a look at the official docs and/or watch this very helpful video tutorial: https://laracasts.com/series/whats-new-in-laravel-5/episodes/9
 
-For adding authentication via Steam, [Ehesp\Steam-Login](https://github.com/Ehesp/Steam-Login) might be a good choice.
+For adding authentication via Steam, [invisnik/laravel-steam-auth](https://github.com/invisnik/laravel-steam-auth) might be a good choice.
+
+> NOTE: In Contentify 2, Steam login is built-in. Also, since Contentify 2 uses `Cartalyst\Sentinel`, you can no longer use `Cartalyst\SentrySocial`. You might want to use `Cartalyst\SentinelSocial` - but it's not open source. 
 
 ## Do you plan to extend language support?
 
