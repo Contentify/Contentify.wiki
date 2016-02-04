@@ -48,7 +48,7 @@ Routes that are defined in the `app/Htpp/routes.php` file overwrite routes of mo
 
 Well, it's not always that simple. Even in this example we face a challenge: We don't have access to controller methods. Since we are not inside a controller context we can't call `$this->pageView()` in the way the original method does. We have to create a new controller that extends the `BaseController` or even the `ContactController` class and implement the method there:
 
-    // app/Htpp/route.php:
+    // app/Http/routes.php:
     Route::get('contact', 'app\Http\Controllers\MyContactController@getIndex');
 
     // app/Http/controllers/MyContactController.php:
