@@ -6,7 +6,7 @@ The exception means that your web space hoster has restricted access to the comm
 
 ## Register globals exception
 
-If a "Directive 'register_globals' is no longer available in PHP" exception is thrown please check your `php.ini`. Make sure `register_globals` is set to `off`.
+If a "Directive 'register_globals' is no longer available in PHP. If this exception is thrown please check your `php.ini`. Make sure `register_globals` is set to `off`.
 
 ## Route not found
 
