@@ -1,3 +1,7 @@
+## Will this CMS run with PHP 7?
+
+Probably yes. Not tested though.
+
 ## Does this CMS provide a tournament module?
 
 Yes an no. Yes, it has a simple tournament module but that's only to manage information _about_ tournaments. No, it does not have a module that allows you to create tournaments and users to take part in them. Creating a whole tournament module is a huge challenge and there is no plan to do this now or in the future.
