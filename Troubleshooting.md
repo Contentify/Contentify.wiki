@@ -2,7 +2,7 @@ This chapter deals with solutions for common errors and issues.
 
 ## escapeshellarg exception
 
-The exception means that your web space hoster has restricted access to the command `escapeshellarg`. Please ask your hoster to grant access to this commnd since it [is not dangerous](http://stackoverflow.com/questions/23866753/is-escapeshellarg-safe-enough#answer-23867545). Unfortunately this command is part of a third party package, Symfony. Therefore we cannot simply create a work-around.
+The exception means that your web space hoster has restricted access to the command `escapeshellarg`. Please ask your hoster to grant access to this commnd since [it is not dangerous](http://stackoverflow.com/questions/23866753/is-escapeshellarg-safe-enough#answer-23867545). Unfortunately this command is part of a third party package, Symfony. Therefore we cannot simply create a workaround.
 
 ## Register globals exception
 
