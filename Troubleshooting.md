@@ -4,6 +4,8 @@ This chapter deals with solutions for common errors and issues.
 
 The exception means that your web space hoster has restricted access to the command `escapeshellarg`. Please ask your hoster to grant access to this commnd since [it is not dangerous](http://stackoverflow.com/questions/23866753/is-escapeshellarg-safe-enough#answer-23867545). Unfortunately this command is part of a third party package, Symfony. Therefore we cannot simply create a workaround.
 
+(Linked to: [issue 50](https://github.com/Contentify/Contentify/issues/50) )
+
 ## Register globals exception
 
 If a "Directive 'register_globals' is no longer available in PHP. If this exception is thrown please check your `php.ini`. Make sure `register_globals` is set to `off`.
