@@ -4,7 +4,7 @@ Contentify 2 introduces an important new feature: Themes. Your website can have 
 
 ## Creating Themes
 
-Themes are [modules](Modules). Modules with some sugar, but still modules. The only differ in very few things:
+Themes are [modules](Modules). Modules with some sugar, but still modules. They only differ in very few things:
 
 * The name of the module has to end with "Theme". For example: "DragonTheme"
 * Its `module.json` config file has to have an attribute with the name `theme` and the value `true`: `"theme": true`
