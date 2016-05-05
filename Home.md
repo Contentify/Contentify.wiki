@@ -23,6 +23,7 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 * [Conventions](Conventions)
 * [Website Development](Website Development)
 * [Creating Layouts](Creating Layouts)
+* [Themes](Themes)
 * [Built-In Modules](Built-In Modules)
 * [Helper Functions](Helper Functions)
 
