@@ -19,4 +19,4 @@ If you want to create a new theme we recommnd that you copy & paste the folder o
         ], $this->namespace);
     }
 
-That's it! Rembemer that you can publish any type of files (JavaScript, images...) in the same way. Remember that themes are modules! You can add controllers, [widgets](Widgets), classes... whatever kind of additional PHP code you might need, it's easy to add it to your theme!
+That's it! Remember that you can publish any type of files (JavaScript, images...) in the same way. Remember that themes are modules! You can add controllers, [widgets](Widgets), classes... whatever kind of additional PHP code you might need, it's easy to add it to your theme!
