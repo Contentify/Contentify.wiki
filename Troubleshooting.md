@@ -45,3 +45,7 @@ If a "foreign key constraint fails" exception is thrown, check if Eloquent is tr
 ## PHP: maximum function nesting level reached
 
 The exception (e. g. "Maximum function nesting level of '100' reached, aborting!") is caused by XDebug. It's not a bug of Laravel or the CMS. Open your `php.ini` and change (or add if it does not exist) `xdebug.max_nesting_level` to a value higher than 100, for instance 512 (that's what [Laravel Homestead](https://github.com/laravel/settler/blob/master/scripts/provision.sh#L125) uses), or update XDebug since it uses a higher default value in newer versions.
+
+## Time / date problems
+
+Navigate to your website. Login and go to the admin backend. In the dashboard, click on "Config". Then click on the diagnostics button. Make sure the PHP server timezone (`PHP.date.timezone`) matches with the timezone of the CMS (`App.timezone`). The timezone of the CMS is UTC by default. If it differs from the timezone of your server strange things might happen. Here is a list of supported timezones: [PHP Docs](http://php.net/manual/en/timezones.php)
