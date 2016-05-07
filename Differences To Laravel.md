@@ -44,7 +44,7 @@ To delete a config value from the database, call `delete`:
 
 ## Pagination
 
-**Attention: This is not true for Contentify 2.0 since it uses Laravel 5.2. In Laravel 5.2 you do *NOT* need to call the** `setPath` **method!**
+**Attention: This is not true for Contentify 2 since it uses Laravel 5.2. In Laravel 5.2 you do *NOT* need to call the** `setPath` **method!**
 
 Per default, Laravel creates pagination routes such as `http://localhost/contentify/?page=2`. This may cause troubles on some servers - for example, XAMPP on Windows. Therefore we prefer to create URLs without a trailig slash: `http://localhost/contentify?page=2`. Unfortunately we have to manually call the `setPath` method on Eloquent models to change the URL:
 
@@ -54,6 +54,6 @@ Per default, Laravel creates pagination routes such as `http://localhost/content
 
 ## Translation
 
-**Attention: This is only valid for Contentify 2.0 since it uses Laravel 5.2!**
+**Attention: This is only valid for Contentify 2 since it uses Laravel 5.2!**
 
 You can use placeholders in language lines. The [Laravel docs]() say that "if your place-holder contains all capital letters, or only has its first letter capitalized, the translated value will be capitalized accordingly". This has been introduced with Laravel 5.2 and it collides with a shortcut that is used a lot in Contentify's code. Therefore we have disabled capitalization.
