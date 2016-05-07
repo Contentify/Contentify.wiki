@@ -51,3 +51,9 @@ Per default, Laravel creates pagination routes such as `http://localhost/content
     Video::paginate($perPage)->setPath(Request::url());
 
 > If you create an instance of `Contentify\LengthAwarePaginator` on your own you do _not_ need to call this method.
+
+## Translation
+
+**Attention: This is only valid for Contentify 2.0 since it uses Laravel 5.2!**
+
+You can use placeholders in language lines. The [Laravel docs]() say that "if your place-holder contains all capital letters, or only has its first letter capitalized, the translated value will be capitalized accordingly". This has been introduced with Laravel 5.2 and it collides with a shortcut that is used a lot in Contentify's code. Therefore we have disabled capitalization.
