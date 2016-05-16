@@ -40,3 +40,11 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 * [JavaScript](JavaScript)
 * [Optimization](Optimization)
 * [Going Live](Going Live)
+
+***
+
+## Special Thanks
+
+These persons added a notable contribution to the CMS:
+
+* @krysennn French translation
