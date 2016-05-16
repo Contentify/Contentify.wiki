@@ -47,4 +47,4 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 
 These persons added a notable contribution to the CMS:
 
-* @krysennn French translation
+* *krysennn*: French translation
