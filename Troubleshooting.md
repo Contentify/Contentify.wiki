@@ -28,7 +28,7 @@ If PHP cancels the database setup with a "Maximum execution time of 30 seconds e
 
 ## The website is slow
 
-Try to disable those modules your websites does not use. Open the `app/Modules/ModuleName/module.json` of each of those modules and set the `enabled`property to `false`. Then clear the application cache: `php artisan cache:clear`
+Try to disable those modules your websites does not use. Open the `app/Modules/ModuleName/module.json` of each of those modules and set the `enabled` property to `false`. Then clear the application cache: `php artisan cache:clear`
 
 ## I can't use route caching
 
