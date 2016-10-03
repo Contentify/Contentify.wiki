@@ -49,3 +49,7 @@ The exception (e. g. "Maximum function nesting level of '100' reached, aborting!
 ## Time / date problems
 
 Navigate to your website. Login and go to the admin backend. In the dashboard, click on "Config". Then click on the diagnostics button. Make sure the PHP server timezone (`PHP.date.timezone`) matches with the timezone of the CMS (`App.timezone`). The timezone of the CMS is UTC by default. If it differs from the timezone of your server strange things might happen. Here is a list of supported timezones: [PHP Docs](http://php.net/manual/en/timezones.php)
+
+## Installation: Error message "FatalErrorException in Migrator.php"
+
+Something is wrong with your migration table. Usually the name of this table is `migrations`. Trucnate or delete it manually, then repeat the installation.
