@@ -23,7 +23,7 @@ If the value of a form field is not saved check if the name of the field is list
 If PHP cancels the database setup with a "Maximum execution time of 30 seconds exceeded" exception this means creating the database is too time-consuming. Unfortunately creating the database is **very** time-consuming. If it's running on systems with little computing power the script can exceed the execution time limit. There are two solutions:
 
 * Try to increase the excution time: Open the `php.ini` config file and set [max_execution_time](http://php.net/manual/de/info.configuration.php#ini.max-execution-time) to an appropriate value (or simply set it to 0).
-* Use one the link below that brings you to a gist with an SQL dump file with a database that's ready for use. Import this file, for example with [phpMyAdmin](http://www.phpmyadmin.net/).
+* Use the link below that brings you to a gist with an SQL dump file with a database that's ready for use. Import this file, for example with [phpMyAdmin](http://www.phpmyadmin.net/).
     * v1.2.0: https://gist.github.com/chriskonnertz/77cee70e7599e48872ffd98b6d9ec4ab
 
 ## The website is slow
