@@ -52,4 +52,4 @@ Navigate to your website. Login and go to the admin backend. In the dashboard, c
 
 ## Installation: Error message "FatalErrorException in Migrator.php"
 
-Something is wrong with your migration table. Usually the name of this table is `migrations`. Trucnate or delete it manually, then repeat the installation.
+Something is wrong with your migration table. Usually the name of this table is `migrations`. Truncate or delete it manually, then repeat the installation.
