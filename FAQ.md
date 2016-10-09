@@ -1,6 +1,6 @@
 ## Does this CMS run with PHP 7?
 
-Not tested for Contentify 1.x. Contentify 2 has [some problems](https://github.com/Contentify/Contentify/issues/68) with PHP 7.
+Yes it should work. It has not been tested very well but so far there are no problems.
 
 ## Will you update to Laravel 5.3?
 
