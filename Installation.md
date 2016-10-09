@@ -9,7 +9,7 @@ You will also need a MySQL Database and it's recommended to activate Apache's mo
 
 We strongly recommend to use webspace that you can configure. You should be able to create vhosts at least. And there is a command-line interface called [Artisan](http://laravel.com/docs/artisan). You should ensure you can run it. With Artisan you are able to [activate maintenance mode](http://laravel.com/docs/configuration#maintenance-mode).
 
-We have added a simple script named `install.php` that checks the requirements mentioned before. We recommend to run it once before starting the actual installer, because the installer depends on the CMS and therefore won't even start if the requirements are not fulfilled.
+We have added a simple script named `install.php` (in the `public` directory) that checks the requirements mentioned before. We recommend to run it once before starting the actual installer, because the installer depends on the CMS and therefore won't even start if the requirements are not fulfilled.
 
 # Hosting
 
@@ -20,11 +20,11 @@ If you do not have a hosting service so far or it does not meet the requirements
 * Run: `wget http://contentify.org/share/install.sh` 
 * Then: `sudo bash install.sh`
 
-> Video tutorial: [Watch on YouTube](https://youtu.be/-DZpdQ7XoIo)
+> There is a video tutorial about the installation: [Watch it on YouTube](https://youtu.be/-DZpdQ7XoIo)
 
 # Install Missing PHP Extensions
 
-If PHP extensions are missing, you have to install them. The CMS cannot run without them being installed. Unfortunately installing PHP extesion can be exhausting. Therefore here are some hints.
+If [PHP extensions](#server-requirements) are missing, you have to install them. The CMS cannot run without them being installed. Unfortunately installing PHP extesion can be exhausting. Therefore here are some hints.
 
 The first step on your Windows environment is to open `php\php.ini` (if you are using XAMPP it's `<xammp>\php\php.ini`) and to search for the name of the extension like so: `;extension=php_fileinfo.dll` If you find this line remove the semicolon to activate the extension. If you don't find it, you need to download the extension first and then add it to the `php.ini`. Here is a guide for MCrypt: [Link](http://www.myoddweb.com/2010/11/18/install-mcrypt-for-php-on-windows/)
 
