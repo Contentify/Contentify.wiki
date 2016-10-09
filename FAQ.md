@@ -8,7 +8,9 @@ Yes. With Contentify 2.1 or higher. Please note that Laravel 5.3 expects PHP 5.6
 
 ## Does this CMS provide a tournament module?
 
-Yes an no. Yes, it has a simple tournament module but that's only to manage information _about_ tournaments. No, it does not have a module that allows you to create tournaments and users to take part in them. Creating a whole tournament module is a huge challenge and there is no plan to do this now or in the future.
+Yes an no. Yes, it has a simple tournament module but that's only to manage information _about_ tournaments. No, it does not have a module that allows you to create tournaments and users to take part in them. 
+
+> UPDATE: Contentify 2 will habe a tournament module!
 
 ## Does this CMS use a frontend framework?
 
