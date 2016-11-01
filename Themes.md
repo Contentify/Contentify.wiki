@@ -20,3 +20,5 @@ If you want to create a new theme we recommnd that you copy & paste the folder o
     }
 
 That's it! Remember that you can publish any type of files (JavaScript, images...) in the same way. Remember that themes are modules! You can add controllers, [widgets](Widgets), classes... whatever kind of additional PHP code you might need, it's easy to add it to your theme!
+
+To make developing themes more convenient the default themes have a `gruntfile.js` in their `Resources` directory. It compiles the `Resources/Assets/less/*.less` files to `.css` files in the `<theme>/Resource/Assets/css` directory and in the `<cms>/public/css` directory. To use Grunt, you havew to install Node.js and the Grunt plugin. Afterwards you can open a console, switch to the `<theme>/Resource` directory and type the `grunt` command to run the `gruntfile.js` script.
