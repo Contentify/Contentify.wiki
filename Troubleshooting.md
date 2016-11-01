@@ -58,5 +58,4 @@ Something is wrong with your migration table. Usually the name of this table is 
 
 Make sure you PHP's GD lib is installed: Login to your website, go to the admin interface, then in the navigation go to "website" and then to "settings". Click on "PHP Info" and search for "GD Support". If you cannot find this string, GD lib is not installed. 
 
-If you use PHP 5 with Ubuntu you can install it with this console command: 
-`sudo apt-get install php5-gd`
+If you use PHP 5 with Ubuntu you can install it with this console command: `sudo apt-get install php5-gd`
