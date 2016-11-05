@@ -36,6 +36,14 @@ There is no plan to extend language support. Contentify supports multiple interf
 
 There are a lot of possible (fav)icons you may want to generate. If you have NodeJS and NPM installed, the [favicons](https://www.npmjs.com/package/favicons) package might help you out.
 
+## How can I embed Twitch Streams?
+
+Contentfiy has a module called `Streams` that supports the embedment of live streams. Twitch is on of the streaming platforms that are supported out-of-the-box. Unfortunately, Twitch decided at the 5th of May 2016 to [enforce the use of an API key](https://blog.twitch.tv/client-id-required-for-kraken-api-calls-afbb8e95f84) for requests to their API (called "Kraken"). Since then Contentify cannot connect to Kraken without _you_ setting up an API key. Sorry for the inconvenience - but please blame Twitch, not us. There is no work-around, you have to tell the CMS your Twitch key. These are the steps:
+
+* Create a Twitch account or log in if you already have one
+* [Register a new application](https://www.twitch.tv/kraken/oauth2/clients/new). Then copy the value of the field "Client-ID". This is your Twitch API key.
+* Go to your Contentify website, log in, go to the admin interface, then go to the settings module and insert the key in the "Twitch API Key" field.
+
 ## How can I use Google ReCAPTCHA instead of the default captcha?
 
 Please follow these instructions:
