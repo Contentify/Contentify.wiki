@@ -17,8 +17,8 @@ If you do not have a hosting service so far or it does not meet the requirements
 
 * Create a new droplet with Ubuntu. Choose to install the LAMP (Linux, Apache, MySQL and PHP) stack.
 * Connect to your server using an SSH client (e. g. [PuTTY](http://www.putty.org) for Windows)
-* Download the script: `wget http://contentify.org/share/install.sh` (`install2.sh`for Contentify 2)
-* Run the script: `sudo bash install.sh` (`install2.sh`for Contentify 2)
+* Download the script: `wget http://contentify.org/share/install.sh`
+* Run the script: `sudo bash install.sh`
 
 > There is a video tutorial about the installation: [Watch it on YouTube](https://youtu.be/-DZpdQ7XoIo)
 
