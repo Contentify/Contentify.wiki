@@ -36,7 +36,7 @@ Download the Contentify core files from one of the official sources. For example
 
 # Configuration
 
-Config files live in te `config` directory. Important config files are:
+Config files live in the `config` directory. Important config files are:
 
 * *app.php*: Application settings such as title and encryption key
 * *database.php*: Database settings such as connection setup. It's recommended to set `utf8_unicode_ci` as collation when you create the database. `utf8_general_ci` will work but [sorting will be inaccurate](http://stackoverflow.com/questions/766809/whats-the-difference-between-utf8-general-ci-and-utf8-unicode-ci#766996). NOTE: The database connection settings are stored in `storage/app/database.ini`. The installer will ask your for these settings and write them to this file.
