@@ -17,8 +17,8 @@ If you do not have a hosting service so far or it does not meet the requirements
 
 * Create a new droplet with Ubuntu. Choose to install the LAMP (Linux, Apache, MySQL and PHP) stack.
 * Connect to your server using an SSH client (e. g. [PuTTY](http://www.putty.org) for Windows)
-* Run: `wget http://contentify.org/share/install.sh` 
-* Then: `sudo bash install.sh`
+* Download the script: `wget http://contentify.org/share/install.sh` (`install2.sh`for Contentify 2)
+* Run the script: `sudo bash install.sh` (`install2.sh`for Contentify 2)
 
 > There is a video tutorial about the installation: [Watch it on YouTube](https://youtu.be/-DZpdQ7XoIo)
 
@@ -26,9 +26,9 @@ If you do not have a hosting service so far or it does not meet the requirements
 
 If [PHP extensions](#server-requirements) are missing, you have to install them. The CMS cannot run without them being installed. Unfortunately installing PHP extensions can be a challenge. Therefore here are some hints.
 
-The first step on your Windows environment is to open `php\php.ini` (if you are using XAMPP it's `<xammp>\php\php.ini`) and to search for the name of the extension like so: `;extension=php_fileinfo.dll` If you find this line remove the semicolon to activate the extension. If you don't find it, you need to download the extension first and then add it to the `php.ini`. Here is a guide for MCrypt: [Link](http://www.myoddweb.com/2010/11/18/install-mcrypt-for-php-on-windows/)
+The first step on your Windows environment is to open `php\php.ini` (if you are using XAMPP it's `<xammp>\php\php.ini`) and to search for the name of the extension like so: `;extension=php_fileinfo.dll` If you find this line remove the semicolon to activate the extension. If you don't find it, you need to download the extension first and then add it to the `php.ini`. 
 
-On Linux-based environments it depends on your distribution. On Ubuntu try `sudo php5enmod mcrypt` to install MCrypt.
+On Linux-based environments it depends on your distribution. Perhaps you are able to install the mod via `apt-get`.
 
 # Get Contentify
 
