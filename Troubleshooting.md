@@ -38,6 +38,12 @@ If you use PHP 5 with Ubuntu you can install it with this console command: `sudo
 
 If the value of a form field is not saved check if the name of the field is listed in the `fillable` array of the model.
 
+## Issues with modules
+
+When you add a new module, you have to run this console command: `php artisan module:optimize`
+
+Read more about it [in this issue](https://github.com/Contentify/Contentify/issues/101) and [this release notes](https://github.com/caffeinated/modules/releases/tag/v3.0).
+
 ## The website is slow
 
 Try to disable those modules your websites does not use. Open the `app/Modules/ModuleName/module.json` of each of those modules and set the `enabled` property to `false`. Then clear the application cache: `php artisan cache:clear`
