@@ -10,7 +10,8 @@ If PHP cancels the database setup with a "Maximum execution time of 30 seconds e
 
 * Try to increase the excution time: Open the `php.ini` config file and set [max_execution_time](http://php.net/manual/de/info.configuration.php#ini.max-execution-time) to an appropriate value (or simply set it to 0).
 * Use the link below that brings you to a gist with an SQL dump file with a database that's ready for use. Import this file, for example with [phpMyAdmin](http://www.phpmyadmin.net/).
-    * v1.2.0: https://gist.github.com/chriskonnertz/77cee70e7599e48872ffd98b6d9ec4ab
+    * v2.0: https://gist.github.com/chriskonnertz/197f6fe17c260c99447d06974223532c
+    * v1.2: https://gist.github.com/chriskonnertz/77cee70e7599e48872ffd98b6d9ec4ab
 
 ## PHP: maximum function nesting level reached
 
