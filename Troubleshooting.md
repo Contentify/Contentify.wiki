@@ -41,7 +41,7 @@ If the value of a form field is not saved check if the name of the field is list
 
 ## Issues with modules
 
-When you add a new module, you have to run this console command: `php artisan module:optimize`
+When you add a new module in Contentify 2, you have to run this console command: `php artisan module:optimize`
 
 Read more about it [in this issue](https://github.com/Contentify/Contentify/issues/101) and [this release notes](https://github.com/caffeinated/modules/releases/tag/v3.0).
 
