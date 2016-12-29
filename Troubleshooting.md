@@ -1,4 +1,4 @@
-This chapter deals with solutions for common errors and issues.
+This chapter deals with solutions for known errors and issues.
 
 ## Installation: Error message "FatalErrorException in Migrator.php"
 
