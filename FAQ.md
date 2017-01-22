@@ -19,7 +19,9 @@ No, it does not use a frontend framework such as AngularJS. It uses jQuery and a
 ## How can I clear the cache?
 
 You have two options:
+
 1. Via console (terminal or SSH). Switch to the Contentify directory, then execute `php artisan cache:clear`.
+
 2. Manually. Delete all files and directories in `storage/framework/cache`, `storage/framework/sessions` and `storage/framework/views`.
 
 ## How can I fight spambots?
