@@ -6,12 +6,6 @@ Yes it should work. It has not been tested very well but so far there are no pro
 
 Yes. With Contentify 2.1 or higher. Please note that Laravel 5.3 expects PHP 5.6 or 7.0.
 
-## Does this CMS provide a tournament module?
-
-Yes an no. Yes, it has a simple tournament module but that's only to manage information _about_ tournaments. No, it does not have a module that allows you to create tournaments and users to take part in them. 
-
-> UPDATE: Contentify 2 has a tournament module!
-
 ## Does this CMS use a frontend framework?
 
 No, it does not use a frontend framework such as AngularJS. It uses jQuery and a library with some helper functions.
