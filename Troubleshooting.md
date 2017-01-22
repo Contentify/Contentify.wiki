@@ -1,4 +1,57 @@
-This chapter deals with solutions for common errors and issues.
+This chapter deals with solutions for known errors and issues.
+
+## Installation: Error message "FatalErrorException in Migrator.php"
+
+Something is wrong with your migration table. Usually the name of this table is `migrations`. Truncate or delete it manually, then repeat the installation. If it still does not work, delete all database tables of Contentify, then repeat the installation.
+
+## Installation: execution time exceeded
+
+If PHP cancels the database setup with a "Maximum execution time of 30 seconds exceeded" exception this means creating the database is too time-consuming. Unfortunately creating the database is **very** time-consuming. If it's running on systems with little computing power the script can exceed the execution time limit. There are two solutions:
+
+* Try to increase the excution time: Open the `php.ini` config file and set [max_execution_time](http://php.net/manual/de/info.configuration.php#ini.max-execution-time) to an appropriate value (or simply set it to 0).
+* Use the link below that brings you to a gist with an SQL dump file with a database that's ready for use. Import this file, for example with [phpMyAdmin](http://www.phpmyadmin.net/).
+    * v2.0: https://gist.github.com/chriskonnertz/197f6fe17c260c99447d06974223532c
+    * v1.2: https://gist.github.com/chriskonnertz/77cee70e7599e48872ffd98b6d9ec4ab
+
+## PHP: maximum function nesting level reached
+
+The exception (e. g. "Maximum function nesting level of '100' reached, aborting!") is caused by XDebug. It's not a bug of Laravel or the CMS. Open your `php.ini` and change (or add if it does not exist) `xdebug.max_nesting_level` to a value higher than 100, for instance 512 (that's what [Laravel Homestead](https://github.com/laravel/settler/blob/master/scripts/provision.sh#L125) uses), or update XDebug since it uses a higher default value in newer versions.
+
+## CSRF token missmatch exception
+
+Make sure the `upload_max_filesize` PHP config value is set to a value that matches the size of the file you try to upload. Also ensure `upload_max_filesize` is not higher than `post_max_size`. If so, open the `php.ini` and set both value to the same value that at least has the same size as the size of your upload.
+
+## Time / date problems
+
+Navigate to your website. Login and go to the admin backend. In the dashboard, click on "Config". Then click on the diagnostics button. Make sure the PHP server timezone (`PHP.date.timezone`) matches with the timezone of the CMS (`App.timezone`). The timezone of the CMS is UTC by default. If it differs from the timezone of your server strange things might happen. Here is a list of supported timezones: [PHP Docs](http://php.net/manual/en/timezones.php)
+
+## MySQL: foreign key constraint fails
+
+If a "foreign key constraint fails" exception is thrown, check if Eloquent is trieing to set the value of an attribute that is a foreign key to "" (empty string) instead of `null`. For example `<select>` elements may return an empty string to signalize `null`. But Eloquent does not convert it to  `null` automatically. Create a [mutator](http://laravel.com/docs/5.1/eloquent-mutators) to solve the problem. Example: [Stack Overflow link](http://stackoverflow.com/questions/23450953/laravel-nullable-foreign-keys#23451155)
+
+## Captcha image not displayed
+
+Make sure you PHP's GD lib is installed: Login to your website, go to the admin interface, then in the navigation go to "website" and then to "settings". Click on "PHP Info" and search for "GD Support". If you cannot find this string, GD lib is not installed. 
+
+If you use PHP 5 with Ubuntu you can install it with this console command: `sudo apt-get install php5-gd`
+
+## Form field value not saved
+
+If the value of a form field is not saved check if the name of the field is listed in the `fillable` array of the model.
+
+## Issues with modules
+
+When you add a new module in Contentify 2, you have to run this console command: `php artisan module:optimize`
+
+Read more about it [in this issue](https://github.com/Contentify/Contentify/issues/101) and [this release notes](https://github.com/caffeinated/modules/releases/tag/v3.0).
+
+## The website is slow
+
+Try to disable those modules your websites does not use. Open the `app/Modules/ModuleName/module.json` of each of those modules and set the `enabled` property to `false`. Then clear the application cache: `php artisan cache:clear`
+
+## I can't use route caching
+
+True. That's a limitation of the Laravel framework. It can only cache controller based routes, but the CMS uses global Closure routes as well. The good news is, it does not matter. Research has shown that activating the route cache (after temporarily removing the Closure routes) does not speed up the execution time.
 
 ## escapeshellarg exception
 
@@ -13,49 +66,3 @@ If a "Directive 'register_globals' is no longer available in PHP. If this except
 ## Route not found
 
 If a `NotFoundHttpException` is thrown please check that there is no unkown class and you did not miss to update the autoloader. The `php composer.phar dumpautoload` console command refreshes the autoloading classmap for classes that cannot be loaded via PSR-4 autloading.
-
-## Form field value not saved
-
-If the value of a form field is not saved check if the name of the field is listed in the `fillable` array of the model.
-
-## Installation: execution time exceeded
-
-If PHP cancels the database setup with a "Maximum execution time of 30 seconds exceeded" exception this means creating the database is too time-consuming. Unfortunately creating the database is **very** time-consuming. If it's running on systems with little computing power the script can exceed the execution time limit. There are two solutions:
-
-* Try to increase the excution time: Open the `php.ini` config file and set [max_execution_time](http://php.net/manual/de/info.configuration.php#ini.max-execution-time) to an appropriate value (or simply set it to 0).
-* Use the link below that brings you to a gist with an SQL dump file with a database that's ready for use. Import this file, for example with [phpMyAdmin](http://www.phpmyadmin.net/).
-    * v1.2.0: https://gist.github.com/chriskonnertz/77cee70e7599e48872ffd98b6d9ec4ab
-
-## The website is slow
-
-Try to disable those modules your websites does not use. Open the `app/Modules/ModuleName/module.json` of each of those modules and set the `enabled` property to `false`. Then clear the application cache: `php artisan cache:clear`
-
-## I can't use route caching
-
-True. That's a limitation of the Laravel framework. It can only cache controller based routes, but the CMS uses global Closure routes as well. The good news is, it does not matter. Research has shown that activating the route cache (after temporarily removing the Closure routes) does not speed up the execution time.
-
-## CSRF token missmatch exception
-
-Make sure the `upload_max_filesize` PHP config value is set to a value that matches the size of the file you try to upload. Also ensure `upload_max_filesize` is not higher than `post_max_size`. If so, open the `php.ini` and set both value to the same value that at least has the same size as the size of your upload.
-
-## MySQL: foreign key constraint fails
-
-If a "foreign key constraint fails" exception is thrown, check if Eloquent is trieing to set the value of an attribute that is a foreign key to "" (empty string) instead of `null`. For example `<select>` elements may return an empty string to signalize `null`. But Eloquent does not convert it to  `null` automatically. Create a [mutator](http://laravel.com/docs/5.1/eloquent-mutators) to solve the problem. Example: [Stack Overflow link](http://stackoverflow.com/questions/23450953/laravel-nullable-foreign-keys#23451155)
-
-## PHP: maximum function nesting level reached
-
-The exception (e. g. "Maximum function nesting level of '100' reached, aborting!") is caused by XDebug. It's not a bug of Laravel or the CMS. Open your `php.ini` and change (or add if it does not exist) `xdebug.max_nesting_level` to a value higher than 100, for instance 512 (that's what [Laravel Homestead](https://github.com/laravel/settler/blob/master/scripts/provision.sh#L125) uses), or update XDebug since it uses a higher default value in newer versions.
-
-## Time / date problems
-
-Navigate to your website. Login and go to the admin backend. In the dashboard, click on "Config". Then click on the diagnostics button. Make sure the PHP server timezone (`PHP.date.timezone`) matches with the timezone of the CMS (`App.timezone`). The timezone of the CMS is UTC by default. If it differs from the timezone of your server strange things might happen. Here is a list of supported timezones: [PHP Docs](http://php.net/manual/en/timezones.php)
-
-## Installation: Error message "FatalErrorException in Migrator.php"
-
-Something is wrong with your migration table. Usually the name of this table is `migrations`. Truncate or delete it manually, then repeat the installation.
-
-## Captcha image not displayed
-
-Make sure you PHP's GD lib is installed: Login to your website, go to the admin interface, then in the navigation go to "website" and then to "settings". Click on "PHP Info" and search for "GD Support". If you cannot find this string, GD lib is not installed. 
-
-If you use PHP 5 with Ubuntu you can install it with this console command: `sudo apt-get install php5-gd`
