@@ -16,6 +16,12 @@ Yes an no. Yes, it has a simple tournament module but that's only to manage info
 
 No, it does not use a frontend framework such as AngularJS. It uses jQuery and a library with some helper functions.
 
+## How can I clear the cache?
+
+You have two options:
+1. Via console (terminal or SSH). Switch to the Contentify directory, then execute `php artisan cache:clear`.
+2. Manually. Delete all files and directories in `storage/framework/cache`, `storage/framework/sessions` and `storage/framework/views`.
+
 ## How can I fight spambots?
 
 Per default users that register are activated right away. You can change this behaviour: Open `app/Modules/Auth/Http/Controllers/RegistrationController.php` and set `AUTO_ACTIVATE` to false. If set to false, an admin has to activate new users manually. To activate a user, switch to the admin interface, open the users module page, find the user, click on the "edit" button and set the "activated" checkbox on true.
