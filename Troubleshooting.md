@@ -51,7 +51,7 @@ Try to disable those modules your websites does not use. Open the `app/Modules/M
 
 ## I can't use route caching
 
-True. That's a limitation of the Laravel framework. It can only cache controller based routes, but the CMS uses global Closure routes as well. The good news is, it does not matter. Research has shown that activating the route cache (after temporarily removing the Closure routes) does not speed up the execution time.
+True. That's a limitation of the Laravel framework. It can only cache controller based routes, but the CMS uses global Closure routes as well. The good news is, it does not matter. Our research has shown that activating the route cache (after temporarily removing the Closure routes) does not speed up the execution time.
 
 ## escapeshellarg exception
 
@@ -61,7 +61,7 @@ The exception means that your web space hoster has restricted access to the comm
 
 ## Register globals exception
 
-If a "Directive 'register_globals' is no longer available in PHP. If this exception is thrown please check your `php.ini`. Make sure `register_globals` is set to `off`.
+If a "Directive 'register_globals' is no longer available in PHP" exception is thrown please check your `php.ini`. Make sure `register_globals` is set to `off`.
 
 ## Route not found
 
