@@ -6,7 +6,7 @@ Welcome to the Contentify wiki!
 * [FAQ](FAQ)
 * [Troubleshooting](Troubleshooting)
 * [Laravel](Laravel)
-* [Website Development](Website Development)
+* [Website Development](Website-Development)
 
 Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) please!
 
