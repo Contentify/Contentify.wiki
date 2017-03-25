@@ -19,27 +19,27 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 ***
 
 * [Laravel](Laravel)
-* [Differences To Laravel](Differences To Laravel)
+* [Differences To Laravel](Differences-To-Laravel)
 * [Conventions](Conventions)
-* [Website Development](Website Development)
-* [Creating Layouts](Creating Layouts)
+* [Website Development](Website-Development)
+* [Creating Layouts](Creating-Layouts)
 * [Themes](Themes)
-* [Built-In Modules](Built-In Modules)
-* [Helper Functions](Helper Functions)
+* [Built-In Modules](Built-In-Modules)
+* [Helper Functions](Helper-Functions)
 
 ***
 
 * [Artisan](Artisan)
 * [Blade](Blade)
 * [Controllers](Controllers)
-* [Model Handler](Model Handler)
+* [Model Handler](Model-Handler)
 * [Modules](Modules)
-* [Module Routing](Module Routing)
+* [Module Routing](Module-Routing)
 * [Widgets](Widgets)
 * [Localisation](Localisation)
 * [JavaScript](JavaScript)
 * [Optimization](Optimization)
-* [Going Live](Going Live)
+* [Going Live](Going-Live)
 
 ***
 
