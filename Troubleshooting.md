@@ -4,6 +4,25 @@ This chapter deals with solutions for known errors and issues.
 
 Something is wrong with your migration table. Usually the name of this table is `migrations`. Truncate or delete it manually, then repeat the installation. If it still does not work, delete all database tables of Contentify, then repeat the installation.
 
+## Installation: What to do with the public folder?
+
+You have to create a `.htaccess` file and upload it to the root folder of Contentify (=th folder that containts the `public`folder). This has to be the content of this file:
+
+```
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^domain-name.com$ [NC,OR]
+RewriteCond %{HTTP_HOST} ^www.domain-name.com$
+RewriteCond %{REQUEST_URI} !public/
+RewriteRule (.*) /public/$1 [L]
+```
+
+Replace the following 2 strings:
+
+* domain-name.com - Insert your own domain name
+* folder - Type the name of the sub-folder which has the test/development website
+
+_Thank you @batafly5 for this hint_
+
 ## Installation: execution time exceeded
 
 If PHP cancels the database setup with a "Maximum execution time of 30 seconds exceeded" exception this means creating the database is too time-consuming. Unfortunately creating the database is **very** time-consuming. If it's running on systems with little computing power the script can exceed the execution time limit. There are two solutions:
