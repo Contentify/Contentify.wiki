@@ -6,7 +6,7 @@ Something is wrong with your migration table. Usually the name of this table is 
 
 ## Installation: What to do with the public folder?
 
-You have to create a `.htaccess` file and upload it to the root folder of Contentify (=th folder that containts the `public`folder). This has to be the content of this file:
+You have to create a `.htaccess` file and upload it to the root folder of Contentify (=the folder that containts the `public`folder). This has to be the content of this file:
 
 ```
 RewriteEngine on
