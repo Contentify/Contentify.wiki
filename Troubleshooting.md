@@ -2,7 +2,7 @@ This chapter deals with solutions for known errors and issues.
 
 ## Installation: Error message "FatalErrorException in Migrator.php"
 
-Something is wrong with your migration table. Usually the name of this table is `migrations`. Truncate or delete it manually, then repeat the installation. If it still does not work, delete all database tables of Contentify, then repeat the installation.
+No worries if this happens when trying to reinstall Contentify. Something is wrong with your migration table. Usually the name of this table is `migrations`. Truncate or delete it manually, then repeat the installation. If it still does not work, delete all database tables of Contentify, then repeat the installation.
 
 ## Installation: What to do with the public folder?
 
