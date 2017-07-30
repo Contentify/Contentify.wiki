@@ -1,5 +1,12 @@
 Modules are Laravel packages with some sugar. If you prefer pure packages there is no reason why you shouldn't use them over modules. But modules have advantages too. They are easier to create and they may have an installer. Internally a package called [Caffeinated Modules](https://github.com/caffeinated/modules) implements the module support.
 
+## Installing New Modules
+
+1. Copy and paste the folder of the module to `app/Modules`.
+2. Delete this file: `storage/app/modules.json` This file is a cache file  with infos about the modules and it needs to be refreshed. When you delete it, it will be re-generated automatically.
+3. Clear the cache to see new entries in the navigation of the backend. The easiest way is to delete all folders in `storage/framework/cache`.
+4. Go to the backend, "Website", "Modules" and find out if the modules needs to be installed (plus button in the "Actions" column). If so, install it.
+
 ## Module Files
 
 Modules live in their own folders in `app/Modules`. Example folder structure:
