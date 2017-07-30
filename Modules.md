@@ -110,3 +110,7 @@ If the return values is not a boolean it will be added to the page output. You m
 Did you notice the `nextStep` method? This is a method provided by the base class. Its a helper and returns the URL of the "next step" of the current installation. If passed to a view its possible to create a link the user has to click to proceed to the next step.
 
 To start the installation open the "modules" module in the backend. It will display an install button near to modules that have an installer.
+
+### Module Permissions
+
+Accessing a backend module always needs privileges. They are stored in the `roles` table in the database. For default modules they are added during the installation of the CMS but of course that is not the case for a new module. One way to deal with this is to add an installer to the module. The "Example" module shows an example for such an installer: `app/Modules/Example/Installer.php` You can just copy it and change the namespace. Installation should be available then and automatically add permissions for super-admins. If you want to set more detailed permissions you can use the `extraPermissions` property wich is inherited from the `Contentify/ModuleInstaller` class. See: [contentify/ModuleInstaller.php](contentify/ModuleInstaller.php#L36)
