@@ -1,4 +1,4 @@
-Modules are Laravel packages with some sugar. If you prefer pure packages there is no reason why you shouldn't use them over modules. But modules have advantages too. They are easier to create and they may have an installer. Internaly a package called [Caffeinated Modules](https://github.com/caffeinated/modules) implements the module support.
+Modules are Laravel packages with some sugar. If you prefer pure packages there is no reason why you shouldn't use them over modules. But modules have advantages too. They are easier to create and they may have an installer. Internally a package called [Caffeinated Modules](https://github.com/caffeinated/modules) implements the module support.
 
 ## Module Files
 
