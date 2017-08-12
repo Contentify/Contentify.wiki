@@ -1,6 +1,6 @@
 ## Does this CMS run with PHP 7?
 
-Yes it should work. It has not been tested very well but so far there are no problems.
+Yes it does.
 
 ## Will you update to Laravel 5.3?
 
