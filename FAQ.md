@@ -4,9 +4,11 @@ Yes it should work. It has not been tested very well but so far there are no pro
 
 ## Will you update to Laravel 5.3?
 
-Yes. With Contentify 2.1 or higher. Please note that Laravel 5.3 expects PHP 5.6 or 7.0.
+Yes. With Contentify 2.2 (which is currently in development). Please note that Laravel 5.3 expects PHP 5.6 or 7.0.
 
-> *UPDATE*: Won't happen before Contentify 2.2.
+## Will you update to Laravel 5.4?
+
+Very likely. But that's not a point on the roadmap yet.
 
 ## Does this CMS use a frontend framework?
 
