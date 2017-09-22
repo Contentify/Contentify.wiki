@@ -6,7 +6,7 @@ No worries if this happens when trying to reinstall Contentify. Something is wro
 
 ## Installation: What to do with the public folder?
 
-You have to create a `.htaccess` file and upload it to the root folder of Contentify (=the folder that containts the `public`folder). This has to be the content of this file:
+Set it as the document root in your Apache configuration. If this is not poossible you have to create a `.htaccess` file and upload it to the root folder of Contentify (=the folder that containts the `public`folder). This has to be the content of this file:
 
 ```
 RewriteEngine on
