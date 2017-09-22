@@ -8,7 +8,7 @@ No worries if this happens when trying to reinstall Contentify. Something is wro
 
 Set it as the document root in your Apache configuration. Open your Apache config gile, usually `/etc/apache2/sites-available/000-default.conf` with a text editor such as Nano. You may install Nano via `sudo apt-get install nano`. Then find the line that sets the document root, usually it looks like this: `DocumentRoot /var/www/html` Now change the path to the path of the `public` directory, for example: `DocumentRoot /var/www/html/public`. Sve the file and restart the Apache server via `sudo service apache2 restart`.
 
-If this is not poossible - for example, because you are not allowed to change this setting - you have to create a `.htaccess` file and upload it to the root folder of Contentify (=the folder that containts the `public`folder). This has to be the content of this file:
+If this is not possible - for example, because you are not allowed to change this setting - you have to create a `.htaccess` file and upload it to the root folder of Contentify (=the folder that containts the `public`folder). This has to be the content of this file:
 
 ```
 RewriteEngine on
