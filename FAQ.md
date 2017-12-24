@@ -2,13 +2,9 @@
 
 Yes it does.
 
-## Will you update to Laravel 5.3?
-
-Yes. With Contentify 2.2 (which is currently in development). Please note that Laravel 5.3 expects PHP 5.6 or 7.0.
-
 ## Will you update to Laravel 5.4?
 
-Very likely. But that's not a point on the roadmap yet.
+Yes. Most likely with Contentify 2.3.
 
 ## Does this CMS use a frontend framework?
 
