@@ -50,3 +50,7 @@ Every video belongs to a provider. The only two default providers are `youtube` 
 ## Streams
 
 Streams - most likely hosted by [Twitch](http://twitch.tv/) or [Hitbox](http://hitbox.tv/) - usually tend to be online or offline and to have at least zero viewers. The `Streams` module can display such information but it needs to frequently update them. Therefore it adds a job to the jobs manager. This job will be executed each time when the job manager is triggered by a cron job and the job is not cooling down. Therefore you need to create a cron job if you want automated updates. Read more at the [GitHub page of the Jobs package](https://github.com/chriskonnertz/Jobs).
+
+## Navigations
+
+As an administrator you are able to create new navigations (=menus) in the backend. If you do so, you have to manually include these navigations to one or more templates. Probably you want to add it to the main template, so open `app/Modules/<ThemeName>/Resources/Views/layout.blade.php` with a text editor and add this code to an appropiate place: `@widget('Navigations::Navigation', ['id' => 123])` Do not forget to replace 123 with the actual ID of the navigation.
