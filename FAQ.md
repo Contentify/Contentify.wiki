@@ -6,9 +6,11 @@ Yes it does.
 
 Yes. Most likely with Contentify 2.3.
 
-## Does this CMS use a frontend framework?
+## I cannot find the `/public/install` directory
 
-No, it does not use a frontend framework such as AngularJS. It uses jQuery and a library with some helper functions.
+That's true - because it is not a real "physical" directory on your hard disk. It is just a route. It looks like a path to of a directory but actually it is not, it is just a URL that with help of a [.htaccess](https://github.com/Contentify/Contentify/blob/2.2/public/.htaccess) file is internally routed to a PHP controller script.
+
+If you cannot access this URL via a web browser than your server is not configurated correctly. When using Apache please make sure that URL rewriting is enabled. To activate mod_rewrite on a Debian destribution, execute `sudo a2enmod rewrite`. Sometimes you also have to allow the `.htaccess` file to override standard website configs.
 
 ## How can I clear the cache?
 
@@ -21,6 +23,10 @@ You have two options:
 ## How can I fight spambots?
 
 Per default users that register are activated right away. You can change this behaviour: Open `app/Modules/Auth/Http/Controllers/RegistrationController.php` and set `AUTO_ACTIVATE` to false. If set to false, an admin has to activate new users manually. To activate a user, switch to the admin interface, open the users module page, find the user, click on the "edit" button and set the "activated" checkbox on true.
+
+## Does this CMS use a frontend framework?
+
+No, it does not use a frontend framework such as AngularJS. It uses jQuery and a library with some helper functions.
 
 ## How can I add social logins?
 
