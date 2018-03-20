@@ -25,7 +25,7 @@ You have two options:
 1. Export the old database and import it in the new location
 2. Copy all files in the all location and paste them in the new location
 3. If necessary, edit the database connection details in `storage/app/database.ini`
-4. Check the directory permission (CHMOD 777)
+4. Check the directory permissions (CHMOD 777)
 5. Create the cron job
 6. Clear the cache
 
