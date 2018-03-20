@@ -20,6 +20,15 @@ You have two options:
 
 2. Manually. Delete all files and directories in `storage/framework/cache`, `storage/framework/sessions` and `storage/framework/views`.
 
+## How can I move the website to another location?
+
+1. Export the old database and import it in the new location
+2. Copy all files in the all location and paste them in the new location
+3. If necessary, edit the database connection details in `storage/app/database.ini`
+4. Check the directory permission (CHMOD 777)
+5. Create the cron job
+6. Clear the cache
+
 ## How can I fight spambots?
 
 Per default users that register are activated right away. You can change this behaviour: Open `app/Modules/Auth/Http/Controllers/RegistrationController.php` and set `AUTO_ACTIVATE` to false. If set to false, an admin has to activate new users manually. To activate a user, switch to the admin interface, open the users module page, find the user, click on the "edit" button and set the "activated" checkbox on true.
