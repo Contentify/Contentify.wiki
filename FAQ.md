@@ -20,6 +20,14 @@ You have two options:
 
 2. Manually. Delete all files and directories in `storage/framework/cache`, `storage/framework/sessions` and `storage/framework/views`.
 
+## How can I disable the debug mode?
+
+Open the file `config/app.php` wit h a text editor. Now find this code (typically in line 39):
+```
+    'debug' => env('APP_DEBUG', true),
+```
+Replace `true`with `false`.
+
 ## How can I move the website to another location?
 
 1. Export the old database and import it in the new location
