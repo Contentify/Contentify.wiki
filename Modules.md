@@ -14,7 +14,7 @@ Modules live in their own folders in `app/Modules`. Example folder structure:
     Http/
         Controllers/
             AdminGamesController.php
-        routes.php
+        web.php
     Providers/
         FriendsServiceProvider.php
         RouteServiceProvider.php
