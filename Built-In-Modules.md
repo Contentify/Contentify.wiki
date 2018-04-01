@@ -6,11 +6,11 @@ If you want to enhance your website with a real eyecatcher a slider is your meth
 
 `categoryId` is the ID of the corresponding slide category aka the slider. You may add multiple slider widgets to one view. The widget basically adds the `modules/slides/views/widget.blade.php` template to the parent template. That's where the jQuery slider plugin is instanciated, like so:
 
-	$('#slider{{ $categoryId }}').contentifySlider();
+    $('#slider{{ $categoryId }}').contentifySlider();
 
 It's possible to pass options to it - take a look at `libs/slider.js` for a complete list:
 
-	$('#slider{{ $categoryId }}').contentifySlider({ autoplay: false });
+    $('#slider{{ $categoryId }}').contentifySlider({ autoplay: false });
 
 The slider widget comes with a default CSS styling. Don't hesistate to make any changes you want to adapt the styling to your website. It's located in the `frontend.css` stylesheet at the `.slider` class. You probably want to set the slider's height to an appropriate value.
 
@@ -49,8 +49,16 @@ Every video belongs to a provider. The only two default providers are `youtube` 
 
 ## Streams
 
-Streams - most likely hosted by [Twitch](http://twitch.tv/) or [Hitbox](http://hitbox.tv/) - usually tend to be online or offline and to have at least zero viewers. The `Streams` module can display such information but it needs to frequently update them. Therefore it adds a job to the jobs manager. This job will be executed each time when the job manager is triggered by a cron job and the job is not cooling down. Therefore you need to create a cron job if you want automated updates. Read more at the [GitHub page of the Jobs package](https://github.com/chriskonnertz/Jobs).
+Streams - most likely hosted by [Twitch](http://twitch.tv/) or [Smashcast](http://smashcast.tv/) - usually tend to be online or offline and to have at least zero viewers. The `Streams` module can display such information but it needs to frequently update them. Therefore it adds a job to the jobs manager. This job will be executed each time when the job manager is triggered by a cron job and the job is not cooling down. Therefore you need to create a cron job if you want automated updates. Read more at the [GitHub page of the Jobs package](https://github.com/chriskonnertz/Jobs).
 
 ## Navigations
 
 As an administrator you are able to create new navigations (=menus) in the backend. If you do so, you have to manually include these navigations to one or more templates. Probably you want to add it to the main template, so open `app/Modules/<ThemeName>/Resources/Views/layout.blade.php` with a text editor and add this code to an appropiate place: `@widget('Navigations::Navigation', ['id' => 123])` Do not forget to replace 123 with the actual ID of the navigation.
+
+## Pages
+
+Pages are containers for rich-texts. There are three types of pages:
+
+- **Blog Post**: Also called "articles". They have a comment section.
+- **Page**: Similar to blog posts, but they do not have a comment section.
+- **Custom Content**: They are meant to be included somehwere else, for example you may use them as editor templates and add them to texts by clicking on the "insert template" button. You may also include them on your website with the help of the `Pages::Fragment` widget. This allows you to create parts of the website that can easily be modified in the backend.
