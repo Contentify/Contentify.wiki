@@ -1,4 +1,4 @@
-> You want to know how to develop modules? There is an own chapter about this topic!
+> You want to know how to develop modules? There is an own chapter about this topic: [Module Development](Module-Development)
 
 ## Slides
 
