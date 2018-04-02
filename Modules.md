@@ -64,3 +64,11 @@ Pages are containers for rich-texts. There are three types of pages:
 - **Blog Post**: Also called "articles". They have a comment section.
 - **Page**: Similar to blog posts, but they do not have a comment section.
 - **Custom Content**: They are meant to be included somehwere else, for example you may use them as editor templates and add them to texts by clicking on the "insert template" button. You may also include them on your website with the help of the `Pages::Fragment` widget. This allows you to create parts of the website that can easily be modified in the backend.
+
+## Shoutbox
+
+The `Shouts`module focuses on a single widget, the shout box widget. It is a very simple chat for your website.
+
+> Technically the shout box is pretty rudimentary. Therefore it might not perform well on websites with much traffic. We do not recommend to use it on a page of yourw ebsite that is accessible by everyone (for example the landing page) if your websites has more than 1000 daily visitors.
+
+Use the shout box widget by adding this code to a Blade template: `@widget('Shouts::Shouts')`
