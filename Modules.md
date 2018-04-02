@@ -1,3 +1,5 @@
+> You want to know how to develop modules? There is an own chapter about this topic!
+
 ## Slides
 
 If you want to enhance your website with a real eyecatcher a slider is your method of choice. A slider consists of slides. To maintain continuity sliders are called "slide categories" in the backend, so every slide belongs to a slide category. Many JavaScript sliders exist out there but for your convenience Contentify comes with a slider already built-in. Inserting it into a template is a piece of cake:
