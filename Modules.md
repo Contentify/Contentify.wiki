@@ -69,6 +69,6 @@ Pages are containers for rich-texts. There are three types of pages:
 
 The "Shouts" module focuses on a single widget, the shout box widget. It is a very simple chat for your website.
 
-> Technically the shout box is pretty rudimentary. Therefore it might not perform well on websites with much traffic. We do not recommend to use it on a page of yourw ebsite that is accessible by everyone (for example the landing page) if your websites has more than 1000 daily visitors.
+> Technically the shout box is pretty rudimentary. Therefore it might not perform well on websites with much traffic. We do not recommend to use it on a page of your website that is accessible by everyone (for example the landing page) if your websites has more than 1000 daily visitors.
 
 Use the shout box widget by adding this code to a Blade template: `@widget('Shouts::Shouts')`
