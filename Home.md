@@ -24,7 +24,7 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 * [Website Development](Website-Development)
 * [Creating Layouts](Creating-Layouts)
 * [Themes](Themes)
-* [Built-In Modules](Built-In-Modules)
+* [Modules](Modules)
 * [Helper Functions](Helper-Functions)
 
 ***
@@ -33,7 +33,7 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 * [Blade](Blade)
 * [Controllers](Controllers)
 * [Model Handler](Model-Handler)
-* [Modules](Modules)
+* [Module Development](Module-Development)
 * [Module Routing](Module-Routing)
 * [Widgets](Widgets)
 * [Localisation](Localisation)
