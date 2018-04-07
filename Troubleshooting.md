@@ -89,7 +89,3 @@ The exception means that your web space hoster has restricted access to the comm
 ## Register globals exception
 
 If a "Directive 'register_globals' is no longer available in PHP" exception is thrown please check your `php.ini`. Make sure `register_globals` is set to `off`.
-
-## Route not found
-
-If a `NotFoundHttpException` is thrown please check that there is no unkown class and you did not miss to update the autoloader. The `php composer.phar dumpautoload` console command refreshes the autoloading classmap for classes that cannot be loaded via PSR-4 autloading.
