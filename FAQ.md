@@ -43,9 +43,7 @@ No, it does not use a frontend framework such as AngularJS. It uses jQuery and a
 
 ## How can I add social logins?
 
-Social logins are not built-in (at least not for now, this may change in a future release). Nevertheless the CMS is well prepared. You may require the `Cartalyst\SentinelSocial` or `Laravel\Socialite` package to get third party authentication support. Take a look at the official docs and/or watch this very helpful video tutorial: https://laracasts.com/series/whats-new-in-laravel-5/episodes/9
-
-> NOTE: In Contentify 2, Steam login is built-in. 
+Steam logins is built-in but nothing else. Nevertheless the CMS is well prepared. You may require the `Cartalyst\SentinelSocial` or `Laravel\Socialite` package to get third party authentication support. Take a look at the official docs and/or watch this very helpful video tutorial: https://laracasts.com/series/whats-new-in-laravel-5/episodes/9
 
 > NOTE: `Cartalyst\SentinelSocial` is not open source so you would have to pay for it. 
 
