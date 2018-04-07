@@ -14,11 +14,13 @@ If you cannot access this URL via a web browser than your server is not configur
 
 ## How can I clear the cache?
 
-You have two options:
+You have three options:
 
-1. Via console (terminal or SSH). Switch to the Contentify directory, then execute `php artisan cache:clear`.
+1. Via admin control panel. Since Contentify 2.4 there is a "Clear Cache" button in the config page in the backend.
 
-2. Manually. Delete all files and directories in `storage/framework/cache`, `storage/framework/sessions` and `storage/framework/views`.
+2. Via console (terminal or SSH). Switch to the Contentify directory, then execute `php artisan cache:clear`.
+
+3. Manually. Delete all files and directories in `storage/framework/cache`, `storage/framework/sessions` and `storage/framework/views`.
 
 ## How can I disable the debug mode?
 
