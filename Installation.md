@@ -49,6 +49,10 @@ Config files live in the `config` directory. Important config files are:
 
 The official Laravel docs have a [chapter covering the installation](http://laravel.com/docs/5.3/installation).
 
+# Create Cron Job
+
+To unleash the full potential of the CMS you have to ceate a cron job. On Linux, run the `crontab- e` command and then add this entry to the cron job file: `1 * * * * php /var/www/laravel/artisan jobs` This will execute the Artisan command every minute. We highly recommend to run the cron job every minute.
+
 # Preparation For Production
 
 Per default, Contentify is prepared for development. To prepare it for a production environment, disable the debug mode in `config/app.php`. Also ensure that the application key (you will find it in the same file) has been set to a random string. Contentifys's diagnostic module offers a convenient way to check if everything is set to proper values. Navigate to the backend dashboard and click on the diagnostics icon to open the diagnostics page.
