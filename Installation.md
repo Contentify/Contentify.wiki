@@ -31,7 +31,7 @@ On Linux-based environments it depends on your distribution. Perhaps you are abl
 
 # Get Contentify
 
-Download the Contentify core files from one of the official sources. For example you can directly download them from [our GitHub page](https://github.com/Contentify/Contentify/releases). Store the files inside a folder so that only the subfolder `public` is accessible from the web. If only `public` is accessible from outside all other folders are protected from direct access. When on Apache you may want to [create a Virtual Host](http://laravel-recipes.com/recipes/25) for your project to achieve this. The aim is to have a URL like `http://localhost/contentify/` instead of `http://localhost/contentify/public/`. For testing or developing purposes it's okay to put the whole CMS folder inside the public web folder. But remember, this is not meant for production stage! Another alternative is to [use a `.htaccess` file](https://github.com/Contentify/Contentify/wiki/Troubleshooting#installation-what-to-do-with-the-public-folder).
+Download the latest Contentify core files from [our GitHub page](https://github.com/Contentify/Contentify/releases). Store the files inside a folder so that only the subfolder `public` is accessible from the web. If only `public` is accessible from outside all other folders are protected from direct access. When on Apache you may want to [create a Virtual Host](http://laravel-recipes.com/recipes/25) for your project to achieve this. The aim is to have a URL like `http://localhost/contentify/` instead of `http://localhost/contentify/public/`. For testing or developing purposes it's okay to put the whole CMS folder inside the public web folder. But remember, this is not meant for production stage! Another alternative is to [use a `.htaccess` file](https://github.com/Contentify/Contentify/wiki/Troubleshooting#installation-what-to-do-with-the-public-folder).
 
 # Configuration
 
@@ -47,11 +47,11 @@ Config files live in the `config` directory. Important config files are:
 * Set CHMOD 777 to these directories and their sub directories and all files in these directories: `<contentify>/storage`, `<contentify>/boostrap/cache`, `<contentify>/public/uploads`, `<contentify>/public/share`, and `<contentify>/public/rss`
 * In your browser, navigate to the website to run the installer. Example URL: `http://localhost/contentify/install.php` (or `http://localhost/contentify/public/install.php` if `public` is not the root)
 
-The official Laravel docs have a [chapter covering the installation](http://laravel.com/docs/5.2/installation).
+The official Laravel docs have a [chapter covering the installation](http://laravel.com/docs/5.3/installation).
 
 # Preparation For Production
 
-Per default, Contentify is prepared for development. To prepare it for a production environment, disable the debug mode. Also ensure that the application key (you will find it in `config/app.php`) has been set to a random string. The diag module offers a convenient way to check if everything is set to proper values. Navigate to the backend dashboard and click on the diag icon to open the diag page.
+Per default, Contentify is prepared for development. To prepare it for a production environment, disable the debug mode in `config/app.php`. Also ensure that the application key (you will find it in the same file) has been set to a random string. Contentifys's diagnostic module offers a convenient way to check if everything is set to proper values. Navigate to the backend dashboard and click on the diagnostics icon to open the diagnostics page.
 
 # Something Is Going Wrong?
 
