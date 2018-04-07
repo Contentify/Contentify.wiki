@@ -25,6 +25,12 @@ Replace the following 2 strings:
 
 _Thank you @batafly5 for this hint_
 
+## I cannot find the `/public/install` directory
+
+That's true - because it is not a real "physical" directory on your hard disk. It is just a route. It looks like a path to of a directory but actually it is not, it is just a URL that with help of a [.htaccess](https://github.com/Contentify/Contentify/blob/2.2/public/.htaccess) file is internally routed to a PHP controller script.
+
+If you cannot access this URL via a web browser than your server is not configurated correctly. When using Apache please make sure that URL rewriting is enabled. To activate mod_rewrite on a Debian destribution, execute `sudo a2enmod rewrite`. Sometimes you also have to allow the `.htaccess` file to override standard website configs.
+
 ## Installation: execution time exceeded
 
 If PHP cancels the database setup with a "Maximum execution time of 30 seconds exceeded" exception this means creating the database is too time-consuming. Unfortunately creating the database is **very** time-consuming. If it's running on systems with little computing power the script can exceed the execution time limit. There are two solutions:
