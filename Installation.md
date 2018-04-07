@@ -4,12 +4,11 @@
 * OpenSSL PHP Extension
 * Mbstring PHP Extension
 * Tokenizer PHP Extension
+* MySQL with one database
 
-You will also need a MySQL Database and it's recommended to activate Apache's mod_rewrite module (or Nginx' HttpRewriteModule). To activate mod_rewrite on a Debian destribution, execute `sudo a2enmod rewrite`. Sometimes you also have to allow the `.htaccess` file to override standard website configs.
+It's recommended to activate Apache's mod_rewrite module (or Nginx' HttpRewriteModule). To activate mod_rewrite on a Debian destribution, execute `sudo a2enmod rewrite`. Sometimes you also have to allow the `.htaccess` file to override standard website configs.
 
-We strongly recommend to use webspace that you can configure. You should be able to create vhosts at least. And there is a command-line interface called [Artisan](http://laravel.com/docs/artisan). You should ensure you can run it. With Artisan you are able to [activate maintenance mode](http://laravel.com/docs/configuration#maintenance-mode).
-
-We have added a simple script named `install.php` (in the `public` directory) that checks the requirements mentioned before. We recommend to run it once before starting the actual installer, because the installer depends on the CMS and therefore won't even start if the requirements are not fulfilled.
+We strongly recommend to use webspace that you can configure. You should be able to create vhosts at least. And there is a command-line interface called [Artisan](http://laravel.com/docs/artisan). You should ensure you can run it. With Artisan you are able to [activate the maintenance mode](http://laravel.com/docs/configuration#maintenance-mode).
 
 # Hosting
 
