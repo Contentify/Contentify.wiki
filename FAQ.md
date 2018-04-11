@@ -55,6 +55,13 @@ Yes, we plan to extend language support by adding more interface languages. We d
 
 There are a lot of possible (fav)icons you may want to generate. If you have NodeJS and NPM installed, the [favicons](https://www.npmjs.com/package/favicons) package might help you out.
 
+## How can I enable STEAM login?
+
+2. In your browser, navigate to the STEAM API key website: https://steamcommunity.com/dev/apikey
+3. Login and then copy your API key
+4. Open the file `config/steam-auth` with a text editor
+5. Paste your key in the `api_key` section and save the file
+
 ## How can I embed Twitch Streams?
 
 Contentfiy has a module called `Streams` that supports the embedment of live streams. Twitch is on of the streaming platforms that are supported out-of-the-box. Unfortunately, Twitch decided at the 5th of May 2016 to [enforce the use of an API key](https://blog.twitch.tv/client-id-required-for-kraken-api-calls-afbb8e95f84) for requests to their API (called "Kraken"). Since then Contentify cannot connect to Kraken without _you_ setting up an API key. Sorry for the inconvenience - but please blame Twitch, not us. There is no work-around, you have to tell the CMS your Twitch key. These are the steps:
