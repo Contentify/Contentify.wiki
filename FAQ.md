@@ -41,7 +41,7 @@ Per default users that register are activated right away. You can change this be
 
 No, it does not use a frontend framework such as AngularJS. It uses jQuery and a library with some helper functions.
 
-## How can I add social logins?
+## How can I add more social logins?
 
 Steam logins is built-in but nothing else. Nevertheless the CMS is well prepared. You may require the `Cartalyst\SentinelSocial` or `Laravel\Socialite` package to get third party authentication support. Take a look at the official docs and/or watch this very helpful video tutorial: https://laracasts.com/series/whats-new-in-laravel-5/episodes/9
 
