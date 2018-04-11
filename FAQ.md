@@ -55,7 +55,7 @@ Yes, we plan to extend language support by adding more interface languages. We d
 
 There are a lot of possible (fav)icons you may want to generate. If you have NodeJS and NPM installed, the [favicons](https://www.npmjs.com/package/favicons) package might help you out.
 
-## How can I enable STEAM login?
+## How can I enable the STEAM login?
 
 2. In your browser, navigate to the STEAM API key website: https://steamcommunity.com/dev/apikey
 3. Login and then copy your API key
