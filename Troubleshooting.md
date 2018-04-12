@@ -76,6 +76,10 @@ Read more about it [in this issue](https://github.com/Contentify/Contentify/issu
 
 Try to disable those modules your websites does not use. Open the `app/Modules/ModuleName/module.json` of each of those modules and set the `enabled` property to `false`. Then clear the application cache: `php artisan cache:clear`
 
+## Class not found
+
+If you created a new class and the CMS keeps throwing an exception and telling you that it cannot find the class, then there might be something wrong with the namespace of the class or with its path. Contentify supports and prefers [PSR-4 autoloading](https://www.php-fig.org/psr/psr-4/). Therefore the namespace of a class has to match the path to the class. For example, the class `Objects\Machines\Car` should be in the file `any_path/Objects/Machines/car.php`. If the namespace and path of your class are valid but the issue does not disappear, run this console command in the Contentify directory: `php composer.phar dumpautoload` This will make the CMS search for unknown PHP classes and remember where they are located.
+
 ## I can't use route caching
 
 True. That's a limitation of the Laravel framework. It can only cache controller based routes, but the CMS uses global Closure routes as well. The good news is, it does not matter. Our research has shown that activating the route cache (after temporarily removing the Closure routes) does not speed up the execution time.
