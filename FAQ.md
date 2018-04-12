@@ -2,10 +2,6 @@
 
 Yes it does, with 7.0. We do not guarantee compatibility to higher versions.
 
-## Will you update to Laravel 5.4?
-
-Yes. With Contentify 2.4.
-
 ## Will you update to Laravel 5.5 / Bootstrap 4?
 
 Yes. Most likely with Contentify 3.
