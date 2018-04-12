@@ -4,7 +4,11 @@ Yes it does.
 
 ## Will you update to Laravel 5.4?
 
-Yes. Most likely with Contentify 2.3.
+Yes. With Contentify 2.4.
+
+## Will you update to Laravel 5.5 / Bootstrap 4?
+
+Yes. Most likely with Contentify 3.
 
 ## How can I clear the cache?
 
