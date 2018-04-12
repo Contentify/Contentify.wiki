@@ -26,5 +26,3 @@ Widgets implement the render method. They always return a string. Controllers re
     return View::make('example')->render();
 
 This may seem like an overhead but it makes debugging easier. If an error occurs inside the view's render method and you do not use render() Laravel will blame "View::__toString() must not throw an exception" instead of explaining what the actual error is.
-
-> ATTENTION: If you created a new widget and the CMS keeps telling you that it cannot find the widget controller, then probably you did everything the right way. Just run this console command in the Contentify directory: `php composer.phar dumpautoload` This will make the CMS search for unknown PHP classes and remember where they are located.
