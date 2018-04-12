@@ -78,7 +78,7 @@ Try to disable those modules your websites does not use. Open the `app/Modules/M
 
 ## Class not found
 
-If you created a new class and the CMS keeps throwing an exception and telling you that it cannot find the class, then there might be something wrong with the namespace of the class or with its path. Contentify supports and prefers [PSR-4 autoloading](https://www.php-fig.org/psr/psr-4/). Therefore the namespace of a class has to match the path to the class. For example, the class `Objects\Machines\Car` should be in the file `any_path/Objects/Machines/car.php`. If the namespace and path of your class are valid but the issue does not disappear, run this console command in the Contentify directory: `php composer.phar dumpautoload` This will make the CMS search for unknown PHP classes and remember where they are located.
+If you created a new class and the CMS keeps throwing an exception and telling you that it cannot find the class, then there might be something wrong with the namespace of the class or with its path. Contentify supports and prefers [PSR-4 autoloading](https://www.php-fig.org/psr/psr-4/). Therefore the namespace of a class has to match the path to the class. For example, the class `Objects\Machines\Car` should be in the file `any_path/Objects/Machines/Car.php`. If the namespace and path of your class are valid but the issue does not disappear, run this console command in the Contentify directory: `php composer.phar dumpautoload` This will make the CMS search for unknown PHP classes and remember where they are located.
 
 ## I can't use route caching
 
