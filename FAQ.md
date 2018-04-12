@@ -80,6 +80,16 @@ Please follow these instructions:
 4. Open the controller of the template. In this case, open `app/Modules/Auth/Http/Controllers/RegistrationController.php`. Find `Captcha::check(Input::get('captcha'))` and replace it with `Captcha::checkReCaptcha(Input::get('g-recaptcha-response'))`.
 5. Open the config file `config/app.php` and set the value of the `recaptcha_secret` key to the server secret from the Google ReCAPTCHA website.
 
+## Is there a desktop application?
+
+No, we do not offer a desktop application that you can use to control your website. But if you really want to have one, we encourage you to try Nativefier:
+
+1. Go to their website: https://github.com/jiahaog/nativefier
+2. Download and follow their guide
+3. Make a desktop applicatino of your website
+
+_Disclaimer_: We do not offer any support for Nativefier so if you try this, you have to solve problems on your own.
+
 ## Who is this daemon user?
 
 The user with the ID 1 and the name `daemon` is created by the installer. It's a dummy user that is some kind of a representative of the CMS. It is not accessible, for no one. It does not have admin permissions. Please do not delete this user.
