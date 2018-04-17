@@ -6,7 +6,7 @@ If you want to enhance your website with a real eyecatcher a slider is your meth
 
     @widget('Slides::Slides', ['categoryId' => 1])
 
-`categoryId` is the ID of the corresponding slide category aka the slider. You may add multiple slider widgets to one view. The widget basically adds the `modules/slides/views/widget.blade.php` template to the parent template. That's where the jQuery slider plugin is instanciated, like so:
+`categoryId` is the ID of the corresponding slide category aka the slider. You may add multiple slider widgets to one template. The widget basically adds the `modules/slides/views/widget.blade.php` template to the parent template. That's where the jQuery slider plugin is instanciated, like so:
 
     $('#slider{{ $categoryId }}').contentifySlider();
 
