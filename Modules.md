@@ -76,3 +76,7 @@ Use the shout box widget by adding this code to a Blade template: `@widget('Shou
 ## Contact / Applications
 
 The "Contact" modules consists of two parts: Its main part is to provide a contact form when a client navigates to the URL `contact`. Its secondary part is the application form. Navigate to `application` to see this form. You will be able to see messages of both types in the backend in the "contact" section.
+
+## Languages
+
+The CMS supports multiple interface language. User can choose one of these languages by editing their user settings. It is also possible to add a widget that displays country flags of countries associated with the languages. Users can click on a flag to choose a language. Add the widget to a Blad layout with this code: `@widget('Languages::Languages')`
