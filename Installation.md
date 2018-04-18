@@ -44,7 +44,7 @@ Config files live in the `config` directory. Important config files are:
 # Installation
 
 * (Download Contentify and configurate it)
-* Set CHMOD 777 to these directories and their sub directories and all files in these directories: `<contentify>/storage`, `<contentify>/boostrap/cache`, `<contentify>/public/uploads`, `<contentify>/public/share`, and `<contentify>/public/rss`
+* Set CHMOD 777 to these directories and their sub directories and all files in these directories: `<contentify>/storage`, `<contentify>/bootstrap/cache`, `<contentify>/public/uploads`, `<contentify>/public/share`, and `<contentify>/public/rss`
 * In your browser, navigate to the website to run the installer. Example URL: `http://localhost/contentify/install.php` (or `http://localhost/contentify/public/install.php` if `public` is not the root)
 
 The official Laravel docs have a [chapter covering the installation](http://laravel.com/docs/5.3/installation).
