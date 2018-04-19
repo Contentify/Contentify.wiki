@@ -80,3 +80,13 @@ The "Contact" modules consists of two parts: Its main part is to provide a conta
 ## Languages
 
 The CMS supports multiple interface language. Users can choose one of these languages by editing their user settings. It is also possible to add a widget that displays country flags of countries associated with the languages. Users can click on a flag to choose a language. Add the widget to a Blade layout with this code: `@widget('Languages::Languages')`
+
+## Users
+
+### Widgets
+
+The "User" module has several widgets:
+
+- Latest user widget: `@widget('Users::LatestUsers')` Displays the latest users, ordered by date & time when they created their account. This widget has one optional parameter: `limit` This parameter specifies how many users are displayed. Technical hint: This widget uses a HTML table element which a header and one row for each user. This widget is used in the backend in the dashboard.
+- Online widget: `@widget('Users::Online')` Displays the users who are currently online on your website. Users are considered to be "online" within 5 minutes after their last action.
+- Random user widget: `@widget(`Users::RandomUser`) Displays one randomly selected user. Also known as "fame box". Picks a new user after 60 minutes.
