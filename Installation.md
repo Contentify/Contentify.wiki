@@ -52,7 +52,7 @@ The official Laravel docs have a [chapter covering the installation](http://lara
 # Create Cron Job
 
 To unleash the full potential of the CMS you have to ceate a cron job. On Linux, run the `crontab- e` command and then add this entry to the cron job file: 
-`1 * * * * php /var/www/laravel/artisan jobs` 
+```1 * * * * php /var/www/laravel/artisan jobs```
 This will execute the Artisan command every minute. We highly recommend to run the cron job every minute.
 
 # Preparation For Production
