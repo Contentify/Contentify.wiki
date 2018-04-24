@@ -93,3 +93,13 @@ _Disclaimer_: We do not offer any support for Nativefier so if you try this, you
 ## Who is this daemon user?
 
 The user with the ID 1 and the name `daemon` is created by the installer. It's a dummy user that is some kind of a representative of the CMS. It is not accessible, for no one. It does not have admin permissions. Please do not delete this user.
+
+## How can I contact you?
+
+In genereally you can reach us via:
+
+* [GitHub Issue](https://github.com/Contentify/Contentify/issues) _(recommended)_
+* [Email](https://github.com/Contentify)
+* [Gitter](https://gitter.im/Contentify/Lobby)
+* [Twitter](https://twitter.com/ContentifyCMS)
+* [Facebook](https://www.facebook.com/contentifycms/)
