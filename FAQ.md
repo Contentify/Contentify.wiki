@@ -37,6 +37,17 @@ Replace `true` with `false`.
 
 Per default users that register are activated right away. You can change this behaviour: Open `app/Modules/Auth/Http/Controllers/RegistrationController.php` and set `AUTO_ACTIVATE` to false. If set to false, an admin has to activate new users manually. To activate a user, switch to the admin interface, open the users module page, find the user, click on the "edit" button and set the "activated" checkbox on true.
 
+## How can I host this CMS with DigitalOcean?
+
+If you do not have a hosting service so far or it does not meet the requirements listed above we suggest to give [DigitalOcean](http://www.digitalocean.com) a try. They offer an SSD server with 512 MB RAM and 20 GB disk space for only 5 USD per month.
+
+* Create a new droplet with Ubuntu. Choose to install the LAMP (Linux, Apache, MySQL and PHP) stack.
+* Connect to your server using an SSH client (e. g. [PuTTY](http://www.putty.org) for Windows)
+* Download the script: `wget http://contentify.org/share/install.sh`
+* Run the script: `sudo bash install.sh`
+
+> There is a video tutorial about the installation: [Watch it on YouTube](https://youtu.be/-DZpdQ7XoIo)
+
 ## Does this CMS use a frontend framework?
 
 No, it does not use a frontend framework such as AngularJS. It uses jQuery and a library with some helper functions.
