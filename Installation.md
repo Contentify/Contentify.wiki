@@ -12,7 +12,7 @@ We strongly recommend to use webspace that you can configure. You should be able
 
 # Hosting
 
-In generally you can host Contentify on every environment that fullfills the requirements. However, if you are looking for managed web space located in Germany, we recommend [HPZone.de](https://www.hpzone.de/contentify/).
+In general you may host Contentify on any environment that fulfills the requirements. However, if you are looking for managed web space located in Germany, we recommend [HPZone.de](https://www.hpzone.de/contentify/).
 
 # Install Missing PHP Extensions
 
