@@ -12,14 +12,7 @@ We strongly recommend to use webspace that you can configure. You should be able
 
 # Hosting
 
-If you do not have a hosting service so far or it does not meet the requirements listed above we suggest to give [DigitalOcean](http://www.digitalocean.com) a try. They offer an SSD server with 512 MB RAM and 20 GB disk space for only 5 USD per month.
-
-* Create a new droplet with Ubuntu. Choose to install the LAMP (Linux, Apache, MySQL and PHP) stack.
-* Connect to your server using an SSH client (e. g. [PuTTY](http://www.putty.org) for Windows)
-* Download the script: `wget http://contentify.org/share/install.sh`
-* Run the script: `sudo bash install.sh`
-
-> There is a video tutorial about the installation: [Watch it on YouTube](https://youtu.be/-DZpdQ7XoIo)
+In generally you can host Contentify on every environment that fullfills the requirements. However, if you are looking for managed web space located in Germany, we recommend [HPZone.de](https://www.hpzone.de/contentify/).
 
 # Install Missing PHP Extensions
 
