@@ -1,4 +1,4 @@
-Blade is Laravels template compiler ([Blade docs](http://laravel.com/docs/5.1/blade)). When working with templates in Contentify you can choose between PHP templates (\*.php) and Blade templates (\*.blade.php). Or juse a mix: Blade extends PHP templates, so you can use PHP inside Blade templates. Furthermore Blade compiles its template as PHP templates.
+Blade is Laravels template compiler ([Blade docs](http://laravel.com/docs/5.1/blade)). When working with templates in Contentify you can choose between PHP templates (\*.php) and Blade templates (\*.blade.php). Or use a mix: Blade extends PHP templates, so you can use PHP inside Blade templates. Furthermore, Blade compiles its template as PHP templates.
 
 The official documentation covers Blade so here are only a few important control structures listed.
 
@@ -29,7 +29,7 @@ Blade transforms Blade syntax into PHP Syntax. So you can use PHP inside Blade e
     {{ $unicorn->age + 1337 }}
     {{ Config::get('app.version') }}
 
-> Contentify extends Blade and adds more awesomeness, for example widgets. You can write you own extensions, if you need even more features. Take a look into `app/Providers/AppServiceProvider.php` at line 43 for an example.
+> Contentify extends Blade and adds more awesomeness, for example, widgets. You can write your own extensions if you need even more features. Take a look into `app/Providers/AppServiceProvider.php` at line 43 for an example.
 
 ## Convenient Helpers
 
@@ -53,7 +53,7 @@ Generate a URL for an asset:
     <img src="{{ asset('img/example.png') }}" />
     <!-- <img src="http://localhost/contentify/img/example.png" /> -->
 
-Why is the asset function helpful? Imagine you want to change the storage place of asset files. Maybe their new home is on the server of a Content Deliver Network (CDN). After moving them to their new destination all hard-coded URLs have to be changed by hand. Except those that use the asset function: change the path to the asset root folder and you are done.
+Why is the asset function helpful? Imagine you want to change the storage place of asset files. Maybe their new home is on the server of a Content Delivery Network (CDN). After moving them to their new destination all hard-coded URLs have to be changed by hand. Except those that use the asset function: change the path to the asset root folder and you are done.
 
 ## Template Compiling
 
@@ -73,4 +73,4 @@ Templates may contain HTML code or HTML code snippets. Layouts are special templ
 
 ## Templates Versus Controllers
 
-It's possible to use PHP inside Blade templates. However, try to use as few PHP code as possible inside templates. Only use PHP functions to influence the presentation of data. For example, use date functions to convert dates. But avoid writing algorithms inside templates! Business logic lives inside controllers or models. This is called "seperation of concerns" and the basic principle of the MVC (Model-View-Controller) design pattern Laravel uses.
+It's possible to use PHP inside Blade templates. However, try to use as few PHP code as possible inside templates. Only use PHP functions to influence the presentation of data. For example, use date functions to convert dates. But avoid writing algorithms inside templates! Business logic lives inside controllers or models. This is called "separation of concerns" and the basic principle of the MVC (Model-View-Controller) design pattern Laravel uses.
