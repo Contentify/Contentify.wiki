@@ -16,9 +16,9 @@ Config::store('cookies::minutesToBake', 5);
 ```
 ## Database: Table And Attribute Names
 
-If table names refer to models, e. g. "Game", prefer to pluralize and lowercase them: "games". Use underscores to seperate words: "delicious_cookies" Also use underscores to seperate words in attribute names.
+If table names refer to models, e. g. "Game", prefer to pluralize and lowercase them: "games". Use underscores to separate words: "delicious_cookies" Also use underscores to separate words in attribute names.
 
-> If a model belongs to a certain category (a news post belongs to a news category) the models / tables that are part of the default modules are named `<model>cats` (so the table for the news categories is named newscats).
+> If a model belongs to a certain category (a news post belongs to a news category) the models/tables that are part of the default modules are named `<model>cats` (so the table for the news categories is named "newscats").
 
 ## Database: Semantic Attribute Names
 
@@ -37,7 +37,7 @@ SQL does not offer an explicit way to give attributes a semantic meaning. Larave
 
 Please use English names for models - or at least a name that Laravel can singularize and pluralize.
 
-To seperate a "model class" and a "model object" we use the term "model class" here in Contentiverse and if we use the term "model" it refers to a "model object". A variable called "model class" contains the name of a model class with its namespace, whereas a variable called "model name" contains the name of a model class without the namespace.
+To separate a "model class" and a "model object" we use the term "model class" here in Contentiverse and if we use the term "model" it refers to a "model object". A variable called "model class" contains the name of a model class with its namespace, whereas a variable called "model name" contains the name of a model class without the namespace.
 
 ## Session Variables
 
@@ -68,7 +68,7 @@ Contentify follows the [PSR-2 Coding Style Guide](https://github.com/php-fig/fig
 
 * All PHP files MUST NOT end with a single blank line.
 * There CAN be one `use` keyword per declaration. (But we often merge declarations, e. g. `use Crypt, URL, HTML, DB;`)
-* The last case segment of a `switch` structure CAN have a `break` keyword. (But usually we omit it.)
+* The last case segment of a `switch` structure CAN have a `break` keyword. (But usually, we omit it.)
 * Closures MUST NOT be declared with a space after the `function` keyword.
 
 We encourage you to stick to these rules to ensure good code readability.
