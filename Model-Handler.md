@@ -23,7 +23,7 @@ Basic example (inside a controller that extends `BaseController`):
     ];
     $this->indexPage($data);
 
-The main part of the every index page is a table showing entities. In the example the table has two header columns ("ID" and "Title"). Both are related to an attribute of the entity which make them sortable. The table body consist of rows. To build each row a Closure is executed. It recieves the current entity as a parameter and returns an array with values for the columns.
+The main part of every index page is a table showing entities. In the example, the table has two header columns ("ID" and "Title"). Both are related to an attribute of the entity which makes them sortable. The table body consists of rows. To build each row a Closure is executed. It receives the current entity as a parameter and returns an array with values for the columns.
 
 List of arguments the data array may use:
 
@@ -34,7 +34,7 @@ List of arguments the data array may use:
 * *tableHead*: Array of items for the table head columns
 * *tableRow*: Closure returning an array of items for all columns of a single row
 * *actions*: Array of named action buttons for the "Action" column ("edit", "delete" or "restore") or Closures
-* *brightenFirst*: Display the first colum values in a bright color? (useful to display IDs in a different style)
+* *brightenFirst*: Display the first column values in a bright colour? (useful to display IDs in a different style)
 * *sortby*: Name of the model attribute used for default sorting (e. g. "id")
 * *order*: Default order ("asc" or "desc")
 * *filter*: Boolean. If there is content filter UI, apply it to the models?
