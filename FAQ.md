@@ -1,6 +1,6 @@
 ## Does this CMS run with PHP 7?
 
-Yes it does, with 7.0-7.2. We do not guarantee compatibility to higher versions.
+Yes, it does, with 7.0-7.2. We do not guarantee compatibility with higher versions.
 
 ## Will you update to Laravel 5.5 / Bootstrap 4?
 
@@ -39,7 +39,7 @@ Per default users that register are activated right away. You can change this be
 
 ## How can I host this CMS with DigitalOcean?
 
-If you do not have a hosting service so far or it does not meet the requirements listed above we suggest to give [DigitalOcean](http://www.digitalocean.com) a try. They offer an SSD server with 512 MB RAM and 20 GB disk space for only 5 USD per month.
+If you do not have a hosting service so far or it does not meet the requirements listed above we suggest giving [DigitalOcean](http://www.digitalocean.com) a try. They offer an SSD server with 512 MB RAM and 20 GB disk space for only 5 USD per month.
 
 * Create a new droplet with Ubuntu. Choose to install the LAMP (Linux, Apache, MySQL and PHP) stack.
 * Connect to your server using an SSH client (e. g. [PuTTY](http://www.putty.org) for Windows)
@@ -54,7 +54,7 @@ No, it does not use a frontend framework such as AngularJS. It uses jQuery and a
 
 ## How can I add more social logins?
 
-Steam logins is built-in but nothing else. Nevertheless the CMS is well prepared. You may require the `Cartalyst\SentinelSocial` or `Laravel\Socialite` package to get third party authentication support. Take a look at the official docs and/or watch this very helpful video tutorial: https://laracasts.com/series/whats-new-in-laravel-5/episodes/9
+Steam login is built-in but nothing else. Nevertheless, the CMS is well prepared. You may require the `Cartalyst\SentinelSocial` or `Laravel\Socialite` package to get third-party authentication support. Take a look at the official docs and/or watch this very helpful video tutorial: https://laracasts.com/series/whats-new-in-laravel-5/episodes/9
 
 > NOTE: `Cartalyst\SentinelSocial` is not open source so you would have to pay for it. 
 
@@ -75,7 +75,7 @@ There are a lot of possible (fav)icons you may want to generate. If you have Nod
 
 ## How can I embed Twitch Streams?
 
-Contentfiy has a module called `Streams` that supports the embedment of live streams. Twitch is on of the streaming platforms that are supported out-of-the-box. Unfortunately, Twitch decided at the 5th of May 2016 to [enforce the use of an API key](https://blog.twitch.tv/client-id-required-for-kraken-api-calls-afbb8e95f84) for requests to their API (called "Kraken"). Since then Contentify cannot connect to Kraken without _you_ setting up an API key. Sorry for the inconvenience - but please blame Twitch, not us. There is no work-around, you have to tell the CMS your Twitch key. These are the steps:
+Contentfiy has a module called `Streams` that supports the embedment of live streams. Twitch is one of the streaming platforms that are supported out-of-the-box. Unfortunately, Twitch decided at the 5th of May 2016 to [enforce the use of an API key](https://blog.twitch.tv/client-id-required-for-kraken-api-calls-afbb8e95f84) for requests to their API (called "Kraken"). Since then Contentify cannot connect to Kraken without _you_ setting up an API key. Sorry for the inconvenience - but please blame Twitch, not us. There is no workaround, you have to tell the CMS your Twitch key. These are the steps:
 
 * Create a Twitch account or log in if you already have one
 * [Register a new application](https://www.twitch.tv/kraken/oauth2/clients/new). Then copy the value of the field "Client-ID". This is your Twitch API key.
@@ -87,7 +87,7 @@ Please follow these instructions:
 
 1. Go to the [Google ReCAPTCHA website](https://www.google.com/recaptcha/admin) and create your ReCAPTCHA.
 2. Copy & paste the JS script code into the main layout: `app/Modules/<ThemeName>/Resources/Views/layout_main.blade.php`
-3. Open the proper template. For example if you want to use ReCAPTCHA in the registration template: `app/Modules/Auth/Resources/Views/register.blade.php`. Replace the code for the default captcha with the code from the Google ReCAPTCHA website. Maybe you will want to adjust the layout of it a bit to make it look better.
+3. Open the proper template. For example, if you want to use ReCAPTCHA in the registration template: `app/Modules/Auth/Resources/Views/register.blade.php`. Replace the code for the default captcha with the code from the Google ReCAPTCHA website. Maybe you will want to adjust the layout of it a bit to make it look better.
 4. Open the controller of the template. In this case, open `app/Modules/Auth/Http/Controllers/RegistrationController.php`. Find `Captcha::check(Input::get('captcha'))` and replace it with `Captcha::checkReCaptcha(Input::get('g-recaptcha-response'))`.
 5. Open the config file `config/app.php` and set the value of the `recaptcha_secret` key to the server secret from the Google ReCAPTCHA website.
 
@@ -97,7 +97,7 @@ No, we do not offer a desktop application that you can use to control your websi
 
 1. Go to their website: https://github.com/jiahaog/nativefier
 2. Download and follow their guide
-3. Make a desktop applicatino of your website
+3. Make a desktop application of your website
 
 _Disclaimer_: We do not offer any support for Nativefier so if you try this, you have to solve problems on your own.
 
