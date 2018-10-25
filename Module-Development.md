@@ -3,9 +3,9 @@ Modules are Laravel packages with some sugar. If you prefer pure packages there 
 ## Installing New Modules
 
 1. Copy and paste the folder of the module to `app/Modules`.
-2. Delete this file: `storage/app/modules.json` This file is a cache file  with infos about the modules and it needs to be refreshed. When you delete it, it will be re-generated automatically.
+2. Delete this file: `storage/app/modules.json` This file is a cache file with info about the modules and it needs to be refreshed. When you delete it, it will be re-generated automatically.
 3. Clear the cache to see new entries in the navigation of the backend. The easiest way is to delete all folders in `storage/framework/cache`.
-4. Go to the backend, "Website", "Modules" and find out if the modules needs to be installed (plus button in the "Actions" column). If so, install it.
+4. Go to the backend, "Website", "Modules" and find out if the modules need to be installed (plus button in the "Actions" column). If so, install it.
 
 ## Module Files
 
@@ -56,11 +56,11 @@ The `Http/routes.php` file is some kind of a clone of `app/Http/routes.php`. But
     ModuleRoute::resource('admin/games', 'AdminGamesController');
     ModuleRoute::post('admin/games/search', 'AdminGamesController@search');
 
-The context method sets the module context to the current module. This is essential to notify the helper about the module it' i's working with. When calling methods such as resource the helper will know to which module they belong. Read more in [the module routing chapter](Module Routing). Ofcourse, Laravel's `Route` class is still available.
+The context method sets the module context to the current module. This is essential to notify the helper about the module it' i's working with. When calling methods such as resource the helper will know to which module they belong. Read more in [the module routing chapter](Module Routing). Of course, Laravel's `Route` class is still available.
 
 ## Module Specifics
 
-Whenever a Laravel method is called that accesses data that is tied to a module `::` is the seperator.
+Whenever a Laravel method is called that accesses data that is tied to a module `::` is the separator.
 
     // Recieve line "name" from app/modules/cookies/lang/../cake.php:
     $name = trans('cookies::cake.name'); 
@@ -78,7 +78,7 @@ The execute method of the installer may return three kinds of values:
 * *false*: Installation terminated (due to an error)
 * *string* (or View): Visual output 
 
-If the return values is not a boolean it will be added to the page output. You may use this to render forms if the installer needs to request user input. This fictional example creates a view that renders a form with a single field `tableName` at step 0. The form action is set to the URL of the next step. In step 1 the installer takes the field value and creates a table with the custom name. At the end of step 1 the method returns true to indicate the end of the installation.
+If the return values is not a boolean it will be added to the page output. You may use this to render forms if the installer needs to request user input. This fictional example creates a view that renders a form with a single field `tableName` at step 0. The form action is set to the URL of the next step. In step 1 the installer takes the field value and creates a table with the custom name. At the end of step 1, the method returns true to indicate the end of the installation.
 
     namespace App\Modules\Example;
 
@@ -113,4 +113,4 @@ To start the installation open the "modules" module in the backend. It will disp
 
 ### Module Permissions
 
-Accessing a backend module always needs privileges. They are stored in the `roles` table in the database. For default modules they are added during the installation of the CMS but of course that is not the case for a new module. One way to deal with this is to add an installer to the module. The "Example" module shows an example for such an installer: `app/Modules/Example/Installer.php` You can just copy it and change the namespace. Installation should be available then and automatically add permissions for super-admins. If you want to set more detailed permissions you can use the `extraPermissions` property wich is inherited from the `Contentify/ModuleInstaller` class. See: https://github.com/Contentify/Contentify/blob/2.1-dev/contentify/ModuleInstaller.php#L36
+Accessing a backend module always needs privileges. They are stored in the `roles` table in the database. For default modules, they are added during the installation of the CMS but of course, that is not the case for a new module. One way to deal with this is to add an installer to the module. The "Example" module shows an example for such an installer: `app/Modules/Example/Installer.php` You can just copy it and change the namespace. Installation should be available then and automatically add permissions for super-admins. If you want to set more detailed permissions you can use the `extraPermissions` property which is inherited from the `Contentify/ModuleInstaller` class. See: https://github.com/Contentify/Contentify/blob/2.1-dev/contentify/ModuleInstaller.php#L36
