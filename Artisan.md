@@ -14,8 +14,8 @@ Type in `php artisan route:list` to display a list of all routes.
 
 ## Generate Forms
 
-Type in `php artisan generate:form <name> <table>` to generate a form template from a database table. The name parameter defines the template's file name. For example 'test' creates a template named `resources/views/test.blade.php`.
+Type in `php artisan generate:form <name> <table>` to generate a form template from a database table. The name parameter defines the template's file name. For example, 'test' creates a template named `resources/views/test.blade.php`.
 
 ## Execute Jobs
 
-Type in `php artisan jobs` to execute those jobs of the pool that do not need a cool down. `Jobs` is a PHP package that deals with job execution. Normally a cron job calls this command to trigger the execution of these jobs. One example for a job is the job that updates information about the livestreams that are managed by the `Streams` module. Read more on the package's [GitHub page](https://github.com/chriskonnertz/Jobs).
+Type in `php artisan jobs` to execute those jobs of the pool that do not need a cooldown. `Jobs` is a PHP package that deals with job execution. Normally a cron job calls this command to trigger the execution of these jobs. One example of a job is the job that updates information about the live streams that are managed by the `Streams` module. Read more on the package's [GitHub page](https://github.com/chriskonnertz/Jobs).
