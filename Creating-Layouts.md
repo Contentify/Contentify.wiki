@@ -40,7 +40,7 @@ The tags are store in the `metaTags` variable. It's easy to render these tags in
 
     {{ HTML::metaTags($metaTags) }}
 
-> The metaTag method is not aware of tags that are already hard-coded in the template's HTML code. Take care of this behaviour.
+> The `metaTag` method is not aware of tags that are already hard-coded in the template's HTML code. Take care of this behaviour.
 
 ## Open Graph Tags
 
