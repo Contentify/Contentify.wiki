@@ -2,7 +2,7 @@ When working with Contentify there are some differences - most of them being enh
 
 ## Validation & Relations
 
-Ardent is a Laravel package that enhances Eloquent. It is no longer maintained and does not fully support Laravel 4.2 (or even 5). Therefore we have decided to integrate it into the `BaseModel` class and to maintain it on our own. In Contentify, always use the `BaseModel` class over the pure Eloquent class. Below there is an excerpt of the comment model showing what the `BaseModel` class adds: validation rules and relationships. These rules are the validation rules you already know from Eloquent. `relationsData` is an array of relationships. In this example an entity called "creator" of type `User` is added. Ardent handles all of the rest and we can access the creator like this: `$comment->creator->username`
+[Ardent](https://github.com/laravel-ardent/ardent) is a Laravel package that enhances Eloquent. It is no longer maintained and does not fully support Laravel 5. Therefore we have decided to integrate it into the `BaseModel` class and to maintain it on our own. In Contentify, always use the `BaseModel` class over the pure Eloquent class. Below there is an excerpt of the comment model showing what the `BaseModel` class adds: validation rules and relationships. These rules are the validation rules you already know from Eloquent. `relationsData` is an array of relationships. In this example an entity called "creator" of type `User` is added. Ardent handles all of the rest and we can access the creator like this: `$comment->creator->username`
 
     class Comment extends BaseModel {
         //...
