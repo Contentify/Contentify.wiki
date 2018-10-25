@@ -26,11 +26,11 @@ Learning Laravel within only 10 minutes is impossible - sorry. This is a super-c
 
 ## What Is A Framework?
 
-[Wikipedia says](http://en.wikipedia.org/wiki/Software_framework) "a software framework is a universal, reusable software platform to develop applications, products and solutions". Laravel is like the basement of a house: You build the rest of the house upon it. It has tons of features in his pockets to do the basic work so web developers do not have to waste time with implementing basic stuff. Laravel can handle routing, templating, database access and many more things for us.
+[Wikipedia says](http://en.wikipedia.org/wiki/Software_framework) "a software framework is a universal, reusable software platform to develop applications, products and solutions". Laravel is like the basement of a house: You build the rest of the house upon it. It has tons of features in his pockets to do the basic work so web developers do not have to waste time by implementing basic stuff. Laravel can handle routing, templating, database access and many more things for us.
 
 ## Model-View-Controller
 
-Model-View-Controller is a popular software design pattern. Laravel implements MVC. The idea is seperation of concerns: For example the view-part (e. g. HTML templates) is responsible for generating an output representation. Dividing the application into different kinds of components has important advantages. Think about a front-end developer: He or she does not have to deal with PHP code. According to MVC it's possible to avoid writing any PHP code when working with the front-end part, because this only concerns the view. Laravel offers Blade templating with a PHP-less syntax.
+Model-View-Controller is a popular software design pattern. Laravel implements MVC. The idea is separation of concerns: For example, the view-part (e. g. HTML templates) is responsible for generating an output representation. Dividing the application into different kinds of components has important advantages. Think about a front-end developer: He or she does not have to deal with PHP code. According to MVC it's possible to avoid writing any PHP code when working with the front-end part because this only concerns the view. Laravel offers Blade templating with a PHP-less syntax.
 
 * Models: Entities. In PHP code: Classes and objects. Models are stored in a database.
 * Views: Handle the output representation, usually of models.
@@ -38,9 +38,9 @@ Model-View-Controller is a popular software design pattern. Laravel implements M
 
 ## Composer And Packagist
 
-[Composer](https://getcomposer.org/) is a PHP command line tool and a dependency manager. It installs vendor libraries for an application by guaranteeing that all libraries have their dependent third party libraries. It also supports autoloading.
+[Composer](https://getcomposer.org/) is a PHP command line tool and a dependency manager. It installs vendor libraries for an application by guaranteeing that all libraries have their dependent third-party libraries. It also supports autoloading.
 
-> Laravel and Contentify prefer PSR-4 autoloading. If you add PHP classes that _cannot_ be autoloaded by PSR-4m Composer unfortunately needs to run a command to rebuild the autoload classmap. This command will start the update: `php composer.phar dumpautoload`
+> Laravel and Contentify prefer PSR-4 autoloading. If you add PHP classes that _cannot_ be autoloaded by PSR-4m Composer, unfortunately, needs to run a command to rebuild the autoload class map. This command will start the update: `php composer.phar dumpautoload`
 
 Composer calls these libraries "packages". [Packagist](https://packagist.org/) is the main Composer repository. "It lets you find packages and lets Composer know where to get the code from".
 
@@ -59,7 +59,7 @@ Not that the Closure returns a string. This is a very simple response. Laravel h
 
 ## Responses And Controllers
 
-Who will process a request? A simple Closure as seen before or a controller if you want better organization. Controllers handle requests and return responses. For example a user agents requests the URL `/cookies/123`. A controller named `CookieController` handles this particular request. The controller retrieves the cookie with the ID 123 from the database as an object (model). It passes the object to a view and returns this view as a response. Now the user can enjoy a delicous cookie recipe. Responses have a header and a content part. The header contains a status code such as the infamous 404 ("Not Found").
+Who will process a request? A simple Closure as seen before or a controller if you want better organization. Controllers handle requests and return responses. For example, a user agent requests the URL `/cookies/123`. A controller named `CookieController` handles this particular request. The controller retrieves the cookie with the ID 123 from the database as an object (model). It passes the object to a view and returns this view as a response. Now the user can enjoy a delicious cookie recipe. Responses have a header and a content part. The header contains a status code such as the infamous 404 ("Not Found").
 
 How can we create a route that a controller can handle? Simple:
 
@@ -67,7 +67,7 @@ How can we create a route that a controller can handle? Simple:
 
 This will call the method getIndex of the controller `CookieController` if `/cookies/123` is hit.
 
-> Depending on where you controller lives you might have to deal with a namespace. Our example do not use namespaces to simplify them.
+> Depending on where you controller lives you might have to deal with a namespace. Our example does not use namespaces to simplify them.
 
 Controller example:
 
@@ -79,7 +79,7 @@ Controller example:
         }
     }
 
-There was some talking about a response. If a controller returns a string or a view Laravel will create a proper response from it. But ofcourse you can create a response by your own:
+There was some talking about a response. If a controller returns a string or a view Laravel will create a proper response from it. But of course you can create a response by your own:
 
     public function getShow($id)
     {
@@ -101,4 +101,4 @@ It's that simple! Here is the Cookie class:
 
     }
 
-In fact this is all we need if the database table's name is "cookies". Laravel will pluralize the model's name and receive all attributes from the database table. Later on models will most likely have some code but that's it for now.
+In fact, this is all we need if the database table's name is "cookies". Laravel will pluralize the model's name and receive all attributes from the database table. Later on, models will most likely have some code but that's it for now.
