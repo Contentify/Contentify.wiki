@@ -2,7 +2,7 @@ When working with Contentify there are some differences - most of them being enh
 
 ## Validation & Relations
 
-[Ardent](https://github.com/laravel-ardent/ardent) is a Laravel package that enhances Eloquent. It is no longer maintained and does not fully support Laravel 5. Therefore we have decided to integrate it into the `BaseModel` class and to maintain it on our own. In Contentify, always use the `BaseModel` class over the pure Eloquent class. Below there is an excerpt of the comment model showing what the `BaseModel` class adds: validation rules and relationships. These rules are the validation rules you already know from Eloquent. `relationsData` is an array of relationships. In this example an entity called "creator" of type `User` is added. Ardent handles all of the rest and we can access the creator like this: `$comment->creator->username`
+[Ardent](https://github.com/laravel-ardent/ardent) is a Laravel package that enhances Eloquent. It is no longer maintained and does not fully support Laravel 5. Therefore we have decided to integrate it into the `BaseModel` class and to maintain it on our own. In Contentify, always use the `BaseModel` class over the pure Eloquent class. Below there is an excerpt of the comment model showing what the `BaseModel` class adds: validation rules and relationships. These rules are the validation rules you already know from Eloquent. `relationsData` is an array of relationships. In this example, an entity called "creator" of type `User` is added. Ardent handles all of the rest and we can access the creator like this: `$comment->creator->username`
 
     class Comment extends BaseModel {
         //...
@@ -18,15 +18,15 @@ When working with Contentify there are some differences - most of them being enh
 
 Read more in the [Ardent docs](https://github.com/laravelbook/ardent) or the [Validating package docs](https://github.com/dwightwatson/validating).
 
-> Note: The array that describes a relation in the `$relationsData` array can have an attribute called `title`. This attribute defined the name of a model attribute that represents the title of the model. Use this if the model has no `title` attribute. For example the user model has no title, therefore we should tell Contentify to use the username as the "title": `'title' => 'username'`
+> Note: The array that describes a relationship in the `$relationsData` array can have an attribute called `title`. This attribute defined the name of a model attribute that represents the title of the model. Use this if the model has no `title` attribute. For example, the user model has no title, therefore we should tell Contentify to use the username as the "title": `'title' => 'username'`
 
 ## Modules
 
-Due to a Laravel package called [Caffeinated Modules](https://github.com/caffeinated/modules) Contentify has its own kind of packages: [Modules](Modules). Contentify is focused on modules. Some features do not work outside of modules. Therefore extending the CMS usually means extending a module or creating an entire new module.
+Due to a Laravel package called [Caffeinated Modules](https://github.com/caffeinated/modules) Contentify has its own kind of packages: [Modules](Modules). Contentify is focused on modules. Some features do not work outside of modules. Therefore extending the CMS usually means extending a module or creating an entirely new module.
 
 ## User Interfaces
 
-Contentify includes two user interfaces: Frontend and backend. Controllers that are build for the frontend usually inherit from the `FrontController` class and backend controller from the `BackendController` class. Names of classes (and files) have a prefix to dinstinguish between different interfaces. If a name does not start with a prefix the frontend is the default interface.
+Contentify includes two user interfaces: Frontend and backend. Controllers that are built for the frontend usually inherit from the `FrontController` class and backend controller from the `BackendController` class. Names of classes (and files) have a prefix to distinguish between different interfaces. If a name does not start with a prefix the frontend is the default interface.
 
 ## Sentry
 
@@ -46,7 +46,7 @@ To delete a config value from the database, call `delete`:
 
 **Attention: This is not true for Contentify 2 since it uses Laravel 5.2. In Laravel 5.2 you do *NOT* need to call the** `setPath` **method!**
 
-Per default, Laravel creates pagination routes such as `http://localhost/contentify/?page=2`. This may cause troubles on some servers - for example, XAMPP on Windows. Therefore we prefer to create URLs without a trailig slash: `http://localhost/contentify?page=2`. Unfortunately we have to manually call the `setPath` method on Eloquent models to change the URL:
+Per default, Laravel creates pagination routes such as `http://localhost/contentify/?page=2`. This may cause troubles on some servers - for example, XAMPP on Windows. Therefore we prefer to create URLs without a trailing slash: `http://localhost/contentify?page=2`. Unfortunately, we have to manually call the `setPath` method on Eloquent models to change the URL:
 
     Video::paginate($perPage)->setPath(Request::url());
 
