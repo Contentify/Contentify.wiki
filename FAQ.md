@@ -1,6 +1,6 @@
 ## Does this CMS run with PHP 7?
 
-Yes it does, with 7.0. We do not guarantee compatibility to higher versions.
+Yes it does, with 7.0-7.2. We do not guarantee compatibility to higher versions.
 
 ## Will you update to Laravel 5.5 / Bootstrap 4?
 
