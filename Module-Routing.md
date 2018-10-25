@@ -1,4 +1,4 @@
-They idea of module routing is to simplify module related routing. Every module may have its own `routes.php` file that includes the module's routes. Let's take a look at a module route in good old Laravel style:
+The idea of module routing is to simplify module related routing. Every module may have its own `routes.php` file that includes the module's routes. Let's take a look at a module route in good old Laravel style:
 
     Route::get('admin/games/edit/{id}', 'App\Modules\Games\Http\Controllers\AdminController@getEdit');
 
@@ -23,4 +23,4 @@ The context method tells the ModuleRoute class to prefix our `AdminController` w
 
 All of these must not be called before a context has been set. Take a look at the [official Laravel docs](http://laravel.com/docs/routing) to learn more about these methods.
 
-> Note: Laravel offers a way to avoid namespaces as well. Ther's a chance that Contentify will drop its own module routing technique in favor of Laravel's in future releases. Neveretheless module routing is not yet deprecated!
+> Note: Laravel offers a way to avoid namespaces as well. There's a chance that Contentify will drop its own module routing technique in favour of Laravel's in future releases. Nevertheless, module routing is not yet deprecated!
