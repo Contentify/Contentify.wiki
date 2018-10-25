@@ -5,4 +5,4 @@ If you want to use a website on a production server (live server / server that's
 * Create a cronjob that is executed once per minute and calls the `jobs` [Artisan](http://laravel.com/docs/artisan) command. Example: `1 * * * * /usr/bin/php /var/www/laravel/artisan jobs`
 * Finally, check the diagnostics module (e. g. `http://<server>/diag`) to reveal possible issues.
 
-Additionally you may consider to minimize (and concat) JS and CSS files.
+Additionally, you may consider to minimize (and concatenate) JS and CSS files.
