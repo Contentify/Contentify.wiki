@@ -44,7 +44,7 @@ The tags are store in the `metaTags` variable. It's easy to render these tags in
 
 ## Open Graph Tags
 
-The base controller offers a method to bind a `OpenGraph` object to the main template:
+The base controller offers a method to bind an `OpenGraph` object to the main template:
 
 	$openGraph = new OpenGraph();
 	$openGraph->title($this->title)
