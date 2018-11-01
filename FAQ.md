@@ -79,7 +79,7 @@ Contentfiy has a module called `Streams` that supports the embedment of live str
 
 * Create a Twitch account or log in if you already have one
 * [Register a new application](https://dev.twitch.tv/dashboard/apps/create). 
-* Afterwards opy the value of the field "Client-ID". This is your Twitch API key.
+* Afterwards copy the value of the field "Client-ID". This is your Twitch API key.
 * Go to your Contentify website, log in, go to the admin interface, then go to the settings module and insert the key in the "Twitch API Key" field.
 
 ## How can I use Google ReCAPTCHA instead of the default captcha?
