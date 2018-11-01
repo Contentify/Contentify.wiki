@@ -78,7 +78,8 @@ There are a lot of possible (fav)icons you may want to generate. If you have Nod
 Contentfiy has a module called `Streams` that supports the embedment of live streams. Twitch is one of the streaming platforms that are supported out-of-the-box. Unfortunately, Twitch decided at the 5th of May 2016 to [enforce the use of an API key](https://blog.twitch.tv/client-id-required-for-kraken-api-calls-afbb8e95f843) for requests to their API (called "Kraken"). Since then Contentify cannot connect to Kraken without _you_ setting up an API key. Sorry for the inconvenience - but please blame Twitch, not us. There is no workaround, you have to tell the CMS your Twitch key. These are the steps:
 
 * Create a Twitch account or log in if you already have one
-* [Register a new application](https://dev.twitch.tv/dashboard/apps/create). Then copy the value of the field "Client-ID". This is your Twitch API key.
+* [Register a new application](https://dev.twitch.tv/dashboard/apps/create). 
+* Afterwards opy the value of the field "Client-ID". This is your Twitch API key.
 * Go to your Contentify website, log in, go to the admin interface, then go to the settings module and insert the key in the "Twitch API Key" field.
 
 ## How can I use Google ReCAPTCHA instead of the default captcha?
