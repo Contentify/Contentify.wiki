@@ -34,4 +34,4 @@ Override the `$date` array of a model to customize which attributes are mutated:
 
 If you do not want to actually translate a language but only change the date format specifications, add a new language but only create the `resources/lang/<code>/app.php` file and add no other content that the date items (`date_format` and `date_format_alt`). The default language for not existing keys in a language file is English.
 
-> Hint: If you prefer to use a tool rather than editing the .json files, we recommend [Translation Factory](https://github.com/chriskonnertz/translation-factory). We developed Translation Factory with  Contentify in mind.
+> **Hint**: If you prefer to use a tool rather than editing the .json files directly, we recommend [Translation Factory](https://github.com/chriskonnertz/translation-factory). We developed Translation Factory with  Contentify in mind.
