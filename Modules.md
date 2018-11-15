@@ -75,7 +75,7 @@ Use the shout box widget by adding this code to a Blade template: `@widget('Shou
 
 ## Contact / Applications
 
-The "Contact" module consists of two parts: Its main part is to provide a contact form when a client navigates to the URL `contact`. Its secondary part is the application form. Navigate to `application` to see this form. You will be able to see messages of both types in the backend in the "contact" section.
+The "Contact" module consists of two parts: Its main part is to provide a contact form when a client navigates to the URL `example.org/contact`. Its secondary part is the application form. Navigate to `example.org/application` to see this form. You will be able to see messages of both types in the backend in the "contact" section.
 
 ## Languages
 
