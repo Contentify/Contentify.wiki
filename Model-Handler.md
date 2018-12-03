@@ -8,20 +8,22 @@ This method returns a string with HTML code that renders an index page. Controll
 
 Basic example (inside a controller that extends `BaseController`):
 
-    $data = [
-        'tableHead' => [
-            trans('ID')     => 'id', 
-            trans('Title')  => 'title'
-        ],
-        'tableRow' => function($game)
-        {
-            return [
-                $game->id,
-                $game->title,
-            ];            
-        }
-    ];
-    $this->indexPage($data);
+```php
+$data = [
+    'tableHead' => [
+        trans('ID')     => 'id', 
+        trans('Title')  => 'title'
+    ],
+    'tableRow' => function($game)
+    {
+        return [
+            $game->id,
+            $game->title,
+        ];            
+    }
+];
+$this->indexPage($data);
+```
 
 The main part of every index page is a table showing entities. In the example, the table has two header columns ("ID" and "Title"). Both are related to an attribute of the entity which makes them sortable. The table body consists of rows. To build each row a Closure is executed. It receives the current entity as a parameter and returns an array with values for the columns.
 
