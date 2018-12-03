@@ -26,6 +26,7 @@ Loops:
 @foreach ($users as $user)
     <p>This is user {{ $user->id }}</p>
 @endforeach
+```
 
 Blade transforms Blade syntax into PHP Syntax. So you can use PHP inside Blade expressions:
 
