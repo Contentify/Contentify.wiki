@@ -19,7 +19,7 @@ You have three options:
 ## How can I disable the debug mode?
 
 Open the file `config/app.php` with a text editor. Now find this code (typically in line 39):
-```
+```php
     'debug' => env('APP_DEBUG', true),
 ```
 Replace `true` with `false`.
