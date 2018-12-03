@@ -53,7 +53,9 @@ Well, it's not always that simple. Even in this example, we face a challenge: We
 ```php
 // app/Http/routes.php:
 Route::get('contact', 'app\Http\Controllers\MyContactController@getIndex');
+```
 
+```php
 // app/Http/controllers/MyContactController.php:
 <?php
 
