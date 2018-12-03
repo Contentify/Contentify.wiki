@@ -41,25 +41,29 @@ Therefore, don't hesitate to create your own widgets or even [modules](Modules).
 
 Routes that are defined in the `app/Htpp/routes.php` file overwrite routes of modules if they share the same route path. So let's imagine you want to modify the `getIndex()` method of the `App\Modules\Contact\Http\Controllers\ContactController` to pass additional data to the contact form view. Instead of editing the method itself create a new route in `app/Http/routes.php` to overwrite the original route:
 
-    Route::get('contact', function()
-    {
-        // do something
-    });
+```php
+Route::get('contact', function()
+{
+    // do something
+});
+```
 
 Well, it's not always that simple. Even in this example, we face a challenge: We don't have access to controller methods. Since we are not inside a controller context we can't call `$this->pageView()` in the way the original method does. We have to create a new controller that extends the `BaseController` or even the `ContactController` class and implement the method there:
 
-    // app/Http/routes.php:
-    Route::get('contact', 'app\Http\Controllers\MyContactController@getIndex');
+```php
+// app/Http/routes.php:
+Route::get('contact', 'app\Http\Controllers\MyContactController@getIndex');
 
-    // app/Http/controllers/MyContactController.php:
-    <?php
+// app/Http/controllers/MyContactController.php:
+<?php
 
-    class MyContactController extends App\Modules\Contact\Http\Controllers\ContactController {
+class MyContactController extends App\Modules\Contact\Http\Controllers\ContactController {
 
-        public function getIndex()
-        {
-            $extraData = array('exampleValue' => 123);
-            $this->pageView('contact::form', $extraData);
-        }
-
+    public function getIndex()
+    {
+        $extraData = array('exampleValue' => 123);
+        $this->pageView('contact::form', $extraData);
     }
+
+}
+```
