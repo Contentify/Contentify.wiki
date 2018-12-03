@@ -1,7 +1,9 @@
 Widgets are little helpers that make it a piece of cake to display certain content on a page. You can add widgets to templates with a clean and pretty syntax:
 
+```html
     <!-- Blade syntax style: -->
     @widget('Auth::Login')
+```
 
 This will render a template including a login form. "Auth" is the name of the module and "login" the name of the widget. You can even pass arguments to a widget:
 
