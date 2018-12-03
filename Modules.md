@@ -103,7 +103,7 @@ The "Contact" module consists of two parts: Its main part is to provide a contac
 
 The CMS supports multiple interface language. Users can choose one of these languages by editing their user settings. It is also possible to add a widget that displays country flags of countries associated with the languages. Users can click on a flag to choose a language. Add the widget to a Blade layout with this code: `@widget('Languages::Languages')`
 
-> Learn more about languages in the [translation chapter](Localisation---Translation).
+> Learn more about languages in the [translation chapter](Localisation-and-Translation).
 
 ## Users
 
