@@ -20,6 +20,8 @@ The slider widget comes with a default CSS styling. Don't hesitate to make any c
 
 ## Scrollers
 
+> Strictly speaking, scrollers are not part of a module.
+
 If you just need a UI container with items that can slide horizontally consider to implement a scroller instead of a slider. A scroller is an HTML container with a list of items and two scrolling buttons. Clicking on one of the buttons slides to the previous or the next item. Endless sliding in one direction is possible. Example markup:
 
     <div class="scroller">
@@ -44,6 +46,18 @@ If you just need a UI container with items that can slide horizontally consider 
     </script>
 
 It's possible to display content with a JS scroller instead of a JS slider and vice versa.
+
+## Rating
+
+> Strictly speaking, the rating system is not part of a module.
+
+The rating system allows users to rate content with one to five stars. Similar to comments the type of content is not restricted: If you want to, anything can be rated anywhere. To integrate the rating system in a template, you may use this code:
+
+```php
+{!! Ratings::show('shoes', $shoe->id) !!}
+```
+
+In this example we assume there is a `Shoe` model and we want to allow users to rate shoes. The "shoes" string defines the identifier of the type of the content and the ID o which shoe the rating belongs. Users have to be logged into their account to rate something.
 
 ## Videos
 
