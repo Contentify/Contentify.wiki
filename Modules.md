@@ -8,11 +8,15 @@ If you want to enhance your website with a real eyecatcher a slider is your meth
 
 `categoryId` is the ID of the corresponding slide category aka the slider. You may add multiple slider widgets to one template. The widget basically adds the `modules/slides/views/widget.blade.php` template to the parent template. That's where the jQuery slider plugin is instantiated, like so:
 
-    $('#slider{{ $categoryId }}').contentifySlider();
+```js
+$('#slider{{ $categoryId }}').contentifySlider();
+```
 
 It's possible to pass options to it - take a look at `libs/slider.js` for a complete list:
 
-    $('#slider{{ $categoryId }}').contentifySlider({ autoplay: false });
+```js
+$('#slider{{ $categoryId }}').contentifySlider({ autoplay: false });
+```
 
 The slider widget comes with a default CSS styling. Don't hesitate to make any changes you want to adopt the styling to your website. It's located in the `frontend.css` stylesheet at the `.slider` class. You probably want to set the slider's height to an appropriate value.
 
@@ -24,26 +28,28 @@ The slider widget comes with a default CSS styling. Don't hesitate to make any c
 
 If you just need a UI container with items that can slide horizontally consider to implement a scroller instead of a slider. A scroller is an HTML container with a list of items and two scrolling buttons. Clicking on one of the buttons slides to the previous or the next item. Endless sliding in one direction is possible. Example markup:
 
-    <div class="scroller">
-        <ul class="layout-h">
-            <li>
-                Item 1
-            </li>
-            <li>
-                Item 2
-            </li>
-        </ul>
-        <a class="to-left" href="#">&lt;</a>
-        <a class="to-right" href="#">&gt;</a>
-    </div>
+```html
+<div class="scroller">
+    <ul class="layout-h">
+        <li>
+            Item 1
+        </li>
+        <li>
+            Item 2
+        </li>
+    </ul>
+    <a class="to-left" href="#">&lt;</a>
+    <a class="to-right" href="#">&gt;</a>
+</div>
 
-    {{ HTML::script('libs/scroller.js') }}
-    <script>
-        $(document).ready(function()
-        {
-            $('.scroller').contentifyScroller();
-        });
-    </script>
+{{ HTML::script('libs/scroller.js') }}
+<script>
+    $(document).ready(function()
+    {
+        $('.scroller').contentifyScroller();
+    });
+</script>
+```
 
 It's possible to display content with a JS scroller instead of a JS slider and vice versa.
 
