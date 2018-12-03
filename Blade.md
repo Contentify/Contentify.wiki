@@ -14,15 +14,18 @@ Two curly brackets are used to escape an expression. This will escape HTML entit
 
 If statements:
 
-    @if(true)
-        <p>Hello world!</p>
-    @endif
+```html
+@if(true)
+    <p>Hello world!</p>
+@endif
+```
 
 Loops:
 
-    @foreach ($users as $user)
-        <p>This is user {{ $user->id }}</p>
-    @endforeach
+```html
+@foreach ($users as $user)
+    <p>This is user {{ $user->id }}</p>
+@endforeach
 
 Blade transforms Blade syntax into PHP Syntax. So you can use PHP inside Blade expressions:
 
