@@ -39,7 +39,7 @@ Therefore, don't hesitate to create your own widgets or even [modules](Modules).
 
 ### Overwriting Module Routes
 
-Routes that are defined in the `app/Htpp/routes.php` file overwrite routes of modules if they share the same route path. So let's imagine you want to modify the `getIndex()` method of the `App\Modules\Contact\Http\Controllers\ContactController` to pass additional data to the contact form view. Instead of editing the method itself create a new route in `app/Http/routes.php` to overwrite the original route:
+Routes that are defined in the `routes/web.php` file overwrite routes of modules if they share the same route path. So let's imagine you want to modify the `getIndex()` method of the `App\Modules\Contact\Http\Controllers\ContactController` to pass additional data to the contact form view. Instead of editing the method itself create a new route in `routes/web.php` to overwrite the original route:
 
 ```php
 Route::get('contact', function()
@@ -51,7 +51,7 @@ Route::get('contact', function()
 Well, it's not always that simple. Even in this example, we face a challenge: We don't have access to controller methods. Since we are not inside a controller context we can't call `$this->pageView()` in the way the original method does. We have to create a new controller that extends the `BaseController` or even the `ContactController` class and implement the method there:
 
 ```php
-// app/Http/routes.php:
+// routes/web.php:
 Route::get('contact', 'app\Http\Controllers\MyContactController@getIndex');
 ```
 
