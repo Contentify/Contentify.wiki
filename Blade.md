@@ -35,23 +35,31 @@ Blade transforms Blade syntax into PHP Syntax. So you can use PHP inside Blade e
 
 Including a stylesheet:
 
-    {!! HTML::style('stylesheet.css') !!}
-    <!-- <link media="all" type="text/css" rel="stylesheet" href="http://localhost/contentify/stylesheet.css"> -->
+```html
+{!! HTML::style('stylesheet.css') !!}
+<!-- <link media="all" type="text/css" rel="stylesheet" href="http://localhost/contentify/stylesheet.css"> -->
+```
 
 Including a JavaScript file:
 
-    {!! HTML::script('script.js') !!}
-    <!-- <script src="http://localhost/contentify/script.js"></script> -->
+```html
+{!! HTML::script('script.js') !!}
+<!-- <script src="http://localhost/contentify/script.js"></script> -->
+```
 
 You should use Laravel's helpers to create links. Create a link to a given URL:
 
-    {!! link_to('http://www.google.com', 'Google') !!}
-    <!-- <a href="http://www.google.com">Google</a> -->
+```html
+{!! link_to('http://www.google.com', 'Google') !!}
+<!-- <a href="http://www.google.com">Google</a> -->
+```
 
 Generate a URL for an asset:
 
-    <img src="{{ asset('img/example.png') }}" />
-    <!-- <img src="http://localhost/contentify/img/example.png" /> -->
+```html
+<img src="{{ asset('img/example.png') }}" />
+<!-- <img src="http://localhost/contentify/img/example.png" /> -->
+```
 
 Why is the asset function helpful? Imagine you want to change the storage place of asset files. Maybe their new home is on the server of a Content Delivery Network (CDN). After moving them to their new destination all hard-coded URLs have to be changed by hand. Except those that use the asset function: change the path to the asset root folder and you are done.
 
@@ -65,7 +73,9 @@ Example - Blade:
 
 After compilation:
 
-    <?php echo $expression; ?>
+```php
+<?php echo $expression; ?>
+```
 
 ## Layouts
 
