@@ -51,11 +51,15 @@ To separate a "model class" and a "model object" we use the term "model class" h
 
 When putting data into the cache you should add a namespace to the key's name:
 
-    Cache::put('animals.unicorns.123', $unicorn, 60);
+```php
+Cache::put('animals.unicorns.123', $unicorn, 60);
+```
 
 This will help to avoid collisions. You may even prefix all you caching keys with a unique prefix such as `app` or `my`:
 
-    Cache::put('app.animals.unicorns.123', $unicorn, 60);
+```php
+Cache::put('app.animals.unicorns.123', $unicorn, 60);
+```
 
 ## Form Input Names
 
