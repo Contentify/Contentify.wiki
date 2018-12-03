@@ -50,10 +50,12 @@ A request arrives to your webserver. How can PHP know what to do with this reque
 
 This example will create a route for `/cookie` (e. g. `http://localhost/contentify/cookie`) and output 'Hello World!' if this route is hit:
 
-    Route::get('cookie', function()
-    {
-        return 'Cookies are delicious!';
-    });
+```php
+Route::get('cookie', function()
+{
+    return 'Cookies are delicious!';
+});
+```
 
 Not that the Closure returns a string. This is a very simple response. Laravel has a `Response` class providing more methods for building HTTP responses.
 
@@ -63,7 +65,9 @@ Who will process a request? A simple Closure as seen before or a controller if y
 
 How can we create a route that a controller can handle? Simple:
 
-    Route::get('cookies/{id}', 'CookieController@getShow');
+```php
+Route::get('cookies/{id}', 'CookieController@getShow');
+```
 
 This will call the method getIndex of the controller `CookieController` if `/cookies/123` is hit.
 
@@ -71,21 +75,25 @@ This will call the method getIndex of the controller `CookieController` if `/coo
 
 Controller example:
 
-    class CookieController {
-        public function getShow($id)
-        {
-            $cookie = getCookie($id); // getCookie is a dummy function to get a cookie from the database
-            return View::make('cookie_recipe', array($cookie));
-        }
+```php
+class CookieController {
+    public function getShow($id)
+    {
+        $cookie = getCookie($id); // getCookie is a dummy function to get a cookie from the database
+        return View::make('cookie_recipe', array($cookie));
     }
+}
+```
 
 There was some talking about a response. If a controller returns a string or a view Laravel will create a proper response from it. But of course you can create a response by your own:
 
-    public function getShow($id)
-    {
-        $statusCode = 200; // "Ok"
-        return Response::make("Cookie {$id} at your service!", $statusCode);
-    }
+```php
+public function getShow($id)
+{
+    $statusCode = 200; // "Ok"
+    return Response::make("Cookie {$id} at your service!", $statusCode);
+}
+```
 
 ## Database
 
@@ -93,12 +101,16 @@ Laravel has a class named DB to access the database. It can handle raw SQL queri
 
 Do you remember the magical getCookie($id) method from the cookie example? Sad news: there is no getCookie method. Good news: It's a piece of cake (or cookie?) to replace it. Here is a working implementation:
 
-    $cookie = Cookie::find($id);
+```php
+$cookie = Cookie::find($id);
+```
 
 It's that simple! Here is the Cookie class:
 
-    class Cookie extends Eloquent {
+```php
+class Cookie extends Eloquent {
 
-    }
+}
+```
 
 In fact, this is all we need if the database table's name is "cookies". Laravel will pluralize the model's name and receive all attributes from the database table. Later on, models will most likely have some code but that's it for now.
