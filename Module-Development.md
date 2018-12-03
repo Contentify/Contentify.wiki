@@ -51,10 +51,12 @@ Possible properties are:
 
 The `Http/routes.php` file is some kind of a clone of `app/Http/routes.php`. But since this is a module Contentify has a helper class called `ModuleRoute`. It creates some shortcuts to routing functions. Example file:
 
-    ModuleRoute::context(__DIR__);
+```php
+ModuleRoute::context(__DIR__);
 
-    ModuleRoute::resource('admin/games', 'AdminGamesController');
-    ModuleRoute::post('admin/games/search', 'AdminGamesController@search');
+ModuleRoute::resource('admin/games', 'AdminGamesController');
+ModuleRoute::post('admin/games/search', 'AdminGamesController@search');
+```
 
 The context method sets the module context to the current module. This is essential to notify the helper about the module it' i's working with. When calling methods such as resource the helper will know to which module they belong. Read more in [the module routing chapter](Module Routing). Of course, Laravel's `Route` class is still available.
 
@@ -62,11 +64,13 @@ The context method sets the module context to the current module. This is essent
 
 Whenever a Laravel method is called that accesses data that is tied to a module `::` is the separator.
 
-    // Recieve line "name" from app/modules/cookies/lang/../cake.php:
-    $name = trans('cookies::cake.name'); 
+```php
+// Recieve line "name" from app/modules/cookies/lang/../cake.php:
+$name = trans('cookies::cake.name'); 
 
-    // Make view from app/modules/cookies/view/cookie.php:
-    $view = View::make('cookies::cookie');
+// Make view from app/modules/cookies/view/cookie.php:
+$view = View::make('cookies::cookie');
+```
 
 ## Module Installer
 
@@ -80,32 +84,34 @@ The execute method of the installer may return three kinds of values:
 
 If the return values is not a boolean it will be added to the page output. You may use this to render forms if the installer needs to request user input. This fictional example creates a view that renders a form with a single field `tableName` at step 0. The form action is set to the URL of the next step. In step 1 the installer takes the field value and creates a table with the custom name. At the end of step 1, the method returns true to indicate the end of the installation.
 
-    namespace App\Modules\Example;
+```
+namespace App\Modules\Example;
 
-    use View, ModuleInstaller;
+use View, ModuleInstaller;
 
-    class Installer extends ModuleInstaller {
+class Installer extends ModuleInstaller {
 
-        public function execute($step)
-        {
-            if ($step == 0) {
-                $url = $this->nextStep();
+    public function execute($step)
+    {
+        if ($step == 0) {
+            $url = $this->nextStep();
 
-                return View::make('cookies::cookie_installer', $url);
-            } else {
-                $tableName = Input::get('tableName', 'cookies');
+            return View::make('cookies::cookie_installer', $url);
+        } else {
+            $tableName = Input::get('tableName', 'cookies');
 
-                Schema::create($tableName, function($table)
-                {
-                    $table->increments('id');
-                    // ...
-                });
+            Schema::create($tableName, function($table)
+            {
+                $table->increments('id');
+                // ...
+            });
 
-                return true;
-            }
+            return true;
         }
-
     }
+
+}
+```
 
 Did you notice the `nextStep` method? This is a method provided by the base class. Its a helper and returns the URL of the "next step" of the current installation. If passed to a view its possible to create a link the user has to click to proceed to the next step.
 
