@@ -55,7 +55,7 @@ If you just need a UI container with items that can slide horizontally consider 
 
 It's possible to display content with a JS scroller instead of a JS slider and vice versa.
 
-## Rating
+## Ratings
 
 > Strictly speaking, the rating system is not part of a module.
 
