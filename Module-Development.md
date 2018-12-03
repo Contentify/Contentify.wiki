@@ -31,10 +31,12 @@ PHP files that handle backend stuff should have an "admin" prefix.
 
  `module.json` is a config file containing the configuration of the module. Minimum example file:
 
-    {
-        "Slug": "Games",
-        "enabled": true
-    }
+```json
+{
+    "Slug": "Games",
+    "enabled": true
+}
+```
 
 Possible properties are:
 
