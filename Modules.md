@@ -20,7 +20,9 @@ $('#slider{{ $categoryId }}').contentifySlider({ autoplay: false });
 
 The slider widget comes with a default CSS styling. Don't hesitate to make any changes you want to adopt the styling to your website. It's located in the `frontend.css` stylesheet at the `.slider` class. You probably want to set the slider's height to an appropriate value.
 
-    .slider { position: relative; width: 100%; height: 245px; /* Height of a single slide */ }
+```css
+.slider { position: relative; width: 100%; height: 245px; /* Height of a single slide */ }
+```
 
 ## Scrollers
 
