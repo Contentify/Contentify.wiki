@@ -12,9 +12,11 @@ The navigation module includes a widget to display a breadcrumb navigation. Add 
 
 The variable `breadcrumb` is filled by the constrcutor of the base controller. It only contains the name of the current module. To pass trough a more detailed navigation you may use the breadcrumb method provided by the base controller:
 
-    // Inside of a controller that is inheriting from BaseController:
-    $links = ['News' => url('news'), 'We invented a new cookie recipe' => url('news/123')];
-    $this->breadcrumb($links);
+```php
+// Inside of a controller that is inheriting from BaseController:
+$links = ['News' => url('news'), 'We invented a new cookie recipe' => url('news/123')];
+$this->breadcrumb($links);
+```
 
 The rendered links are wrapped into a `<div>` element with the class `breadcrumb-navi`. You are free to change the style of this class.
 
@@ -22,7 +24,9 @@ The rendered links are wrapped into a `<div>` element with the class `breadcrumb
 
 The base controller offers a method to set the title for the main template:
 
-    $this->title('Great cookie recipe');
+```php
+$this->title('Great cookie recipe');
+```
 
 The title is stored in the `title`variable. There's a macro available to render the title:
 
@@ -34,7 +38,9 @@ Controllers may use the title method to assign a custom title to the web page.
 
 The base controller offers a method to add meta tags to the main template:
 
-    $this->metaTag('name', 'content');
+```php
+$this->metaTag('name', 'content');
+```
 
 The tags are store in the `metaTags` variable. It's easy to render these tags inside the template:
 
@@ -46,8 +52,10 @@ The tags are store in the `metaTags` variable. It's easy to render these tags in
 
 The base controller offers a method to bind an `OpenGraph` object to the main template:
 
-	$openGraph = new OpenGraph();
-	$openGraph->title($this->title)
-    $this->openGraph($openGraph);
+```php
+$openGraph = new OpenGraph();
+$openGraph->title($this->title)
+$this->openGraph($openGraph);
+```
 
 Take a look at the package's [GitHub page](https://github.com/chriskonnertz/open-graph) for the details or at the `openGraph` method of the `App\Modules\News\News` model for an example.
