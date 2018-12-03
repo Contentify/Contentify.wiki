@@ -37,35 +37,41 @@ If a method does not work in the way it's intended or the task to perform is too
 
 The simplest way to implement another behaviour for a CRUD action is to rename the method and to create a new one:
 
-    // app/Http/Controllers/ExampleController.php that extends BackController
+```php
+// app/Http/Controllers/ExampleController.php that extends BackController
 
-    use ModelHandlerTrait {
-        create as traitCreate;
-    }
+use ModelHandlerTrait {
+    create as traitCreate;
+}
 
-    public function create()
-    {
-        // Your implementation
-    }
+public function create()
+{
+    // Your implementation
+}
+```
 
 Ofcourse you are still able to call the method of the ModelHandlerTrait class:
 
-    public function create()
-    {
-        // Do stuff before...
+```php
+public function create()
+{
+    // Do stuff before...
 
-        $this->traitCreate();
+    $this->traitCreate();
 
-        // ...and after calling the method of the ModelHandlerTrait.
-    }
+    // ...and after calling the method of the ModelHandlerTrait.
+}
+```
 
 It's possible to add extra data to the view that's created by a ModelHandlerTrait method:
 
-    public function create()
-    {
-        $this->traitCreate();
+```php
+public function create()
+{
+    $this->traitCreate();
 
-        $games = Game::all();
+    $games = Game::all();
 
-        $this->layout->page->with('games');
-    }
+    $this->layout->page->with('games');
+}
+```
