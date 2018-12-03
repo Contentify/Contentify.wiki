@@ -14,15 +14,19 @@ As the CMS uses Laravel you should know that widgets are implemented as classes 
 
 Creating widgets is simple. Here is an example:
 
-    class ExampleWidget extends Widget {
-        public function render($parameters = array())
-        {
-            return 'Hello world!';
-        }
+```php
+class ExampleWidget extends Widget {
+    public function render($parameters = array())
+    {
+        return 'Hello world!';
     }
+}
+```
 
 Widgets implement the render method. They always return a string. Controllers return a response, but widgets don't. It's recommended to never return a view. Instead, call the render method:
 
-    return View::make('example')->render();
+```php
+return View::make('example')->render();
+```
 
 This may seem like an overhead but it makes debugging easier. If an error occurs inside the view's render method and you do not use render() Laravel will blame "View::__toString() must not throw an exception" instead of explaining what the actual error is.
