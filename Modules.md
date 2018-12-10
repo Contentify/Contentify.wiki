@@ -87,6 +87,13 @@ Pages are containers for rich-texts. There are three types of pages:
 - **Page**: Similar to blog posts, but they do not have a comment section.
 - **Custom Content**: They are meant to be included somewhere else, for example, you may use them as editor templates and add them to texts by clicking on the "insert template" button. You may also include them on your website with the help of the `Pages::Fragment` widget. This allows you to create parts of the website that can easily be modified in the backend.
 
+## Events
+
+The events module comes with two widgets:
+
+- **Events widget**: Display events (up to a given maximum) ordered by the date and time when they start in a table
+- **Calendar widget**: Displays the current month and all of its events as a calendar. Allows to switch to other months. It loads the events of the chosen month via AJAX.
+
 ## Shoutbox
 
 The "Shouts" module focuses on a single widget, the shout box widget. It is a very simple chat for your website.
