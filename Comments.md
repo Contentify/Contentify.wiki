@@ -2,7 +2,7 @@ The comments system is a built-in feature that is realised as a class: `Contenti
 
 > `foreignType` is not limited to the use of models. It can be any string as long as it's a unique identifier. If you introduce a new type, ensure its unique, for example by using the full qualified name of the model it refers to.
 
-Due to its flexibility, all comments are stored in a single database table. The comment system is independent. There is no direct connection between the comment class and a controller or model. This makes it easy to integrate it.
+Due to its flexibility, all comments are stored in a single database table. The comment system is independent. There is no direct connection between the comment class and a controller or model. This makes it easy to integrate.
 
 Call the show method to render the comment widget in a template:
 
