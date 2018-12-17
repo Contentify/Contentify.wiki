@@ -65,7 +65,7 @@ The rating system allows users to rate content with one to five stars. Similar t
 {!! Ratings::show('shoes', $shoe->id) !!}
 ```
 
-In this example we assume there is a `Shoe` model and we want to allow users to rate shoes. The "shoes" string defines the identifier of the type of the content and the ID o which shoe the rating belongs. Users have to be logged into their account to rate something.
+In this example we assume there is a `Shoe` model and we want to allow users to rate shoes. The "shoes" string defines the identifier of the type of the content and the ID the concrete shoe the rating belongs to. Users have to be logged into their account to rate something.
 
 ## Videos
 
