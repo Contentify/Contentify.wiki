@@ -1,4 +1,4 @@
-The comments system is a built-in feature that is realised as a class: `Contentify\Comments` (aliased as `Comments`) Every comment has two attributes that connect it to a content object. `foreignType` is the name of the object type, for example, the name of a model such as "news". `foreignId` is optional (`null` or `int`) and is the ID of the related object.
+The comments system is a built-in feature that is realised as a class: `Contentify\Comments` (aliased as `Comments`) Every comment has two attributes that connect it to a content object: `foreignType` is the name of the object type, for example, the name of a model such as "news". `foreignId` is optional (`null` or `int`) and is the ID of the related object.
 
 > `foreignType` is not limited to the use of models. It can be any string as long as it's a unique identifier.
 
