@@ -4,14 +4,14 @@ The comments system is a built-in feature that is realised as a class: `Contenti
 
 Due to its flexibility, all comments are stored in a single database table. The comment system is independent. There is no direct connection between the comment class and a controller or model. This makes it easy to integrate.
 
-Call the show method to render the comment widget in a template:
+Call the `show` method to render the comment widget in a template:
 
     {{ Comments::show('news', $news->id) }}
     <!-- show($foreignType, $foreignID) }} -->
 
 ### Count comments
 
-Laravel doesn't support relations that have composite foreign keys. Therefore models cannot establish a relationship to the `Comment` model. A common task is to count the comments that are related to an entity (for example a news post). The `Comment` class offers a method to perform this task:
+Laravel doesn't support relations that have composite foreign keys. Therefore models cannot establish a relationship to the `Comment` model. A common task is to count the comments that are related to an entity (for example a news post). The `Comment` class offers the `count` method to perform this task:
 
 ```php
 // Excerpt of the news model
