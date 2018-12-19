@@ -22,7 +22,7 @@ Open the file `config/app.php` with a text editor. Now find this code (typically
 ```php
     'debug' => env('APP_DEBUG', true),
 ```
-Replace `true` with `false`.
+Replace `true` with `false`. Another way is to set the environment variable `APP_DEBUG` to `false`.
 
 ## How can I move the website to another location?
 
