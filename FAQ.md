@@ -33,6 +33,10 @@ Replace `true` with `false`.
 5. Create the cron job
 6. Clear the cache
 
+## Can I skip updates?
+
+No, you cannot. If, for example, your website is running with Contentify 2.4 you cannot directly update to v2.6 but you have to update to v2.5 first and afterwards update to v2.6.
+
 ## How can I fight spambots?
 
 Per default users that register are activated right away. You can change this behaviour: Open `app/Modules/Auth/Http/Controllers/RegistrationController.php` and set `AUTO_ACTIVATE` to false. If set to false, an admin has to activate new users manually. To activate a user, switch to the admin interface, open the users module page, find the user, click on the "edit" button and set the "activated" checkbox on true.
