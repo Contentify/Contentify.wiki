@@ -87,20 +87,24 @@ Pages are containers for rich-texts. There are three types of pages:
 - **Page**: Similar to blog posts, but they do not have a comment section.
 - **Custom Content**: They are meant to be included somewhere else, for example, you may use them as editor templates and add them to texts by clicking on the "insert template" button. You may also include them on your website with the help of the `Pages::Fragment` widget. This allows you to create parts of the website that can easily be modified in the backend.
 
-The pages module also includes the short biography widget. You may edit the short biography on the general configuration page. This field is supposed to give a brief summary about your organisation, project or website in general. You may use the short biography widget to actually display the short biography somewhere on the website.
+The pages module also includes the short biography widget. You may edit the short biography on the general configuration page. This field is supposed to give a brief summary about your organization, project or website in general. You may use the short biography widget to actually display the short biography somewhere on the website.
 
 ## Events
 
 The events module comes with two widgets:
 
 - **Events widget**: Display events (up to a given maximum) ordered by the date and time when they start in a table
-- **Calendar widget**: Displays the current month and all of its events as a calendar. Allows to switch to other months. It loads the events of the chosen month via AJAX.
+- **Calendar widget**: Displays the current month and all of its events as a calendar. Allows switching to other months. It loads the events of the chosen month via AJAX.
+
+## Partners
+
+In the partners module, you may create entries for all of your partners and sponsors. We recommend creating one category for your partners and one for your sponsors. You may use the partners widget to display your partners and sponsors on your website. Use the category parameter of the widget to only show partners _or_ sponsors.
 
 ## Shoutbox
 
 The "Shouts" module focuses on a single widget, the shout box widget. It is a very simple chat for your website.
 
-> Technically the shout box is pretty rudimentary. Therefore it might not perform well on websites with much traffic. We do not recommend to use it on a page of your website that is accessible by everyone (for example the landing page) if your websites has more than 1000 daily visitors.
+> Technically the shout box is pretty rudimentary. Therefore it might not perform well on websites with much traffic. We do not recommend to use it on a page of your website that is accessible by everyone (for example the landing page) if your website has more than 1000 daily visitors.
 
 Use the shout box widget by adding this code to a Blade template: `@widget('Shouts::Shouts')`
 
