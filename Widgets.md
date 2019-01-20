@@ -25,7 +25,7 @@ class ExampleWidget extends Widget {
 }
 ```
 
-Widgets implement the render method. They always return a string. Controllers return a response, but widgets don't. It's recommended to never return a view. Instead, call the render method:
+Widgets implement the render method. They **always** have to return a string. They are not allowed to return `null`. Controllers return a response, but widgets don't. If you want to return a view, instead call its render method:
 
 ```php
 return View::make('example')->render();
