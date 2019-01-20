@@ -18,7 +18,7 @@ Creating widgets is simple. Here is an example:
 
 ```php
 class ExampleWidget extends Widget {
-    public function render($parameters = array())
+    public function render(array $parameters = []) : string
     {
         return 'Hello world!';
     }
