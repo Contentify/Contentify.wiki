@@ -43,7 +43,7 @@ Per default users that register are activated right away. You can change this be
 
 ## How can I host this CMS with DigitalOcean?
 
-If you do not have a hosting service so far or it does not meet the requirements listed above we suggest giving [DigitalOcean](http://www.digitalocean.com) a try. They offer an SSD server with 512 MB RAM and 20 GB disk space for only 5 USD per month.
+If you do not have a hosting service so far or it does not meet the requirements listed above we suggest giving [DigitalOcean](http://www.digitalocean.com) a try. They offer an SSD server with 1 GB RAM and 25 GB disk space for a very low montly price.
 
 * Create a new droplet with Ubuntu. Choose to install the LAMP (Linux, Apache, MySQL and PHP) stack.
 * Connect to your server using an SSH client (e. g. [PuTTY](http://www.putty.org) for Windows)
