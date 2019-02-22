@@ -73,7 +73,9 @@ Read more about it [in this issue](https://github.com/Contentify/Contentify/issu
 
 ## The website is slow
 
-Try to disable those modules your website does not use. Open the `app/Modules/ModuleName/module.json` of each of those modules and set the `enabled` property to `false`. Then clear the application cache: `php artisan cache:clear`
+The website might be slow when in development environment or when the debug mode is enabled. That's nothing to worry about too much. If it is slow in a production environment please make sure all development/debug stuff has been disabled. Especially Xdebug should not run. 
+
+If your website has become slow after running in production for  a long time (months or years) please contact us. We do not have any valid statistics about long-term performance of huge websites running on Contentify so there might be performance issues. If so, please let us know. We offer to do a performance analysis *for free* and we will use the information gathered in this analysis to improve performance.
 
 ## Class not found
 
