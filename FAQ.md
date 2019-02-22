@@ -64,7 +64,9 @@ Steam login is built-in but nothing else. Nevertheless, the CMS is well prepared
 
 ## Do you plan to extend language support?
 
-Yes, we plan to extend language support by adding more interface languages. We do not plan to allow translation of contents. Also, English is the primary language. Very few text strings may not be translated at all.
+- Yes, we plan to extend language support by adding more interface languages
+- We do not plan to allow translation of contents. 
+- Also, English is the primary language. Very few text strings may not be translated at all.
 
 ## How can I generate all the favicons?
 
