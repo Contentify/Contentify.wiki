@@ -29,7 +29,7 @@ _Thank you @batafly5 for this hint_
 
 That's true - because it is not a real "physical" directory on your hard disk. It is just a route. It looks like a path to of a directory but actually, it is not, it is just a URL that with help of a [.htaccess](https://github.com/Contentify/Contentify/blob/v2.6/public/.htaccess) file is internally routed to a PHP controller script.
 
-If you cannot access this URL via a web browser than your server is not configurated correctly. When using Apache please make sure that URL rewriting is enabled. To activate mod_rewrite on a Debian distribution, execute `sudo a2enmod rewrite`. Sometimes you also have to allow the `.htaccess` file to override standard website configs.
+If you cannot access this URL via a web browser then your server is not configurated correctly. When using Apache please make sure that URL rewriting is enabled. To activate mod_rewrite on a Debian distribution, execute `sudo a2enmod rewrite`. Sometimes you also have to allow the `.htaccess` file to override standard website configs.
 
 ## Installation: execution time exceeded
 
