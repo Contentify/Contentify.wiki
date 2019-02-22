@@ -74,10 +74,10 @@ There are a lot of possible (fav)icons you may want to generate. If you have Nod
 
 ## How can I enable the STEAM login?
 
-2. In your browser, navigate to the STEAM API key website: https://steamcommunity.com/dev/apikey
-3. Login and then copy your API key
-4. Open the file `config/steam-auth.php` with a text editor
-5. Paste your key in the `api_key` section and save the file
+1. In your browser, navigate to the STEAM API key website: https://steamcommunity.com/dev/apikey
+2. Login and then copy your API key
+3. Open the file `config/steam-auth.php` with a text editor
+4. Paste your key in the `api_key` section and save the file
 
 ## How can I embed Twitch Streams?
 
