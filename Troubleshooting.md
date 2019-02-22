@@ -59,7 +59,7 @@ If a "foreign key constraint fails" exception is thrown, check if Eloquent is tr
 
 Make sure you PHP's GD lib is installed: Login to your website, go to the admin interface, then in the navigation go to "website" and then to "settings". Click on "PHP Info" and search for "GD Support". If you cannot find this string, GD lib is not installed. 
 
-If you use PHP 5 with Ubuntu you can install it with this console command: `sudo apt-get install php5-gd`
+If you use PHP 7 with Ubuntu you can install it with this console command: `sudo apt-get install php7.0-gd`
 
 ## Form field value not saved
 
