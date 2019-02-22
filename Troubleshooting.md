@@ -41,7 +41,7 @@ If PHP cancels the database setup with a "Maximum execution time of 30 seconds e
 
 ## PHP: maximum function nesting level reached
 
-The exception (e. g. "Maximum function nesting level of '100' reached, aborting!") is caused by XDebug. It's not a bug of Laravel or the CMS. Open your `php.ini` and change (or add if it does not exist) `xdebug.max_nesting_level` to a value higher than 100, for instance, 512 (that's what [Laravel Homestead](https://github.com/laravel/settler/blob/master/scripts/provision.sh#L125) uses), or update XDebug since it uses a higher default value in newer versions.
+The exception (e. g. "Maximum function nesting level of '100' reached, aborting!") is caused by XDebug. It's not a bug of Laravel or the CMS. Open your `php.ini` and change (or add if it does not exist) `xdebug.max_nesting_level` to a value higher than 100, for instance, 512 (that's what [Laravel Homestead](https://github.com/laravel/settler/blob/v7.1.0/scripts/provision.sh#L134) uses), or update XDebug since it uses a higher default value in newer versions.
 
 ## CSRF token mismatch exception
 
