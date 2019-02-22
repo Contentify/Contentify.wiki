@@ -106,7 +106,7 @@ No, we do not offer a desktop application that you can use to control your websi
 2. Download and follow their guide
 3. Make a desktop application of your website
 
-_Disclaimer_: We do not offer any support for Nativefier so if you try this, you have to solve problems on your own.
+_Disclaimer_: We do not offer any support for Nativefier so if you try this, you have to solve any occuring problems on your own.
 
 ## Who is this daemon user?
 
