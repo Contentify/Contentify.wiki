@@ -1,4 +1,6 @@
-Contentify follows the modern principle of seperation between custom and vendor code. In simple words, from your point of view, (almost) the whole Contentify code is vendor code that you should not touch. Why? Because updates would overwrite your changes so you had to re-apply them manually after each update. Ewww... Before Contentify 3.0 it was challenging to modify the CMS without touching the code of Contentify. This has been improved with Contentify 3.0. In this chapter we will discuss how to enhance Contentify in a way that is update-safe.
+Contentify follows the modern principle of seperation between custom and vendor code. In simple words, from your point of view, (almost) the whole Contentify code is vendor code that you should not touch. Why? Because updates would overwrite your changes so you had to re-apply them manually after each update. Ewww... 
+
+Before Contentify 3.0 it was challenging to modify the CMS without touching the code of Contentify. This has been improved with Contentify 3.0. In this chapter we will discuss how to enhance Contentify in a way that is update-safe.
 
 ## Never touch vendor code
 
