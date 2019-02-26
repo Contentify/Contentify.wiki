@@ -51,7 +51,7 @@ class MyContactController extends App\Modules\Contact\Http\Controllers\ContactCo
 
 ## Events
 
-Laravel comes with an integrated [event system](https://laravel.com/docs/5.5/events). Contentify uses this event system to trigger events when important things happen. You can create you own listener class that then listens to an event and does something when the event is triggered. The cool thing is that you do not have to modify Contentify's code to add your own listener, so this is update-safe. When we change Contentify's c ode we will try to leave all events untouched so that you can rely on them. If we have to change or remove an event we will add a note to the release of the new version.
+Laravel comes with an integrated [event system](https://laravel.com/docs/5.5/events). Contentify uses this event system to trigger events when important things happen. You can create you own listener class that then listens to an event and does something when the event is triggered. The cool thing is that you do not have to modify Contentify's code to add your own listener, so this is update-safe. When we change Contentify's code we will try to leave all events untouched so that you can rely on them. If we have to change or remove an event we will add a note to the release of the new version.
 
 > You think that a specific event is missing? Let us know, we will add it if we agree that it is missing!
 
