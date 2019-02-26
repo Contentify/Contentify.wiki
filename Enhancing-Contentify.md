@@ -1,0 +1,49 @@
+Contentify follows the modern principle of seperation between custom and vendor code. In simple words, from your point of view, the whole Contentify code is vendor code that you should not touch. Why? Because updates would overwritte your changes so you had to re-apply them manually after each update. Ewww... Before Contentify 3.0 it was challenging to modify the CMS without touching the code of Contentify. This has been improved with Contentify 3.0. In this chapter we will discuss how to enhance Contentify in a way that is update-safe.
+
+## Never touch vendor code
+
+This is the one and only rule to follow. Never touch vendor code! This is true for PHP code, JavaScript code, HTML code and even CSS code. When ever you want to change a part of Contentify and you believe you have to touch Contentify's code for this... don't. Do not touch vendor code. You have to figure out a way to achieve your goal without touching the vendor code. How? We will try to give you the tools to avoid touching vendor code in the following sections.
+
+## Overwriting CSS/LESS and JavaScript code
+
+When you want to cahnge the style of your website, the first place to do so is in the settings page of your website. It offers a section where you can add custom LESS code and custom JavaScript code.
+
+> Your custom LESS code will be compiled to CSS code.
+
+## Overwriting PHP code
+
+You should never directly change Contentify's PHP code. Especially do not touch the code in the `contentify? subdolfer and in `app/Modules` since this code usually changes with every update of Contentify. Feel free to modify the PHP config files in the `config` subfolder.
+
+### Overwriting Module Routes
+
+Routes that are defined in the `routes/web.php` file overwrite routes of modules if they share the same route path. So let's imagine you want to modify the `getIndex()` method of the `App\Modules\Contact\Http\Controllers\ContactController` to pass additional data to the contact form view. Instead of editing the method itself create a new route in `routes/web.php` to overwrite the original route:
+
+```php
+Route::get('contact', function()
+{
+    // do something
+});
+```
+
+Well, it's not always that simple. Even in this example, we face a challenge: We don't have access to controller methods. Since we are not inside a controller context we can't call `$this->pageView()` in the way the original method does. We have to create a new controller that extends the `BaseController` or even the `ContactController` class and implement the method there:
+
+```php
+// routes/web.php:
+Route::get('contact', 'app\Http\Controllers\MyContactController@getIndex');
+```
+
+```php
+// app/Http/controllers/MyContactController.php:
+<?php
+
+class MyContactController extends App\Modules\Contact\Http\Controllers\ContactController {
+
+    public function getIndex()
+    {
+        $extraData = array('exampleValue' => 123);
+        $this->pageView('contact::form', $extraData);
+    }
+
+}
+```
+
