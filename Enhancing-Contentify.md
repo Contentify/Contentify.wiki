@@ -16,6 +16,8 @@ When you want to cahnge the style of your website, the first place to do so is i
 
 You should never directly change Contentify's PHP code. Especially do not touch the code in the `contentify` subfolder and in `app/Modules` since this code usually changes with every update of Contentify. Feel free to modify the PHP config files in the `config` subfolder though.
 
+Instead, only write or change code in your own modules. Modules are Contentify's plugins. So when you want to change Contentify's code you should do it indirectly by writing code in your own module that overwrites the behaviour of Contentify. Wait a second... your own module? Yep. No worries, we have already prepared a default custom module, so you do not have to create a new module by your own. This custom module will not be overwritten by updates so it is update-safe.
+
 ### Overwriting Module Routes
 
 Routes that are defined in the `routes/web.php` file overwrite routes of modules if they share the same route path. So let's imagine you want to modify the `getIndex()` method of the `App\Modules\Contact\Http\Controllers\ContactController` to pass additional data to the contact form view. Instead of editing the method itself create a new route in `routes/web.php` to overwrite the original route:
