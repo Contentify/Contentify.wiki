@@ -8,11 +8,11 @@ This is the one and only rule to follow. Never touch vendor code! This is true f
 
 When you want to cahnge the style of your website, the first place to do so is in the settings page of your website. It offers a section where you can add custom LESS code and custom JavaScript code.
 
-> Your custom LESS code will be compiled to CSS code.
+> Your custom LESS code will be compiled to CSS code and then published in the `public/css` folder.
 
 ## Overwriting PHP code
 
-You should never directly change Contentify's PHP code. Especially do not touch the code in the `contentify? subdolfer and in `app/Modules` since this code usually changes with every update of Contentify. Feel free to modify the PHP config files in the `config` subfolder.
+You should never directly change Contentify's PHP code. Especially do not touch the code in the `contentify` subfolder and in `app/Modules` since this code usually changes with every update of Contentify. Feel free to modify the PHP config files in the `config` subfolder though.
 
 ### Overwriting Module Routes
 
