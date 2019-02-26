@@ -33,7 +33,7 @@ Contentify delivers several [widgets](Widgets). They are handy little helpers th
 
 Contentify aims to provide as many features as possible out of the box. But it's meant to be a solid basement, not an all-in-one solution suitable for every purpose. If you reach its boundaries - expand them! One of our primary goals is to make customization as convenient as possible. 
 
-Therefore, don't hesitate to create your own widgets or even [modules](Modules). Integrate the CSS framework of your choice, for example, Bootstrap. It's easy since the HTML files are prepared for Bootstrap. Utilize the power of [Composer](https://getcomposer.org) and [Packagist](https://packagist.org): Choose of thousands of packages that are easy to install since Laravel comes with Composer support. There is even more: Enjoy hundreds of packages that are developed [especially for Laravel](http://packalyst.com).
+Therefore, don't hesitate to create your own widgets or even [modules](Modules). Utilize the power of [Composer](https://getcomposer.org) and [Packagist](https://packagist.org): Choose of thousands of packages that are easy to install since Laravel comes with Composer support. There is even more: Enjoy hundreds of packages that are developed [especially for Laravel](http://packalyst.com).
 
 ## Extending the CMS
 
