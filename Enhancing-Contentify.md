@@ -49,3 +49,6 @@ class MyContactController extends App\Modules\Contact\Http\Controllers\ContactCo
 }
 ```
 
+## Still do not know how to achieve your goal?
+
+Feel free to ask us! We know that it is a challenge to modify Contentify without touching it's core code, so we are here to help.
