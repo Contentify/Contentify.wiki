@@ -23,6 +23,7 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 * [Differences To Laravel](Differences-To-Laravel)
 * [Conventions](Conventions)
 * [Website Development](Website-Development)
+* [Enhancing Contentify](Enhancing-Contentify)
 * [Creating Layouts](Creating-Layouts)
 * [Themes](Themes)
 * [Modules](Modules)
