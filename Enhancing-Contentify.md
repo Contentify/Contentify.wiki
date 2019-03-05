@@ -12,7 +12,7 @@ When you want to cahnge the style of your website, the first place to do so is i
 
 > Your custom LESS code will be compiled to CSS code and then published in the `public/css` folder.
 
-If you paln to make extensive changes to the CSS/LESS code, we recommend that you create you own [theme](Themes).
+If you plan to make extensive changes to the CSS/LESS code, we recommend that you create you own [theme](Themes).
 
 ## Overwriting PHP code
 
