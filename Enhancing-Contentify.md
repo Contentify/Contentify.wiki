@@ -12,6 +12,8 @@ When you want to cahnge the style of your website, the first place to do so is i
 
 > Your custom LESS code will be compiled to CSS code and then published in the `public/css` folder.
 
+If you paln to make extensive changes to the CSS/LESS code, we recommend that you create you own [theme](Themes).
+
 ## Overwriting PHP code
 
 You should never directly change Contentify's PHP code. Especially do not touch the code in the `contentify` subfolder and in `app/Modules` since this code usually changes with every update of Contentify. Feel free to modify the PHP config files in the `config` subfolder though.
