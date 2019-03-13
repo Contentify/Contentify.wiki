@@ -18,9 +18,9 @@ In general, you may host Contentify on any environment that fulfils the requirem
 
 If [PHP extensions](#server-requirements) are missing, you have to install them. The CMS cannot run without them being installed. Unfortunately installing PHP extensions can be a challenge. Therefore here are some hints.
 
-The first step on your Windows environment is to open `php\php.ini` (if you are using XAMPP it's `<xammp>\php\php.ini`) and to search for the name of the extension like so: `;extension=php_fileinfo.dll` If you find this line remove the semicolon to activate the extension. If you don't find it, you need to download the extension first and then add it to the `php.ini`. 
-
 On Linux-based environments, it depends on your distribution. Perhaps you are able to install the mod via `apt-get`. For example, if you use PHP 7 on Ubuntu you may install the mbstring extension with this command: `sudo apt-get install php7.0-mbstring` If you need to install the libxml package use this command: `sudo apt-get install php7.0-xml`
+
+The first step on your Windows environment is to open `php\php.ini` (if you are using XAMPP it's `<xammp>\php\php.ini`) and to search for the name of the extension like so: `;extension=php_fileinfo.dll` If you find this line remove the semicolon to activate the extension. If you don't find it, you need to download the extension first and then add it to the `php.ini`. 
 
 # Get Contentify
 
