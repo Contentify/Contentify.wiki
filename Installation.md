@@ -1,6 +1,6 @@
 # Server Requirements
 
-* PHP 5.6.4 or higher
+* PHP 5.6.4 or higher _(v3.0 will require PJP 7.0 at least)_
 * OpenSSL PHP Extension
 * Mbstring PHP Extension
 * Tokenizer PHP Extension
