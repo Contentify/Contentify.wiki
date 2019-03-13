@@ -4,7 +4,7 @@ Yes, it does, with 7.0-7.2. We do not guarantee compatibility with higher versio
 
 ## Will you update to Laravel 5.5 / Bootstrap 4?
 
-Yes. Most likely with Contentify 3.
+Yes. Contentify 3.0 will use Laravel 5.5. 
 
 ## How can I clear the cache?
 
