@@ -29,4 +29,4 @@ That's it! Remember that you can publish any type of files (JavaScript, images..
 
 To make developing themes more convenient the default themes have a `gruntfile.js` in their `Resources` directory. It compiles the `Resources/Assets/less/*.less` files to `.css` files in the `<theme>/Resource/Assets/css` directory and in the `<cms>/public/css` directory. To use Grunt, you have to install Node.js and the Grunt plugin. Afterwards, you can open a console, switch to the `<theme>/Resource` directory and type the `grunt` command to run the `gruntfile.js` script.
 
-Another way is to compile the theme in the admin backend. Just go to the settings page and then click on the "Compile LESS" button. This will compile the avtive theme, so make sure you have chosen your new theme as the avtive one.
+Another way is to compile the theme in the admin backend. Just go to the settings page and then click on the "Compile LESS" button. This will compile the avtive theme, so make sure you have chosen your new theme as the active one.
