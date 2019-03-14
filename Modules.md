@@ -87,7 +87,7 @@ Pages are containers for rich-texts. There are three types of pages:
 - **Page**: Similar to blog posts, but they do not have a comment section.
 - **Custom Content**: They are meant to be included somewhere else, for example, you may use them as editor templates and add them to texts by clicking on the "insert template" button. You may also include them on your website with the help of the `Pages::Fragment` widget. This allows you to create parts of the website that can easily be modified in the backend.
 
-The pages module also includes the short biography widget. You may edit the short biography on the general configuration page. This field is supposed to give a brief summary about your organization, project or website in general. You may use the short biography widget to actually display the short biography somewhere on the website.
+The pages module also includes the short biography widget. You may edit the short biography on the general configuration page. This field is supposed to give a brief summary about your organization, project or website in general. You may then use the short biography widget to actually display the short biography somewhere on the website, for instance in the footer.
 
 ## Events
 
