@@ -73,7 +73,7 @@ Now you might think: "Great, so I can use this constant in my event listener!" W
 
 > Do you wonder how to find Contentify's built-in events? The poor man's solution is to use a text editor and let it do a search for `dispatch(` in the `app` and `contentify` folder.
 
-Note that Laravel has [built-in Eloquent events](https://laravel.com/docs/5.5/eloquent#events). So whenever something changes the persistence state of an Eloquent model, Laravel will fire an event that you can listen to. For example there is an event a model is updated. Listening to these event is a great way to manipulate data of models without touching Contentify's core.
+Note that Laravel has [built-in Eloquent events](https://laravel.com/docs/5.5/eloquent#events). So whenever something changes the persistence state of an Eloquent model, Laravel will fire an event that you can listen to. For example there is an event that is fired whenever a model is updated. Listening to these event is a great way to manipulate data of models without touching Contentify's core.
 
 ## Still do not know how to achieve your goal?
 
