@@ -6,8 +6,10 @@ Due to its flexibility, all comments are stored in a single database table. The 
 
 Call the `show` method to render the comment widget in a template:
 
-    {{ Comments::show('news', $news->id) }}
-    <!-- show($foreignType, $foreignID) }} -->
+```html
+{{ Comments::show('news', $news->id) }}
+<!-- show($foreignType, $foreignID) }} -->
+```
 
 ### Count comments
 
