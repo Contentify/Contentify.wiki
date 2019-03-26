@@ -69,7 +69,7 @@ All of Contentify's built-in events use a constant for the name of the event, fo
  const EVENT_NAME_CUP_SEEDED = 'contentify.cups.cupSeeded';
 ```
 
-Now you might think: "Great, so I can use this constant in my event listener!" Well, unfortunately it's not that simple. What if the module that fires the event is missing? Than your attempt to access the constant would cause a fatal error. Therefore we recommend to copy and past the name itself instead of using the constant. This is really ugly but decouples your code from the other module.
+Now you might think: "Great, so I can use this constant in my event listener!" Well, unfortunately it's not that simple. What if the module that fires the event is missing? Then your attempt to access the constant would cause a fatal error! Therefore we recommend to copy and past the name itself instead of using the constant. This is really ugly but decouples your code from the other module.
 
 > Do you wonder how to find Contentify's built-in events? The poor man's solution is to use a text editor and let it do a search for `dispatch(` in the `app` and `contentify` folder.
 
