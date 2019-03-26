@@ -61,6 +61,8 @@ Laravel comes with an integrated [event system](https://laravel.com/docs/5.5/eve
 
 > You think that a specific event is missing? Let us know, we will add it if we agree that it is missing!
 
+Note that Laravel has [built-in Eloquent events](https://laravel.com/docs/5.5/eloquent#events). So whenever something changes the persistence state of an Eloquent model, Laravel will fire an event that you can listen to. For example there is an event a model is updated. Listening to these event is a great way to manipulate data of models without touching Contentify's core.
+
 ## Still do not know how to achieve your goal?
 
 Feel free to ask us! We know that it is a challenge to modify Contentify without touching it's core code, so we are here to help.
