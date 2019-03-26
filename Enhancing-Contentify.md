@@ -77,4 +77,4 @@ Note that Laravel has [built-in Eloquent events](https://laravel.com/docs/5.5/el
 
 ## Still do not know how to achieve your goal?
 
-Feel free to ask us! We know that it is a challenge to modify Contentify without touching it's core code, so we are here to help.
+Feel free to [ask](https://github.com/Contentify/Contentify/issues) us! We know that it is a challenge to modify Contentify without touching it's core code, so we are here to help.
