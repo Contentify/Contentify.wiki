@@ -59,7 +59,17 @@ class MyContactController extends App\Modules\Contact\Http\Controllers\ContactCo
 
 Laravel comes with an integrated [event system](https://laravel.com/docs/5.5/events). Contentify uses this event system to trigger events when important things happen. You can create you own listener class that then listens to an event and does something when the event is triggered. The cool thing is that you do not have to modify Contentify's code to add your own listener, so this is update-safe. When we change Contentify's code we will try to leave all events untouched so that you can rely on them. If we have to change or remove an event we will add a note to the release of the new version.
 
-> You think that a specific event is missing? Let us know, we will add it if we agree that it is missing!
+All of Contentify's built-in events use a constant for the name of the event, for example:
+```php
+/**
+ * Name of the event that is fired when the fields have been built
+ */
+ const EVENT_NAME_CUP_SEEDED = 'contentify.cups.cupSeeded';
+```
+
+Now you might think: "Great, so I can use this constant in my event listener!" Well, unfortunately it's not that easy. What if the module that fires the event is missing? Than your attempt to access the constant would cause a fatal error. Therefore we recomment to copy and past the name itself instead of using the constant. This is really ugly but decouples your code from the other module.
+
+> You think that a specific event is missing? Let us know, and if we agree that it is missing we will add it!
 
 Note that Laravel has [built-in Eloquent events](https://laravel.com/docs/5.5/eloquent#events). So whenever something changes the persistence state of an Eloquent model, Laravel will fire an event that you can listen to. For example there is an event a model is updated. Listening to these event is a great way to manipulate data of models without touching Contentify's core.
 
