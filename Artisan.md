@@ -1,4 +1,4 @@
-[Artisan](http://laravel.com/docs/artisan) is Laravel's command line tool (CLI). Open the console (`cmd.exe` on Windows), navigate to the application root directory and type in commands.
+[Artisan](http://laravel.com/docs/artisan) is Laravel's command line tool (CLI). Open a console window (`cmd.exe` on Windows), navigate to the application root directory and type in commands.
 
 ## List Of Commands
 
