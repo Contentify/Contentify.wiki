@@ -24,6 +24,13 @@ Open the file `config/app.php` with a text editor. Now find this code (typically
 ```
 Replace `true` with `false`. Another way is to set the environment variable `APP_DEBUG` to `false`.
 
+## How can I run `composer install`?
+
+1. You need PHP on your system.
+2. Then open a console (`cmd.exe` on Windows, `CRTL`+`ALT`+`T` on Linux) or connect via SSH (you might use the free tool [PuTTY](https://www.putty.org/) on Windows)
+3. Use the `cd` command to switch to the Contentify directory (e. g. cd `C:\data\Contentify` - if you don't have it on C switch to the partiion by typing for example `D:`)
+4. Run `php composer.phar install` - on Windows` php.exe composer.phar install` You might have to specify the path to the PHP binary, e.g. `C:\XAMPP\php\php.exe composer.phar install`
+
 ## How can I move the website to another location?
 
 1. Export the old database and import it in the new location
