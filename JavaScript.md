@@ -4,7 +4,7 @@ All JavaScript files are located in the `public/vendor` directory. Include a JS 
 
     {{ HTML::script('vendor/frontend.js') }}
 
-You should at least include jQuery, html5shiv (for Internet Explorer support), Bootstrap and the Contentify framework. 
+You should at least include jQuery, Bootstrap and the Contentify framework. 
 
 ## framework.js
 
