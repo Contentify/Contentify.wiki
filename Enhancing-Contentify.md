@@ -64,7 +64,7 @@ Laravel comes with an integrated [event system](https://laravel.com/docs/5.5/eve
 All of Contentify's built-in events use a constant for the name of the event, for example:
 ```php
 /**
- * Name of the event that is fired when the fields have been built
+ * Name of the event that is fired when a cup has been seeded
  */
  const EVENT_NAME_CUP_SEEDED = 'contentify.cups.cupSeeded';
 ```
