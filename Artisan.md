@@ -19,3 +19,7 @@ Type in `php artisan generate:form <name> <table>` to generate a form template f
 ## Execute Jobs
 
 Type in `php artisan jobs` to execute those jobs of the pool that do not need a cooldown. `Jobs` is a PHP package that deals with job execution. Normally a cron job calls this command to trigger the execution of these jobs. One example of a job is the job that updates information about the live streams that are managed by the `Streams` module. Read more on the package's [GitHub page](https://github.com/chriskonnertz/Jobs).
+
+## Compile LESS
+
+There is also a command to compile the theme's frontend and the backend LESS files to CSS files. Just call `php artisan less:compile` to run the command. As an alternative you might achieve the same effect in the admin backend in the config module by clicking on the "Compile LESS" button.
