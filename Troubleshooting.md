@@ -41,7 +41,7 @@ If PHP cancels the database setup with a "Maximum execution time of 30 seconds e
 
 ## open_basedir restriction in effect
 
-If you get this exception: `ErrorException is_executable(): open_basedir restriction in effect. File(/usr/local/php70/bin/php) is not within the allowed path(s)` you have to add `/usr/local/php70/bin/` to the list of allowed paths in the `open_basedir` entry in the `php.ini` file. To seperate directories, use a  colon `:` on Linux.
+If you get the exception `ErrorException is_executable(): open_basedir restriction in effect. File(/usr/local/php70/bin/php) is not within the allowed path(s)` you have to add `/usr/local/php70/bin/` to the list of allowed paths in the `open_basedir` entry in the `php.ini` file. To seperate directories, use a  colon `:` on Linux.
 
 ## PHP: maximum function nesting level reached
 
