@@ -39,6 +39,10 @@ If PHP cancels the database setup with a "Maximum execution time of 30 seconds e
 * Use the link below that brings you to a gist with an SQL dump file with a database that's ready for use. Import this file, for example with [phpMyAdmin](http://www.phpmyadmin.net/).
     * v2.6: https://github.com/Contentify/Contentify/releases/download/v2.6/sql_contentify.zip (Email: `1554234619@contentify.org`, Password: `lY5VXRcm`)
 
+## open_basedir restriction in effect
+
+If you get this exception: `ErrorException is_executable(): open_basedir restriction in effect. File(/usr/local/php70/bin/php) is not within the allowed path(s)` you have to add `/usr/local/php70/bin/` to the list of allowed paths in the `open_basedir` entry in the `php.ini` file. To seperate directories, use a  colon `:` on Linux.
+
 ## PHP: maximum function nesting level reached
 
 The exception (e. g. "Maximum function nesting level of '100' reached, aborting!") is caused by XDebug. It's not a bug of Laravel or the CMS. Open your `php.ini` and change (or add if it does not exist) `xdebug.max_nesting_level` to a value higher than 100, for instance, 512 (that's what [Laravel Homestead](https://github.com/laravel/settler/blob/v7.1.0/scripts/provision.sh#L134) uses), or update XDebug since it uses a higher default value in newer versions.
