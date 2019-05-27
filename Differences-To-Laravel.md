@@ -54,6 +54,6 @@ Per default, Laravel creates pagination routes such as `http://localhost/content
 
 ## Translation
 
-**Attention: This is only valid for Contentify 2 since it uses Laravel 5.2!**
+> Note: This is only valid for Contentify 2.x since it uses Laravel 5.2+**
 
 You can use placeholders in language lines. The [Laravel docs](https://laravel.com/docs/5.2/localization) say that "if your place-holder contains all capital letters, or only has its first letter capitalized, the translated value will be capitalized accordingly". This has been introduced with Laravel 5.2 and it collides with a shortcut that is used a lot in Contentify's code. Therefore we have disabled capitalization.
