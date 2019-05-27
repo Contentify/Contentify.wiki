@@ -66,6 +66,14 @@ Cache::put('app.animals.unicorns.123', $unicorn, 60);
 * **_createdat**: Time of form creation (spam protection)
 * **_token**: CSRF token
 
+## Helpers
+
+The built-in [helper functions](Helper-Functions) are stored in `app/helpers.php`.
+
+## AppServiceProvider
+
+The `App\Provider\AppServiceProvider` class is the place where we add custom validators, custom [Blade](Blade) directives and register jobs.
+
 ## Code Style
 
 Contentify follows the [PSR-2 Coding Style Guide](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md) with these exceptions:
