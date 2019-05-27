@@ -1,4 +1,4 @@
-Take a look into `app/helpers.php` for a complete list of the global helper functions that Contentify offers.
+Take a look into the `app/helpers.php` file for a complete list of the global helper functions that Contentify offers.
 
 ## User
 
