@@ -115,5 +115,4 @@ You should be able to find the following line of code within this function (line
 `$theme = Config::get('app.theme');`
 
 Edit this line of code and point to the desired theme;
-
 `$theme = Config::get('app.theme', 'MorpheusTheme');`
