@@ -112,7 +112,9 @@ You can resolve this issue by manually pointing to the desired theme within the 
 
 Within this file you should be able to find a function (somewhere around line 30) which is called `setupLayout`.
 You should be able to find the following line of code within this function (line 33);
+
 `$theme = Config::get('app.theme');`
 
 Edit this line of code and point to the desired theme;
+
 `$theme = Config::get('app.theme', 'MorpheusTheme');`
