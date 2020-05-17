@@ -38,7 +38,7 @@ Questions? Create an [issue](https://github.com/Contentify/Contentify/issues) pl
 * [Module Development](Module-Development)
 * [Module Routing](Module-Routing)
 * [Widgets](Widgets)
-* [Localisation](Localisation)
+* [Localisation & Translation](Localisation-and-Translation)
 * [JavaScript](JavaScript)
 * [Optimization](Optimization)
 * [Going Live](Going-Live)
