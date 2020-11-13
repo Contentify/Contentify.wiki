@@ -2,7 +2,7 @@ So you are a developer and you just have arrived here. How can you start develop
 
 ## The Base Layout
 
-The `resources/views` folder contains all the "global" template files. They are either plain PHP files (\*.php) or [Blade](Blade) templates (\*.blade.php). The most important subdirectory is called `frontend`and it contains those templates that belong to the frontend. There you will find a file named `layout_main.blade.php`. This is, you guessed it, the main layout of the website. 
+The `resources/views` folder contains all the "global" template files. They are either plain PHP files (\*.php) or [Blade](Blade) templates (\*.blade.php). The most important subdirectory is called `frontend` and it contains those templates that belong to the frontend. There you will find a file named `layout_main.blade.php`. This is, you guessed it, the main layout of the website. 
 
 > Controllers that extend the `FrontController` or the `BackController` (or in general the `BaseController`) have a protected attributed called `layout` that defines the name of the layout template. You may overwrite it statically or change it at runtime by calling the `setupLayout($layoutName)` method of the controller. That way you can use another layout template than the default one.
 
