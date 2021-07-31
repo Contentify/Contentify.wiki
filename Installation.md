@@ -1,6 +1,6 @@
 # Server Requirements
 
-* PHP 5.6.4 or higher _(v3.0 will require PHP 7.0 at least)_
+* PHP 7.6.5 or higher
 * OpenSSL PHP Extension
 * Mbstring PHP Extension
 * Tokenizer PHP Extension
@@ -9,10 +9,6 @@
 It's recommended to activate Apache's mod_rewrite module (or Nginx' HttpRewriteModule). To activate mod_rewrite on a Debian distribution, execute `sudo a2enmod rewrite`. Sometimes you also have to allow the `.htaccess` file to override standard website configs.
 
 We strongly recommend using webspace that you can configure. You should be able to create vhosts at least. And there is a command-line interface called [Artisan](http://laravel.com/docs/artisan). You should ensure you can run it. With Artisan you are able to [activate the maintenance mode](http://laravel.com/docs/configuration#maintenance-mode).
-
-# Hosting
-
-In general, you may host Contentify on any environment that fulfils the requirements. However, if you are looking for managed web space located in Germany (with support in German), we recommend [HPZone.de](https://www.hpzone.de/contentify/). Their webspace is already prepared for Contentify so you do not have to configure anything.
 
 # Install Missing PHP Extensions
 
