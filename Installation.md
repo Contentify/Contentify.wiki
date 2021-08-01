@@ -37,7 +37,6 @@ Config files live in the `config` directory. Important config files are:
 * Clone the repo with `git clone`
 * Run `composer install` (PHP 7) or `composer install --ignore-platform-reqs` (PHP 8)
 * Copy the `.env.example` file and name it `.env`
-* Create an app key with `php artisan key:generate`
 
 Follow the steps below.
 
@@ -45,6 +44,7 @@ Follow the steps below.
 
 * (Download Contentify and configurate it)
 * Set CHMOD 777 to these directories and their sub directories and all files in these directories: `<contentify>/storage`, `<contentify>/bootstrap/cache`, `<contentify>/public/uploads`, `<contentify>/public/share`, and `<contentify>/public/rss`
+* Set the application key in `config/app.php` to a random string or use this command: `php artisan key:generate`
 * In your browser, navigate to the website to run the installer. Example URL: `http://localhost/contentify/install.php` (or `http://localhost/contentify/public/install.php` if `public` is not the root) As of v3.0 it is also possible to install it via console.
 
 The official Laravel docs have a [chapter covering the installation](http://laravel.com/docs/5.3/installation).
