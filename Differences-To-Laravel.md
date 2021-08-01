@@ -42,16 +42,6 @@ To delete a config value from the database, call `delete`:
 
     Config::delete('key');
 
-## Pagination
-
-**Attention: This is not true for Contentify 2 since it uses Laravel 5.2. In Laravel 5.2 you do *NOT* need to call the** `setPath` **method!**
-
-Per default, Laravel creates pagination routes such as `http://localhost/contentify/?page=2`. This may cause troubles on some servers - for example, XAMPP on Windows. Therefore we prefer to create URLs without a trailing slash: `http://localhost/contentify?page=2`. Unfortunately, we have to manually call the `setPath` method on Eloquent models to change the URL:
-
-    Video::paginate($perPage)->setPath(Request::url());
-
-> If you create an instance of `Contentify\LengthAwarePaginator` on your own you do _not_ need to call this method.
-
 ## Translation
 
 > Note: This is only valid for Contentify 2.x since it uses Laravel 5.2+**
