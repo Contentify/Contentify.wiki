@@ -2,9 +2,9 @@
 
 Yes, it does, with 7.0-7.2. We do not guarantee compatibility with higher versions.
 
-## Will you update to Laravel 5.5 / Bootstrap 4?
+## Will you update to Laravel 7 / 8?
 
-Yes. Contentify 3.0 will use Laravel 5.5. Since it is a version with long term support we might stay on 5.5 for a while (and then maybe jump towards 5.9 if this is a LTS as well).
+No (probably). We only update to LTS (Long Term Support) of Laravel, so the next version would be Laravel 9.
 
 ## How can I clear the cache?
 
