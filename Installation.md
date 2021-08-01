@@ -36,7 +36,7 @@ Config files live in the `config` directory. Important config files are:
 
 * Clone the repo with `git clone`
 * Run `composer install` (PHP 7) or `composer install --ignore-platform-reqs` (PHP 8)
-* Copy the `.env.example` file to the `.env` file
+* Copy the `.env.example` file and name it `.env`
 * Create an app key with `php artisan key:generate`
 
 Follow the steps below.
