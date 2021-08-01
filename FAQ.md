@@ -10,7 +10,7 @@ No (probably). We only update to LTS (Long Term Support) of Laravel, so the next
 
 You have three options:
 
-1. Via admin control panel. Since Contentify 2.4 there is a "Clear Cache" button in the config page in the backend.
+1. Via admin control panel. There is a "Clear Cache" button in the config page in the backend.
 
 2. Via console (terminal or SSH). Switch to the Contentify directory, then execute `php artisan cache:clear`.
 
