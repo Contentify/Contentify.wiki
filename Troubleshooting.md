@@ -1,6 +1,6 @@
 This chapter deals with solutions for known errors and issues.
 
-## Composer: PHP not supported
+## Composer: PHP 8 not supported
 
 Two dependencies do not officially support PHP 8 in their Laravel 6 version. They do in later version but these are not compatible with Laravel 6. The best solution is to force Composer to ignore the platform requirements: `composer install --ignore-platform-reqs`
 
