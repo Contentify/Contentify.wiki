@@ -42,7 +42,7 @@ Replace `true` with `false`. Another way is to set the environment variable `APP
 
 ## Can I skip updates?
 
-No, you cannot. If, for example, your website is running with Contentify 2.4 you cannot directly update to v2.6 but you have to update to v2.5 first and afterwards update to v2.6.
+No, you cannot. If, for example, your website is running with Contentify 2.6 you cannot directly update to v3.1 but you have to update to v3.0 first and afterwards update to v3.1.
 
 ## How can I fight spambots?
 
