@@ -1,5 +1,9 @@
 This chapter deals with solutions for known errors and issues.
 
+## Composer: PHP not supported
+
+Two dependencies do not officially support PHP 8 in their Laravel 6 version. They do in later version but these are not compatible with Laravel 6. The best solution is to force Composer to ignore the platform requirements: `composer install --ignore-platform-reqs`
+
 ## Installation: Error message "FatalErrorException in Migrator.php"
 
 No worries if this happens when trying to reinstall Contentify. Something is wrong with your migration table. Usually, the name of this table is `migrations`. Truncate or delete it manually, then repeat the installation. If it still does not work, delete all database tables of Contentify, then repeat the installation.
