@@ -38,6 +38,13 @@ Config files live in the `config` directory. Important config files are:
 
 The official Laravel docs have a [chapter covering the installation](http://laravel.com/docs/5.3/installation).
 
+# Installation (Development)
+
+* Clone the repo
+* Run `composer install` (PHP 7) or `compsoer install --ignore-platform-reqs` (PHP 8)
+* Copy the `.env.example` file to the `.env` file
+* Create an app key with `php artisan key:generate`
+
 # Create Cron Job
 
 To unleash the full potential of the CMS you have to create a cron job. On Linux, run the `crontab- e` command and then add this entry to the cron job file: 
