@@ -30,6 +30,17 @@ Config files live in the `config` directory. Important config files are:
 * *database.php*: Database settings such as connection setup. It's recommended to set `utf8_unicode_ci` as collation when you create the database. `utf8_general_ci` will work but [sorting will be inaccurate](http://stackoverflow.com/questions/766809/whats-the-difference-between-utf8-general-ci-and-utf8-unicode-ci#766996). NOTE: The database connection settings are stored in `storage/app/database.ini`. The installer will ask you for these settings and write them to this file.
 * *mail.php*: Settings such as name and address for all e-mails that are sent by your application.
 
+# Installation (Development)
+
+> This is only relevant if you do not use the `.zip`  but want to build it from scratch via `git clone`
+
+* Clone the repo with `git clone`
+* Run `composer install` (PHP 7) or `compsoer install --ignore-platform-reqs` (PHP 8)
+* Copy the `.env.example` file to the `.env` file
+* Create an app key with `php artisan key:generate`
+
+Follow the steps below.
+
 # Installation
 
 * (Download Contentify and configurate it)
@@ -37,13 +48,6 @@ Config files live in the `config` directory. Important config files are:
 * In your browser, navigate to the website to run the installer. Example URL: `http://localhost/contentify/install.php` (or `http://localhost/contentify/public/install.php` if `public` is not the root) As of v3.0 it is also possible to install it via console.
 
 The official Laravel docs have a [chapter covering the installation](http://laravel.com/docs/5.3/installation).
-
-# Installation (Development)
-
-* Clone the repo
-* Run `composer install` (PHP 7) or `compsoer install --ignore-platform-reqs` (PHP 8)
-* Copy the `.env.example` file to the `.env` file
-* Create an app key with `php artisan key:generate`
 
 # Create Cron Job
 
