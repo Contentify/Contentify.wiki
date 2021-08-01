@@ -1,6 +1,6 @@
-## Does this CMS run with PHP 7?
+## Does this CMS run with PHP 8?
 
-Yes, it does, with 7.0-7.2. We do not guarantee compatibility with higher versions.
+Yes, it does since version 3.1. If you run `composer install` you have to force Composer to ingore platform requirements.
 
 ## Will you update to Laravel 7 / 8?
 
