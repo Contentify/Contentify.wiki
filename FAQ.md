@@ -61,7 +61,7 @@ If you do not have a hosting service so far or it does not meet the requirements
 
 ## Does this CMS use a frontend framework?
 
-No, it does not use a frontend framework such as AngularJS. It uses jQuery and a library with some helper functions.
+No, it does not use a frontend framework such as AngularJS or Vue. It uses jQuery and a library with some helper functions.
 
 ## How can I add more social logins?
 
