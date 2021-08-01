@@ -108,17 +108,3 @@ The exception means that your web space hoster has restricted access to the comm
 If a "Directive 'register_globals' is no longer available in PHP" exception is thrown please check your `php.ini`. Make sure `register_globals` is set to `off`.
 
 ## Error: Could not retrieve the theme name from the config!
-
-_version 2.6_
-
-This error may arise when trying to visit your website after Contentify has been installed and configured.
-You can resolve this issue by manually pointing to the desired theme within the `FrontController.php` file which can be found at `/contentify/Controllers/`.
-
-Within this file you should be able to find a function (somewhere around line 30) which is called `setupLayout`.
-You should be able to find the following line of code within this function (line 33);
-
-`$theme = Config::get('app.theme');`
-
-Edit this line of code and point to the desired theme;
-
-`$theme = Config::get('app.theme', 'MorpheusTheme');`
